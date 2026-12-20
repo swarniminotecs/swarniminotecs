@@ -1,0 +1,13 @@
+{
+  "name": "swarnim-tech-cinematic",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive cinematic educational landing page for Swarnim Tech",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "check": "node --check app.js && node --check server.mjs && node tests/static-check.mjs"
+  },
+  "engines": { "node": ">=18" }
+}

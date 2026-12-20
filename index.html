@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#071425">
+<meta name="description" content="Swarnim Tech — practical technology learning for Classes 6–12. Explore coding, electronics, robotics, AI and innovation.">
+<title>Swarnim Tech — Learn. Build. Innovate.</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/BarlowCondensed_700Bold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="assets/images/learn.webp" as="image">
+<link rel="stylesheet" href="styles.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#programs">Skip to learning programs</a>
+<main>
+<section class="hero" id="home" aria-label="Explore four technology worlds">
+  <div class="hero-atmosphere" aria-hidden="true"></div>
+  <header class="header container">
+    <a href="#home" class="brand" aria-label="Swarnim Tech home">
+      <img class="brand-logo" src="assets/images/logo2.png" alt="">
+      <span class="brand-type">SWARNIM<span> INOTECS</span></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <a href="#programs">Programs</a><a href="#journey">Learning path</a><a href="#projects">Projects</a><a href="#ecosystem">Ecosystem</a>
+    </nav>
+    <div class="header-actions">
+      <button class="header-cta" data-enquiry>Book a demo</button>
+      <button class="menu-toggle" id="menu-toggle" aria-controls="mobile-nav" aria-expanded="false" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" hidden aria-label="Mobile navigation">
+      <a href="#programs">Programs</a><a href="#journey">Learning path</a><a href="#projects">Projects</a><a href="#ecosystem">Ecosystem</a><button data-enquiry>Book a demo</button>
+    </nav>
+  </header>
+  <div class="hero-stage container" id="hero-stage" tabindex="0" aria-label="Technology world slider. Use left and right arrow keys.">
+    <div class="hero-grid" aria-hidden="true"></div>
+    <div class="ambient-visuals" id="ambient-visuals" aria-hidden="true"></div>
+    <div class="scene-word" id="scene-word" aria-hidden="true">LEARN</div>
+    <div class="hero-art" id="hero-art" aria-hidden="true">
+      <div class="scene-orbit orbit-one"></div><div class="scene-orbit orbit-two"></div>
+      <div class="art-halo"></div>
+      <div class="visuals" id="visuals"></div>
+      <div class="light-particles"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="object-shadow"></div>
+    </div>
+    <div class="hero-copy" id="hero-copy">
+      <p class="hero-kicker"><span class="kicker-rule"></span><span id="hero-kicker">THE WORLD OF LEARNING</span></p>
+      <h1 id="hero-headline">Don't just use tech.<br><em>Understand it.</em></h1>
+      <p class="hero-description" id="hero-description">Explore computing, programming and AI. Discover how technology works — and begin creating your own.</p>
+      <div class="hero-ctas">
+        <a class="primary-btn" id="hero-cta" href="#programs">Explore learning</a>
+        <button class="outline-btn" data-enquiry>Book a demo</button>
+      </div>
+      <div class="hero-meta"><span>CLASSES 6–12</span><span></span><span>ONLINE &amp; OFFLINE</span></div>
+    </div>
+    <aside class="world-card" id="world-card" aria-label="Inside this world">
+      <div>
+        <p class="world-card-eyebrow">INSIDE THIS WORLD</p>
+        <p class="world-card-sub">CORE SKILLS</p>
+        <div class="world-skills" id="world-skills"><span>Python</span><span>Logic</span><span>AI Basics</span><span>Problem Solving</span></div>
+      </div>
+      <div class="world-project">
+        <small>SAMPLE PROJECT</small>
+        <strong id="world-project">Mini AI Chatbot</strong>
+        <p id="world-project-desc">Build a rule-based &amp; smart conversational assistant from scratch.</p>
+      </div>
+      <div class="world-specs">
+        <div><span>LEVEL</span><strong>Classes 6–12</strong></div>
+        <div><span>FORMAT</span><strong>Hands-on Lab</strong></div>
+        <div><span>OUTCOME</span><strong id="world-outcome">Working AI App</strong></div>
+      </div>
+    </aside>
+  </div>
+  <div class="hero-bottom container">
+    <div class="slider-buttons"><button id="prev-scene" aria-label="Previous world"><span class="chevron left"></span></button><button id="next-scene" aria-label="Next world"><span class="chevron"></span></button></div>
+  </div>
+  <div class="scene-progress" aria-hidden="true"><span id="scene-progress"></span></div>
+  <p id="scene-status" class="sr-only" aria-live="polite"></p>
+</section>
+
+<section class="intro-band" id="ecosystem">
+  <div class="container intro-inner">
+    <div><p class="hero-kicker"><span class="kicker-rule"></span><span>SWARNIM INOTECS ECOSYSTEM</span></p><h2>From technology users to<br><em>technology creators.</em></h2></div>
+  </div>
+  <div class="container ecosystem-pillars">
+    <a class="pillar-card pillar-cyan" href="#programs"><span class="pillar-icon" aria-hidden="true"><img src="assets/images/sprite-cpu.webp" alt="" loading="lazy"></span><small>VERTICAL 01 · EDUCATION</small><h3>Swarnim Tech</h3><p>Practical coding, electronics, robotics &amp; AI learning for Classes 6–12 (online &amp; offline).</p><span>Explore education →</span></a>
+    <a class="pillar-card pillar-emerald" href="#goinjob"><span class="pillar-icon" aria-hidden="true"><img src="assets/images/sprite-ai.webp" alt="" loading="lazy"></span><small>VERTICAL 02 · EMPLOYMENT</small><h3>Goinjob</h3><p>Accessible local employment discovery connecting job seekers with relevant employers.</p><span>Explore Goinjob →</span></a>
+    <a class="pillar-card pillar-amber" href="#eztoshop"><span class="pillar-icon" aria-hidden="true"><img src="assets/images/sprite-motor.webp" alt="" loading="lazy"></span><small>VERTICAL 03 · MARKETPLACE</small><h3>EZtoShop</h3><p>An innovation-focused channel for approved student &amp; tech-company creations.</p><span>Explore EZtoShop →</span></a>
+  </div>
+</section>
+
+<section class="programs section-space" id="programs">
+  <div class="container">
+    <div class="section-heading">
+      <div><p class="hero-kicker"><span class="kicker-rule"></span><span>VERTICAL 01 · LEARNING DOMAINS</span></p><h2>Explore how<br><em>technology works.</em></h2></div>
+    </div>
+    <div class="filters" id="program-filters" aria-label="Filter learning domains"></div>
+    <div class="program-grid" id="program-grid"></div>
+    <div class="program-slider-controls" id="program-slider-controls">
+      <div class="slider-buttons">
+        <button id="prev-programs" type="button" aria-label="Previous learning domains"><span class="chevron left"></span></button>
+        <button id="next-programs" type="button" aria-label="Next learning domains"><span class="chevron"></span></button>
+      </div>
+      <span class="program-page-info" id="program-page-info">01 / 03</span>
+    </div>
+    <p class="sr-only" id="program-status" aria-live="polite"></p>
+  </div>
+</section>
+
+<section class="journey section-space" id="journey">
+  <div class="container">
+    <div class="section-heading"><div><p class="hero-kicker"><span class="kicker-rule"></span><span>CLASS 6–12 PROGRESSION</span></p><h2>Grow from curiosity<br>to <em>capability.</em></h2></div></div>
+    <div class="grade-tabs" id="grade-tabs" role="tablist" aria-label="Choose a class"></div>
+    <div class="journey-panel" id="journey-panel" role="tabpanel" tabindex="0">
+      <div class="journey-copy">
+        <p class="eyebrow" id="grade-caption">CLASS 6 · FOUNDATIONS</p>
+        <h3 id="grade-title">Technology Explorer</h3>
+        <p id="grade-description"></p>
+        <div class="skill-list" id="grade-skills"></div>
+        <button class="dark-primary" id="grade-enquiry">Explore this learning path →</button>
+      </div>
+      <div class="journey-image"><img id="grade-image" src="assets/images/program-computers.webp" alt="Illustrative technology learning visual" loading="lazy"><div class="journey-frame"></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="projects section-space" id="projects">
+  <div class="container">
+    <div class="section-heading"><div><p class="hero-kicker"><span class="kicker-rule"></span><span>LEARNING BY DOING</span></p><h2>Ideas are meant to<br><em>be built.</em></h2></div><p>Explore illustrative project concepts that bring programming, electronics and engineering discipline together.</p></div>
+    <div class="project-showcase" id="project-grid">
+      <article class="project-featured" id="project-featured">
+        <div class="project-featured-img"><img id="proj-img" src="assets/images/project-rover.webp" alt="Programmable Rover" loading="lazy"></div>
+        <div class="project-featured-body">
+          <p class="eyebrow" id="proj-kicker">01 · ROBOTICS PROTOTYPE</p>
+          <h3 id="proj-title">Programmable Rover</h3>
+          <p id="proj-desc"></p>
+          <div class="skill-list" id="proj-tags"></div>
+          <button class="amber-pill-btn" id="proj-open" type="button">View project concept →</button>
+        </div>
+      </article>
+      <div class="project-selector" id="project-selector" role="tablist" aria-label="Choose a project concept"></div>
+    </div>
+    <p class="fine-note">Illustrative supervised learning projects, not verified commercial inventory or certified safety devices.</p>
+  </div>
+</section>
+
+<section class="learning-experience section-space" id="experience">
+  <div class="container">
+    <div class="exp-glass-card" id="exp-glass-card">
+      <div class="experience-photo"><img src="assets/images/learning.webp" alt="Illustration of Indian teenagers learning supervised robotics and programming in a technology classroom" loading="lazy"><span class="image-caption">Illustrative learning environment</span></div>
+      <div class="experience-copy" id="schools">
+        <p class="hero-kicker"><span class="kicker-rule"></span><span>B2C &amp; B2B DELIVERY · ONE SHARED PURPOSE</span></p>
+        <h2>Knowledge becomes<br><em>experience.</em></h2>
+        <div class="exp-tabs" id="exp-tabs" role="tablist" aria-label="Choose audience">
+          <button type="button" role="tab" aria-selected="true" data-audience="students">Students</button>
+          <button type="button" role="tab" aria-selected="false" data-audience="parents">Parents</button>
+          <button type="button" role="tab" aria-selected="false" data-audience="schools">Schools</button>
+        </div>
+        <div class="exp-dynamic" id="exp-dynamic">
+          <p id="exp-desc">Understand how real technology works and build software, circuits, robots and original projects through guided online and offline labs.</p>
+          <ul id="exp-bullets"><li>Age-appropriate Class 6–12 progression</li><li>Software &amp; hardware integrated together</li><li>B2C online &amp; offline guided classes</li><li>Hands-on projects &amp; problem solving</li></ul>
+          <button class="exp-pill-btn" id="exp-cta" data-enquiry data-role="student">Explore a demo class →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="vertical-band goinjob-band section-space" id="goinjob">
+  <div class="container">
+    <div class="section-heading">
+      <div><p class="hero-kicker"><span class="kicker-rule"></span><span>VERTICAL 02 · GOINJOB</span></p><h2>Local employment<br><em>discovery.</em></h2></div>
+      <p>Connecting job seekers, freshers and professionals with relevant employers across the broader job market.</p>
+    </div>
+    <div class="goinjob-flow">
+      <article class="goinjob-step"><span>01 · VACANCIES</span><h3>Employers Share Needs</h3><p>Local businesses, startups and recruiters communicate vacancies and skill requirements clearly.</p></article>
+      <article class="goinjob-step"><span>02 · DISCOVERY</span><h3>Candidates Explore Roles</h3><p>Job seekers, freshers and professionals discover relevant local openings — open to the wider market.</p></article>
+      <article class="goinjob-step"><span>03 · CONNECTION</span><h3>Direct Hiring Pathways</h3><p>Suitable candidates and employers connect transparently without guaranteed placements or salaries.</p></article>
+    </div>
+    <div class="goinjob-cta"><button class="hero-pill-btn" data-enquiry data-role="goinjob">Connect with Goinjob →</button></div>
+  </div>
+</section>
+
+<section class="vertical-band eztoshop-band section-space" id="eztoshop">
+  <div class="container">
+    <div class="ez-header">
+      <div><p class="hero-kicker"><span class="kicker-rule"></span><span>VERTICAL 03 · EZTOSHOP</span></p><h2>Original hardware<br><em>built for tomorrow.</em></h2></div>
+      <div class="ez-tabs" id="ez-tabs" role="tablist" aria-label="Future hardware concepts">
+        <button type="button" role="tab" aria-selected="true" data-ez="drones">Mini Drones</button>
+        <button type="button" role="tab" aria-selected="false" data-ez="earbuds">Smart Earbuds</button>
+        <button type="button" role="tab" aria-selected="false" data-ez="minitech">Mini Tech &amp; IoT</button>
+      </div>
+    </div>
+    <div class="ez-showcase" id="ez-showcase" role="tabpanel">
+      <div class="ez-visual-box">
+        <span class="ez-badge">FUTURE HARDWARE CONCEPT</span>
+        <img id="ez-sprite" src="assets/images/sprite-drone.webp" alt="Illustrative future mini drone hardware concept" loading="lazy">
+        <strong id="ez-concept-name">Autonomous Mini Drone</strong>
+        <small id="ez-specs">Telemetry · Flight Control · Safety Review</small>
+      </div>
+      <div class="ez-body">
+        <p class="eyebrow">PROTOTYPE → PRODUCT PATHWAY</p>
+        <h3 id="ez-title">From lab prototype to approved hardware.</h3>
+        <p id="ez-desc">Swarnim Inotecs aims to develop and curate original aerial hardware — evaluated for flight safety, reliability, IP and quality before any marketplace listing.</p>
+        <button class="amber-pill-btn" data-enquiry data-role="eztoshop">Partner with EZtoShop →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="closing-cta">
+  <div class="container">
+    <div class="closing-glass">
+      <div>
+        <p class="hero-kicker"><span class="kicker-rule"></span><span>START WITH CURIOSITY</span></p>
+        <h2>Ready to create <em>something real?</em></h2>
+        <p>Connect with Swarnim Inotecs for Classes 6–12 learning, Goinjob opportunities, or EZtoShop collaborations.</p>
+      </div>
+      <div class="closing-actions">
+        <button class="closing-pill-btn" data-enquiry>Book a demo →</button>
+        <a class="closing-link" href="#ecosystem">Explore ecosystem →</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-main">
+    <div>
+      <a href="#home" class="brand"><img class="brand-logo" src="assets/images/logo2.png" alt="" loading="lazy"><span class="brand-type">SWARNIM<span> INOTECS</span></span></a>
+      <p>Swarnim Inotecs Private Limited<br>Learn. Experiment. Create. Innovate.</p>
+    </div>
+    <div>
+      <p class="footer-col-title">ECOSYSTEM</p>
+      <nav aria-label="Ecosystem links"><a href="#programs">Swarnim Tech</a><a href="#goinjob">Goinjob</a><a href="#eztoshop">EZtoShop</a><a href="#schools">Schools &amp; Labs</a></nav>
+    </div>
+    <div>
+      <p class="footer-col-title">EXPLORE</p>
+      <nav aria-label="Explore links"><a href="#programs">Learning Domains</a><a href="#journey">Class 6–12 Path</a><a href="#projects">Projects</a><a href="#experience">Experience</a></nav>
+    </div>
+    <div class="footer-contact">
+      <p class="footer-col-title">CONTACT</p>
+      <a href="tel:+918863930355">+91 88639 30355</a>
+      <a href="mailto:career@swarniminotecs.com">career@swarniminotecs.com</a>
+      <a href="https://swarniminotecs.com" target="_blank" rel="noopener noreferrer" class="footer-site">swarniminotecs.com</a>
+    </div>
+  </div>
+  <div class="container footer-bottom"><span>© <span id="year">2026</span> Swarnim Inotecs Private Limited.</span><span>Generated imagery is illustrative. Planned verticals and future ambitions are presented as ecosystem concepts.</span></div>
+</footer>
+
+<dialog class="drawer" id="details-dialog" aria-labelledby="detail-title">
+  <div class="drawer-header"><div><p class="eyebrow" id="detail-kind">LEARNING DOMAIN</p><h2 id="detail-title"></h2></div><button class="close" data-close="details-dialog" aria-label="Close details">×</button></div>
+  <div class="drawer-body"><img class="detail-image" id="detail-image" alt=""><p id="detail-description"></p><h3 id="detail-topics-title">Explore these topics</h3><ul id="detail-topics"></ul><div class="detail-example" id="detail-example"></div><p class="fine-note" id="detail-note"></p></div>
+  <div class="drawer-footer"><button class="dark-primary wide" id="detail-enquiry">Explore a demo class</button></div>
+</dialog>
+<dialog class="drawer" id="enquiry-dialog" aria-labelledby="enquiry-title">
+  <div class="drawer-header"><div><p class="eyebrow">SWARNIM INOTECS PREVIEW</p><h2 id="enquiry-title">Begin your journey.</h2></div><button class="close" data-close="enquiry-dialog" aria-label="Close enquiry">×</button></div>
+  <div class="drawer-body" id="enquiry-body">
+    <p class="form-notice">Choose your vertical and interests to prepare a preview enquiry. This is a local preview; no booking or enquiry will be sent.</p>
+    <form id="enquiry-form">
+      <label>I am connecting for<select name="role" id="role" required><option value="parent">Swarnim Tech — Parent or guardian</option><option value="student">Swarnim Tech — Student</option><option value="school">Swarnim Tech — School / Institution</option><option value="goinjob">Goinjob — Job Seeker / Employer</option><option value="eztoshop">EZtoShop — Creator / Tech Partner</option></select></label>
+      <label>Class level<select name="grade" id="enquiry-grade" required><option value="">Choose class level</option><option value="6">Class 6</option><option value="7">Class 7</option><option value="8">Class 8</option><option value="9">Class 9</option><option value="10">Class 10</option><option value="11">Class 11</option><option value="12">Class 12</option><option value="multiple">Multiple classes / not decided</option></select></label>
+      <label>Technology interest<select name="interest" id="interest" required><option value="">Choose an interest</option><option value="general">General technology exploration</option></select></label>
+      <fieldset><legend>Learning preference</legend><div class="form-options"><label><input type="radio" name="mode" value="Online" checked><span>Online</span></label><label><input type="radio" name="mode" value="Offline"><span>Offline</span></label><label><input type="radio" name="mode" value="Either"><span>Either</span></label></div></fieldset>
+      <label>Optional learning goals<textarea name="goals" id="goals" rows="3" maxlength="250" placeholder="e.g. interested in robotics and programming. Do not include personal details."></textarea></label>
+      <label class="consent"><input type="checkbox" required name="consent"><span>I understand this is a preview and no enquiry will be sent.</span></label>
+    </form>
+  </div>
+  <div class="drawer-footer" id="enquiry-footer"><button class="dark-primary wide" type="submit" form="enquiry-form">Create enquiry preview</button></div>
+  <div class="enquiry-success" id="enquiry-success" hidden><div class="success-symbol">✓</div><h3>Your enquiry preview is ready.</h3><p>No booking was made and no data was sent. The summary is available for you to save.</p><dl id="enquiry-summary"></dl><button class="dark-primary wide" id="download-summary">Download summary</button><button class="outline-dark wide" id="edit-enquiry">Edit choices</button></div>
+</dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

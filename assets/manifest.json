@@ -1,0 +1,244 @@
+{
+  "images": [
+    {
+      "file": "assets/images/build.webp",
+      "width": 1100,
+      "height": 1100,
+      "mode": "RGBA",
+      "bytes": 362350,
+      "source": "original generated artwork (optimized derivative where applicable)"
+    },
+    {
+      "file": "assets/images/future.webp",
+      "width": 1100,
+      "height": 1100,
+      "mode": "RGBA",
+      "bytes": 200574,
+      "source": "original generated artwork (optimized derivative where applicable)"
+    },
+    {
+      "file": "assets/images/innovate.webp",
+      "width": 1100,
+      "height": 1100,
+      "mode": "RGBA",
+      "bytes": 303300,
+      "source": "original generated artwork (optimized derivative where applicable)"
+    },
+    {
+      "file": "assets/images/learn.webp",
+      "width": 1100,
+      "height": 1100,
+      "mode": "RGBA",
+      "bytes": 226730,
+      "source": "original generated artwork (optimized derivative where applicable)"
+    },
+    {
+      "file": "assets/images/learning.webp",
+      "width": 1250,
+      "height": 703,
+      "mode": "RGB",
+      "bytes": 139892,
+      "source": "original generated artwork (optimized derivative where applicable)"
+    },
+    {
+      "file": "assets/images/program-ai.webp",
+      "width": 418,
+      "height": 418,
+      "mode": "RGB",
+      "bytes": 40766,
+      "source": "original generated artwork (optimized derivative where applicable)"
+    },
+    {
+      "file": "assets/images/program-coding.webp",
+      "width": 418,
+      "height": 418,
+      "mode": "RGB",
+      "bytes": 16764,
+      "source": "original generated artwork (optimized derivative where applicable)"
+    },
+    {
+      "file": "assets/images/program-computers.webp",
+      "width": 418,
+      "height": 418,
+      "mode": "RGB",
+      "bytes": 33598,
+      "source": "original generated artwork (optimized derivative where applicable)"
+    },
+    {
+      "file": "assets/images/program-electronics.webp",
+      "width": 418,
+      "height": 418,
+      "mode": "RGB",
+      "bytes": 42496,
+      "source": "original generated artwork (optimized derivative where applicable)"
+    },
+    {
+      "file": "assets/images/program-innovation.webp",
+      "width": 418,
+      "height": 418,
+      "mode": "RGB",
+      "bytes": 34436,
+      "source": "original generated artwork (optimized derivative where applicable)"
+    },
+    {
+      "file": "assets/images/program-iot.webp",
+      "width": 418,
+      "height": 418,
+      "mode": "RGB",
+      "bytes": 20506,
+      "source": "original generated artwork (optimized derivative where applicable)"
+    },
+    {
+      "file": "assets/images/program-networking.webp",
+      "width": 418,
+      "height": 418,
+      "mode": "RGB",
+      "bytes": 24998,
+      "source": "original generated artwork (optimized derivative where applicable)"
+    },
+    {
+      "file": "assets/images/program-robotics.webp",
+      "width": 418,
+      "height": 418,
+      "mode": "RGB",
+      "bytes": 23894,
+      "source": "original generated artwork (optimized derivative where applicable)"
+    },
+    {
+      "file": "assets/images/program-web.webp",
+      "width": 418,
+      "height": 418,
+      "mode": "RGB",
+      "bytes": 20508,
+      "source": "original generated artwork (optimized derivative where applicable)"
+    },
+    {
+      "file": "assets/images/project-home.webp",
+      "width": 724,
+      "height": 724,
+      "mode": "RGB",
+      "bytes": 81164,
+      "source": "original generated artwork (optimized derivative where applicable)"
+    },
+    {
+      "file": "assets/images/project-irrigation.webp",
+      "width": 724,
+      "height": 724,
+      "mode": "RGB",
+      "bytes": 78646,
+      "source": "original generated artwork (optimized derivative where applicable)"
+    },
+    {
+      "file": "assets/images/project-rover.webp",
+      "width": 724,
+      "height": 724,
+      "mode": "RGB",
+      "bytes": 76160,
+      "source": "original generated artwork (optimized derivative where applicable)"
+    },
+    {
+      "file": "assets/images/sprite-ai.webp",
+      "width": 280,
+      "height": 280,
+      "mode": "RGBA",
+      "bytes": 24972,
+      "source": "original generated artwork (optimized derivative where applicable)"
+    },
+    {
+      "file": "assets/images/sprite-cpu.webp",
+      "width": 280,
+      "height": 280,
+      "mode": "RGBA",
+      "bytes": 21670,
+      "source": "original generated artwork (optimized derivative where applicable)"
+    },
+    {
+      "file": "assets/images/sprite-drone.webp",
+      "width": 280,
+      "height": 280,
+      "mode": "RGBA",
+      "bytes": 21262,
+      "source": "original generated artwork (optimized derivative where applicable)"
+    },
+    {
+      "file": "assets/images/sprite-gear.webp",
+      "width": 280,
+      "height": 280,
+      "mode": "RGBA",
+      "bytes": 26080,
+      "source": "original generated artwork (optimized derivative where applicable)"
+    },
+    {
+      "file": "assets/images/sprite-memory.webp",
+      "width": 280,
+      "height": 279,
+      "mode": "RGBA",
+      "bytes": 20118,
+      "source": "original generated artwork (optimized derivative where applicable)"
+    },
+    {
+      "file": "assets/images/sprite-motor.webp",
+      "width": 279,
+      "height": 280,
+      "mode": "RGBA",
+      "bytes": 26726,
+      "source": "original generated artwork (optimized derivative where applicable)"
+    },
+    {
+      "file": "assets/images/sprite-satellite.webp",
+      "width": 279,
+      "height": 280,
+      "mode": "RGBA",
+      "bytes": 23014,
+      "source": "original generated artwork (optimized derivative where applicable)"
+    },
+    {
+      "file": "assets/images/sprite-sensor.webp",
+      "width": 280,
+      "height": 279,
+      "mode": "RGBA",
+      "bytes": 23438,
+      "source": "original generated artwork (optimized derivative where applicable)"
+    },
+    {
+      "file": "assets/images/thumb-build.webp",
+      "width": 160,
+      "height": 160,
+      "mode": "RGBA",
+      "bytes": 17548,
+      "source": "original generated artwork (optimized derivative where applicable)"
+    },
+    {
+      "file": "assets/images/thumb-future.webp",
+      "width": 160,
+      "height": 160,
+      "mode": "RGBA",
+      "bytes": 8840,
+      "source": "original generated artwork (optimized derivative where applicable)"
+    },
+    {
+      "file": "assets/images/thumb-innovate.webp",
+      "width": 160,
+      "height": 160,
+      "mode": "RGBA",
+      "bytes": 13066,
+      "source": "original generated artwork (optimized derivative where applicable)"
+    },
+    {
+      "file": "assets/images/thumb-learn.webp",
+      "width": 160,
+      "height": 160,
+      "mode": "RGBA",
+      "bytes": 10766,
+      "source": "original generated artwork (optimized derivative where applicable)"
+    },
+    {
+      "file": "assets/images/vision.webp",
+      "width": 1500,
+      "height": 844,
+      "mode": "RGB",
+      "bytes": 194608,
+      "source": "original generated artwork (optimized derivative where applicable)"
+    }
+  ]
+}
