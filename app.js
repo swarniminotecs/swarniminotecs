@@ -232,7 +232,7 @@
  document.addEventListener('visibilitychange',()=>hero.classList.toggle('page-hidden',document.hidden));
  if(!reduced.matches){
   let seen=false;try{seen=sessionStorage.getItem('swarnim.intro.v1')==='1';sessionStorage.setItem('swarnim.intro.v1','1');}catch{}
-  if(!seen){const intro=create('div','intro-screen');intro.setAttribute('aria-label','Swarnim Tech introduction');const word=create('div','intro-wordmark','SWARNIM TECH.');word.append(create('small','','LEARN TECHNOLOGY. BUILD THE FUTURE.'));const skip=create('button','intro-skip','Skip intro');skip.type='button';skip.addEventListener('click',()=>intro.remove());intro.append(word,skip);document.body.append(intro);setTimeout(()=>intro.remove(),1700);}
+  if(!seen){const intro=create('div','intro-screen');intro.setAttribute('aria-label','Swarnim Inotecs introduction');const word=create('div','intro-wordmark','SWARNIM');word.append(create('span','',' INOTECS'),create('small','','LEARN TECHNOLOGY. BUILD THE FUTURE.'));const skip=create('button','intro-skip','Skip intro');skip.type='button';skip.addEventListener('click',()=>intro.remove());intro.append(word,skip);document.body.append(intro);setTimeout(()=>intro.remove(),1700);}
  }
  $('#year').textContent=new Date().getFullYear();
 })();
