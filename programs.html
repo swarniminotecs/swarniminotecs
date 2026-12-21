@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Programs — Swarnim Inotecs</title>
-  <meta name="description" content="Explore Swarnim Academy / Swarnim Tech — practical coding, web development, electronics, robotics, IoT, and AI programs for Classes 6–12 and schools.">
+  <meta name="description" content="Explore Swarnim School of Technology — practical coding, web development, electronics, robotics, IoT, and AI programs with domain-wise syllabus, duration, mentor support, and timings.">
   <link rel="icon" type="image/png" href="assets/images/logo2.png">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -47,9 +47,9 @@
       <div>
         <p class="hero-kicker"><span class="kicker-rule"></span><span>VERTICAL 01 · TECHNOLOGY EDUCATION</span></p>
         <h1>Software &amp; hardware <em>integrated together.</em></h1>
-        <p class="about-lead">Designed primarily for school students in Classes 6–12 through online and offline learning, our education vertical (Swarnim Academy / Swarnim Tech) helps learners move from using technology to building real systems.</p>
+        <p class="about-lead">Designed primarily for school students in Classes 6–12 through online and offline learning, our education vertical (Swarnim School of Technology) helps learners move from using technology to building real systems.</p>
         <div class="about-hero-actions">
-          <a class="primary-btn" href="#domains">9 Learning Domains</a>
+          <a class="primary-btn" href="#domain-details">View Syllabus &amp; Timings</a>
           <a class="outline-btn" href="#delivery">B2C &amp; School Models</a>
         </div>
       </div>
@@ -66,57 +66,100 @@
     </div>
   </section>
 
+  <section class="about-section about-dark section-space" id="domain-details">
+    <div class="container">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">PROGRAM CURRICULUM &amp; SCHEDULE</p>
+          <h2>Domain-wise syllabus, <em>duration &amp; timings.</em></h2>
+        </div>
+        <p>Select any of the 9 learning domains below to inspect its indicative duration, batch timings, trainer guidance, and module-by-module syllabus.</p>
+      </div>
+
+      <div class="prog-detail-tabs" id="prog-detail-tabs" role="tablist" aria-label="Select a learning domain"></div>
+
+      <article class="prog-detail-panel" id="prog-detail-panel" role="tabpanel">
+        <div class="prog-detail-top">
+          <div class="prog-detail-intro">
+            <img class="prog-detail-thumb" id="pd-img" src="assets/images/program-computers.webp" alt="">
+            <div>
+              <p class="eyebrow" id="pd-category">SOFTWARE · FOUNDATIONS</p>
+              <h3 id="pd-title">Computer Fundamentals</h3>
+              <p id="pd-desc"></p>
+            </div>
+          </div>
+          <a class="primary-btn prog-detail-cta" href="index.html#home">Book a demo session →</a>
+        </div>
+
+        <div class="prog-meta-grid">
+          <div class="prog-meta-box"><small>INDICATIVE DURATION</small><strong id="pd-duration"></strong></div>
+          <div class="prog-meta-box"><small>BATCH TIMINGS</small><strong id="pd-timing"></strong></div>
+          <div class="prog-meta-box"><small>TRAINER &amp; MENTORSHIP</small><strong id="pd-trainer"></strong></div>
+          <div class="prog-meta-box"><small>IDEAL LEVEL &amp; MODE</small><strong id="pd-level"></strong></div>
+        </div>
+
+        <div class="prog-syllabus-wrap">
+          <div class="prog-syllabus-head">
+            <small>MODULE-BY-MODULE SYLLABUS</small>
+            <span id="pd-outcome"></span>
+          </div>
+          <div class="prog-syllabus-grid" id="pd-syllabus"></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
   <section class="about-section about-light section-space" id="domains">
     <div class="container">
       <div class="section-heading">
         <div>
           <p class="eyebrow">NINE CORE LEARNING AREAS</p>
-          <h2>Technology learning <em>domains.</em></h2>
+          <h2>All technology learning <em>domains.</em></h2>
         </div>
-        <p>Nine structured domains form our educational foundation, supporting beginners and progressively introducing deeper engineering challenges.</p>
+        <p>Click any domain card to load its complete syllabus, duration, and batch timing details above.</p>
       </div>
-      <div class="about-three-grid">
-        <article class="about-card-light">
+      <div class="about-three-grid" id="prog-domain-cards">
+        <article class="about-card-light prog-card-link" data-domain="computers" tabindex="0">
           <small>01 · FOUNDATIONS</small>
           <h3>Computer Fundamentals</h3>
           <p>Computer hardware, software, operating systems, file organization, digital literacy, and responsible technology use.</p>
         </article>
-        <article class="about-card-light">
+        <article class="about-card-light prog-card-link" data-domain="coding" tabindex="0">
           <small>02 · SOFTWARE LOGIC</small>
           <h3>Coding &amp; Programming</h3>
           <p>Computational thinking, programming logic, Python, algorithms, problem solving, and beginner software applications.</p>
         </article>
-        <article class="about-card-light">
+        <article class="about-card-light prog-card-link" data-domain="web" tabindex="0">
           <small>03 · BROWSER ENGINEERING</small>
           <h3>Web Development</h3>
           <p>HTML, CSS, JavaScript, and building responsive websites, portfolios, and browser-based tools.</p>
         </article>
-        <article class="about-card-light">
+        <article class="about-card-light prog-card-link" data-domain="networking" tabindex="0">
           <small>04 · CONNECTED SYSTEMS</small>
           <h3>Networking</h3>
           <p>Internet fundamentals, networks, routers, servers, IP addressing, and safe connected systems.</p>
         </article>
-        <article class="about-card-light">
+        <article class="about-card-light prog-card-link" data-domain="electronics" tabindex="0">
           <small>05 · PHYSICAL COMPUTING</small>
           <h3>Electronics</h3>
           <p>Safe low-voltage circuits, breadboards, components, sensors, inputs, outputs, and microcontroller principles.</p>
         </article>
-        <article class="about-card-light">
+        <article class="about-card-light prog-card-link" data-domain="robotics" tabindex="0">
           <small>06 · MACHINES &amp; MOTION</small>
           <h3>Robotics</h3>
           <p>Mechanical assembly, motors, controllers, sensors, programmable movement, and beginner autonomous robots.</p>
         </article>
-        <article class="about-card-light">
+        <article class="about-card-light prog-card-link" data-domain="iot" tabindex="0">
           <small>07 · SMART AUTOMATION</small>
           <h3>Internet of Things (IoT)</h3>
           <p>Connected devices, environmental monitoring, sensor-driven systems, and smart automation concepts.</p>
         </article>
-        <article class="about-card-light">
+        <article class="about-card-light prog-card-link" data-domain="ai" tabindex="0">
           <small>08 · INTELLIGENT TECH</small>
           <h3>Artificial Intelligence</h3>
           <p>Foundational AI literacy, data and pattern recognition, practical AI concepts, and responsible use.</p>
         </article>
-        <article class="about-card-light">
+        <article class="about-card-light prog-card-link" data-domain="innovation" tabindex="0">
           <small>09 · MULTIDISCIPLINARY</small>
           <h3>Innovation Projects</h3>
           <p>Integrated projects combining programming, electronics, hardware, design, and creative problem solving.</p>
@@ -163,7 +206,7 @@
     </div>
     <div>
       <p class="footer-col-title">ECOSYSTEM</p>
-      <nav aria-label="Ecosystem links"><a href="programs.html">Swarnim Tech</a><a href="ecosystem.html#goinjob">Goinjob</a><a href="ecosystem.html#eztoshop">EZtoShop</a><a href="ecosystem.html">All Verticals</a></nav>
+      <nav aria-label="Ecosystem links"><a href="programs.html">Swarnim School of Technology</a><a href="ecosystem.html#goinjob">Goinjob</a><a href="ecosystem.html#eztoshop">EZtoShop</a><a href="ecosystem.html">All Verticals</a></nav>
     </div>
     <div>
       <p class="footer-col-title">EXPLORE</p>
@@ -176,11 +219,236 @@
       <a href="https://swarniminotecs.com" target="_blank" rel="noopener noreferrer" class="footer-site">swarniminotecs.com</a>
     </div>
   </div>
-  <div class="container footer-bottom"><span>© <span id="year">2026</span> Swarnim Inotecs Private Limited.</span><span>Curriculum expansion areas represent planned future direction alongside core learning domains.</span></div>
+  <div class="container footer-bottom"><span>© <span id="year">2026</span> Swarnim Inotecs Private Limited.</span><span>Durations, schedules, and syllabi shown are indicative learning frameworks; final cohort timings are confirmed during onboarding.</span></div>
 </footer>
 
 <script>
 (() => {
+  const DOMAINS = [
+    {
+      id: 'computers',
+      name: 'Computer Fundamentals',
+      category: 'SOFTWARE · FOUNDATIONS',
+      img: 'assets/images/program-computers.webp',
+      desc: 'Build rock-solid confidence with how personal computers, operating systems, hardware parts, and digital workflows operate together.',
+      duration: '6 Weeks · 12 Guided Sessions',
+      timing: 'Tue & Thu (5:00 PM – 6:15 PM) or Sat–Sun Morning',
+      trainer: 'Foundations Tech Mentor · Live Guided Demos',
+      level: 'Classes 6–8 · Online & Offline',
+      outcome: 'Outcome: System Architecture Map & Digital Workflow Project',
+      syllabus: [
+        { title: 'Module 1 · Inside the Computer', detail: 'CPU, RAM, storage, motherboard, input/output devices, and how data moves.' },
+        { title: 'Module 2 · Operating Systems & Files', detail: 'File hierarchies, shortcuts, system settings, and clean workspace habits.' },
+        { title: 'Module 3 · Productivity & Safety', detail: 'Safe browsing, digital hygiene, cloud tools, and responsible technology use.' },
+        { title: 'Module 4 · Computational Thinking', detail: 'Step-by-step problem decomposition, flowcharts, and logic puzzles.' }
+      ]
+    },
+    {
+      id: 'coding',
+      name: 'Coding & Programming',
+      category: 'SOFTWARE · LOGIC & PYTHON',
+      img: 'assets/images/program-coding.webp',
+      desc: 'Master programming logic, Python fundamentals, and structured problem solving through interactive exercises and mini software builds.',
+      duration: '10 Weeks · 20 Guided Sessions',
+      timing: 'Mon & Wed (5:30 PM – 7:00 PM) or Weekend Lab Batch',
+      trainer: 'Software & Python Mentor · Live Code Reviews',
+      level: 'Classes 7–12 · Online & Offline',
+      outcome: 'Outcome: Custom Python Game or Utility Application',
+      syllabus: [
+        { title: 'Module 1 · Logic, Variables & Types', detail: 'Writing first Python scripts, expressions, input/output, and clean syntax.' },
+        { title: 'Module 2 · Conditions & Loops', detail: 'Branching decisions, while/for loops, and pattern-building exercises.' },
+        { title: 'Module 3 · Functions & Data Structures', detail: 'Reusable functions, lists, dictionaries, and modular program design.' },
+        { title: 'Module 4 · Debugging & Mini App', detail: 'Tracing errors, testing edge cases, and building a complete quiz or utility.' }
+      ]
+    },
+    {
+      id: 'web',
+      name: 'Web Development',
+      category: 'SOFTWARE · CREATIVE CODING',
+      img: 'assets/images/program-web.webp',
+      desc: 'Design and build clean, responsive websites and interactive browser tools from scratch using HTML, CSS, and JavaScript.',
+      duration: '10 Weeks · 20 Guided Sessions',
+      timing: 'Tue & Thu (6:00 PM – 7:30 PM) or Sat Afternoon Batch',
+      trainer: 'Frontend & Web Mentor · Project Critiques',
+      level: 'Classes 8–12 · Online & Offline',
+      outcome: 'Outcome: Responsive Personal Portfolio or Interactive Web Tool',
+      syllabus: [
+        { title: 'Module 1 · Semantic HTML5', detail: 'Page structure, headings, accessible forms, media, and navigation.' },
+        { title: 'Module 2 · Modern CSS & Layouts', detail: 'Flexbox, CSS Grid, typography, glass/card styling, and mobile responsiveness.' },
+        { title: 'Module 3 · JavaScript Interactivity', detail: 'DOM manipulation, events, dynamic state, and interactive UI components.' },
+        { title: 'Module 4 · Portfolio Showcase', detail: 'Polishing, testing across screen sizes, and presenting your live webpage.' }
+      ]
+    },
+    {
+      id: 'networking',
+      name: 'Networking',
+      category: 'SOFTWARE · CONNECTED SYSTEMS',
+      img: 'assets/images/program-networking.webp',
+      desc: 'Understand how devices communicate over local networks and the global internet — from routers and IP addresses to safe connectivity.',
+      duration: '6 Weeks · 12 Guided Sessions',
+      timing: 'Wed & Fri (5:30 PM – 6:45 PM) or Sunday Batch',
+      trainer: 'Systems & Network Mentor · Visual Labs',
+      level: 'Classes 8–12 · Online & Offline',
+      outcome: 'Outcome: Conceptual Home/School Network Architecture Blueprint',
+      syllabus: [
+        { title: 'Module 1 · How Networks Connect', detail: 'LAN, WAN, Wi-Fi, switches, routers, and wired vs wireless links.' },
+        { title: 'Module 2 · IP Addressing & DNS', detail: 'How devices find each other using IP addresses, packets, and domain names.' },
+        { title: 'Module 3 · Servers, Clients & Web', detail: 'What happens when you open a website — requests, responses, and ports.' },
+        { title: 'Module 4 · Network Safety', detail: 'Safe Wi-Fi practices, firewalls, encryption basics, and responsible access.' }
+      ]
+    },
+    {
+      id: 'electronics',
+      name: 'Electronics',
+      category: 'HARDWARE · PRACTICAL ENGINEERING',
+      img: 'assets/images/program-electronics.webp',
+      desc: 'Experiment safely with low-voltage circuits, breadboards, sensors, and microcontroller principles to bridge code and physical hardware.',
+      duration: '8 Weeks · 16 Hands-on Sessions',
+      timing: 'Sat & Sun (10:30 AM – 12:00 PM) or Weekday Lab Slot',
+      trainer: 'Electronics Lab Instructor · Supervised Low-Voltage Bench',
+      level: 'Classes 7–12 · Offline & Guided Kit Online',
+      outcome: 'Outcome: Sensor-Driven Low-Voltage Indicator Prototype',
+      syllabus: [
+        { title: 'Module 1 · Safe Low-Voltage Basics', detail: 'Voltage, current, resistance, polarity, and safe breadboard wiring.' },
+        { title: 'Module 2 · Core Components', detail: 'LEDs, resistors, switches, buzzers, potentiometers, and circuit diagrams.' },
+        { title: 'Module 3 · Sensors & Inputs', detail: 'Reading light, temperature, and distance sensors with analog/digital signals.' },
+        { title: 'Module 4 · Microcontroller Control', detail: 'Writing simple control logic to trigger physical outputs reliably.' }
+      ]
+    },
+    {
+      id: 'robotics',
+      name: 'Robotics',
+      category: 'HARDWARE · MACHINES & MOTION',
+      img: 'assets/images/program-robotics.webp',
+      desc: 'Combine mechanical chassis assembly, motors, drivers, sensors, and control code to build and test programmable robotic vehicles.',
+      duration: '12 Weeks · 24 Guided Sessions',
+      timing: 'Sat & Sun (2:00 PM – 3:45 PM) or Thu–Fri Evening',
+      trainer: 'Robotics Engineering Mentor · Hardware & Code Integration',
+      level: 'Classes 7–12 · Offline Lab / Guided Kit',
+      outcome: 'Outcome: Tested Programmable / Obstacle-Avoiding Robot Car',
+      syllabus: [
+        { title: 'Module 1 · Chassis & Mechanics', detail: 'Frame assembly, wheels, gear ratios, balance, and power distribution.' },
+        { title: 'Module 2 · Motors & Drivers', detail: 'Controlling DC/servo motors, speed, direction, and turning logic.' },
+        { title: 'Module 3 · Ultrasonic & IR Sensing', detail: 'Detecting obstacles and paths to make autonomous movement decisions.' },
+        { title: 'Module 4 · Rover Testing & Tuning', detail: 'Calibrating turns, debugging sensor noise, and live track runs.' }
+      ]
+    },
+    {
+      id: 'iot',
+      name: 'Internet of Things (IoT)',
+      category: 'INTELLIGENT SYSTEMS · CONNECTED TECH',
+      img: 'assets/images/program-iot.webp',
+      desc: 'Build connected sensor systems that monitor environments, stream readings, and trigger smart automation demonstrations.',
+      duration: '10 Weeks · 20 Guided Sessions',
+      timing: 'Mon & Wed (6:30 PM – 8:00 PM) or Weekend Lab Batch',
+      trainer: 'IoT & Embedded Mentor · Sensor-to-Cloud Walkthroughs',
+      level: 'Classes 9–12 · Online & Offline',
+      outcome: 'Outcome: Smart Irrigation or Home Automation Demo',
+      syllabus: [
+        { title: 'Module 1 · IoT Architecture', detail: 'Sensors, microcontrollers, wireless communication, and cloud dashboards.' },
+        { title: 'Module 2 · Environmental Sensing', detail: 'Measuring soil moisture, temperature, humidity, or rain indicators.' },
+        { title: 'Module 3 · Automation Rules', detail: 'Threshold triggers, relay/indicator actions, and alert logic.' },
+        { title: 'Module 4 · Connected Prototype', detail: 'Integrating hardware sensors with a live monitoring display.' }
+      ]
+    },
+    {
+      id: 'ai',
+      name: 'Artificial Intelligence',
+      category: 'INTELLIGENT SYSTEMS · EMERGING TECH',
+      img: 'assets/images/program-ai.webp',
+      desc: 'Develop practical AI literacy — understanding data, pattern recognition, beginner classifiers, and responsible, ethical AI use.',
+      duration: '8 Weeks · 16 Guided Sessions',
+      timing: 'Fri (5:30 PM – 7:00 PM) & Sun (11:00 AM – 12:30 PM)',
+      trainer: 'AI & Data Literacy Mentor · Interactive Lab Exercises',
+      level: 'Classes 8–12 · Online & Offline',
+      outcome: 'Outcome: Pattern Classifier or Rule-Based Smart Assistant',
+      syllabus: [
+        { title: 'Module 1 · What AI Really Is', detail: 'Distinguishing traditional rules from data-driven pattern recognition.' },
+        { title: 'Module 2 · Data & Features', detail: 'How datasets are collected, cleaned, labeled, and tested for bias.' },
+        { title: 'Module 3 · Building Simple Models', detail: 'Hands-on text/image pattern classification and logic assistants.' },
+        { title: 'Module 4 · Responsible & Ethical AI', detail: 'Safety, privacy, verification, and human-in-the-loop thinking.' }
+      ]
+    },
+    {
+      id: 'innovation',
+      name: 'Innovation Projects',
+      category: 'INTELLIGENT SYSTEMS · CAPSTONE',
+      img: 'assets/images/program-innovation.webp',
+      desc: 'Bring software, electronics, design thinking, and documentation together to imagine, prototype, test, and present an original solution.',
+      duration: '12 Weeks · 24 Studio Sessions',
+      timing: 'Flexible Studio Slots · Weekend Mentorship Reviews',
+      trainer: 'Multidisciplinary Engineering Mentors · Design Reviews',
+      level: 'Classes 9–12 · Online & Offline Studio',
+      outcome: 'Outcome: Documented Working Prototype & Showcase Pitch',
+      syllabus: [
+        { title: 'Module 1 · Problem Discovery', detail: 'Identifying a real-world need and defining clear engineering goals.' },
+        { title: 'Module 2 · System Architecture', detail: 'Selecting software, sensors, and hardware components with safety checks.' },
+        { title: 'Module 3 · Build, Test & Iterate', detail: 'Rapid prototyping, debugging failures, and improving reliability.' },
+        { title: 'Module 4 · Documentation & Demo', detail: 'Creating technical notes and presenting the solution clearly.' }
+      ]
+    }
+  ];
+
+  const tabsRoot = document.getElementById('prog-detail-tabs');
+  const selectDomain = (id, scrollIntoView = false) => {
+    const d = DOMAINS.find((item) => item.id === id) || DOMAINS[0];
+    document.getElementById('pd-img').src = d.img;
+    document.getElementById('pd-img').alt = d.name + ' visual';
+    document.getElementById('pd-category').textContent = d.category;
+    document.getElementById('pd-title').textContent = d.name;
+    document.getElementById('pd-desc').textContent = d.desc;
+    document.getElementById('pd-duration').textContent = d.duration;
+    document.getElementById('pd-timing').textContent = d.timing;
+    document.getElementById('pd-trainer').textContent = d.trainer;
+    document.getElementById('pd-level').textContent = d.level;
+    document.getElementById('pd-outcome').textContent = d.outcome;
+
+    const sylRoot = document.getElementById('pd-syllabus');
+    sylRoot.replaceChildren(...d.syllabus.map((m) => {
+      const box = document.createElement('div');
+      box.className = 'prog-module';
+      const h = document.createElement('strong');
+      h.textContent = m.title;
+      const p = document.createElement('span');
+      p.textContent = m.detail;
+      box.append(h, p);
+      return box;
+    }));
+
+    tabsRoot.querySelectorAll('button').forEach((btn) => {
+      btn.setAttribute('aria-selected', String(btn.dataset.id === d.id));
+    });
+    document.querySelectorAll('.prog-card-link').forEach((card) => {
+      card.classList.toggle('is-selected', card.dataset.domain === d.id);
+    });
+    if (scrollIntoView) {
+      document.getElementById('domain-details').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  };
+
+  tabsRoot.replaceChildren(...DOMAINS.map((d) => {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.role = 'tab';
+    btn.dataset.id = d.id;
+    btn.textContent = d.name;
+    btn.addEventListener('click', () => selectDomain(d.id, false));
+    return btn;
+  }));
+
+  document.querySelectorAll('.prog-card-link').forEach((card) => {
+    card.addEventListener('click', () => selectDomain(card.dataset.domain, true));
+    card.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        selectDomain(card.dataset.domain, true);
+      }
+    });
+  });
+
+  const params = new URLSearchParams(window.location.search);
+  selectDomain(params.get('domain') || 'computers', false);
+
   const toggle = document.getElementById('menu-toggle');
   const nav = document.getElementById('mobile-nav');
   if (toggle && nav) {
