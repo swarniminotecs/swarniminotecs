@@ -87,10 +87,20 @@
     setTimeout(() => { if (!out.classList.contains('active')) out.classList.remove('exiting'); if (!aOut.classList.contains('active')) aOut.classList.remove('exiting') }, 950);
     prefetch(i);
   }
-  $('#prev-scene').addEventListener('click', () => selectScene(desired - 1)); $('#next-scene').addEventListener('click', () => selectScene(desired + 1));
-  stage.addEventListener('keydown', e => { if (e.target.closest('a,button,input,select,textarea')) return; if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); selectScene(desired + (e.key === 'ArrowLeft' ? -1 : 1)); } });
+  let heroAutoTimer = null;
+  function resetHeroAuto() {
+    clearInterval(heroAutoTimer);
+    if (reduced.matches) return;
+    heroAutoTimer = setInterval(() => {
+      if (document.hidden || hero.classList.contains('offscreen') || $$('dialog').some(d => d.open)) return;
+      selectScene(desired + 1);
+    }, 2500);
+  }
+  resetHeroAuto();
+  $('#prev-scene').addEventListener('click', () => { selectScene(desired - 1); resetHeroAuto(); }); $('#next-scene').addEventListener('click', () => { selectScene(desired + 1); resetHeroAuto(); });
+  stage.addEventListener('keydown', e => { if (e.target.closest('a,button,input,select,textarea')) return; if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); selectScene(desired + (e.key === 'ArrowLeft' ? -1 : 1)); resetHeroAuto(); } });
   stage.addEventListener('pointerdown', e => { if (e.button !== 0 || e.target.closest('a,button')) return; pointer = { x: e.clientX, y: e.clientY, id: e.pointerId }; try { stage.setPointerCapture(e.pointerId) } catch { } });
-  stage.addEventListener('pointerup', e => { if (!pointer || pointer.id !== e.pointerId) return; const dx = e.clientX - pointer.x, dy = e.clientY - pointer.y; pointer = null; if (Math.abs(dx) > 65 && Math.abs(dx) > Math.abs(dy) * 1.3) selectScene(desired + (dx < 0 ? 1 : -1)); });
+  stage.addEventListener('pointerup', e => { if (!pointer || pointer.id !== e.pointerId) return; const dx = e.clientX - pointer.x, dy = e.clientY - pointer.y; pointer = null; if (Math.abs(dx) > 65 && Math.abs(dx) > Math.abs(dy) * 1.3) { selectScene(desired + (dx < 0 ? 1 : -1)); resetHeroAuto(); } });
   stage.addEventListener('pointercancel', () => { pointer = null });
   let frame = 0, lastPointer;
   stage.addEventListener('pointermove', e => { if (reduced.matches || e.pointerType !== 'mouse') return; lastPointer = { x: e.clientX, y: e.clientY }; if (frame) return; frame = requestAnimationFrame(() => { frame = 0; if (!lastPointer) return; const r = stage.getBoundingClientRect(), x = (lastPointer.x - r.left) / r.width - .5, y = (lastPointer.y - r.top) / r.height - .5; art.style.setProperty('--mx', (x * 27) + 'px'); art.style.setProperty('--my', (y * 22) + 'px'); art.style.setProperty('--rx', (x * 5) + 'deg'); ambient.style.setProperty('--mx', (x * 18) + 'px'); ambient.style.setProperty('--my', (y * 14) + 'px'); }); });
@@ -254,35 +264,101 @@
     document.documentElement.classList.add('motion-enabled');
     const observe = new IntersectionObserver(entries => entries.forEach(e => { if (e.isIntersecting) { e.target.classList.remove('pending'); observe.unobserve(e.target); } }), { threshold: .1 });
     $$('.section-heading,.intro-inner').forEach(el => { el.classList.add('reveal', 'pending'); observe.observe(el); });
-    const enterRatio = window.innerWidth <= 760 ? .25 : .55;
+    const isMobile = window.innerWidth <= 760;
+    const enterRatio = isMobile ? .22 : .55;
+    const exitRatio = isMobile ? .05 : .15;
     function observeReplay(el, onEnter, onExit) {
       if (!el) return;
       el.classList.add('pending');
+      onExit(el);
       const obs = new IntersectionObserver(entries => entries.forEach(e => {
         if (e.intersectionRatio >= enterRatio) {
           if (e.target.classList.contains('pending')) {
             e.target.classList.remove('pending');
             onEnter(e.target);
           }
-        } else if (e.intersectionRatio <= .05) {
+        } else if (e.intersectionRatio <= exitRatio) {
           if (!e.target.classList.contains('pending')) {
             e.target.classList.add('pending');
             onExit(e.target);
           }
         }
-      }), { threshold: [.05, enterRatio], rootMargin: '0px 0px -8% 0px' });
+      }), { threshold: [exitRatio, enterRatio], rootMargin: '0px 0px -8% 0px' });
       obs.observe(el);
     }
     const pillars = $('.ecosystem-pillars');
     if (pillars) pillars.classList.add('reveal');
     observeReplay(pillars, el => el.classList.add('entered'), el => el.classList.remove('entered'));
-    observeReplay($('#program-grid'), el => restart(el, 'cards-slide-in'), el => el.classList.remove('cards-slide-in'));
+    if (isMobile) {
+      const pg = $('#program-grid');
+      if (pg) pg.classList.remove('cards-slide-in');
+      const mobileCardObs = new IntersectionObserver(entries => entries.forEach(e => {
+        if (e.intersectionRatio >= .22) {
+          if (e.target.classList.contains('card-pending')) {
+            e.target.classList.remove('card-pending');
+            e.target.classList.add('card-entered');
+          }
+        } else if (e.intersectionRatio <= .05) {
+          if (!e.target.classList.contains('card-pending')) {
+            e.target.classList.add('card-pending');
+            e.target.classList.remove('card-entered');
+          }
+        }
+      }), { threshold: [.05, .22], rootMargin: '0px 0px -6% 0px' });
+      const watchProgramCards = () => {
+        if (pg) pg.classList.remove('cards-slide-in');
+        $$('#program-grid .program-card').forEach(c => { c.classList.add('card-pending'); c.classList.remove('card-entered'); mobileCardObs.observe(c); });
+      };
+      watchProgramCards();
+      if (pg) new MutationObserver(watchProgramCards).observe(pg, { childList: true });
+    } else {
+      observeReplay($('#program-grid'), el => restart(el, 'cards-slide-in'), el => el.classList.remove('cards-slide-in'));
+    }
     observeReplay($('#journey-panel'), el => el.classList.add('entered'), el => el.classList.remove('entered'));
     observeReplay($('.project-showcase'), el => el.classList.add('entered'), el => el.classList.remove('entered'));
     observeReplay($('.exp-glass-card'), el => el.classList.add('entered'), el => el.classList.remove('entered'));
     observeReplay($('.goinjob-flow'), el => el.classList.add('entered'), el => el.classList.remove('entered'));
     if (ezTabs) ezTabs.classList.add('pending');
     observeReplay($('.ez-showcase'), el => { el.classList.add('entered'); if (ezTabs) { ezTabs.classList.remove('pending'); ezTabs.classList.add('entered'); } }, el => { el.classList.remove('entered'); if (ezTabs) { ezTabs.classList.add('pending'); ezTabs.classList.remove('entered'); } });
+    observeReplay($('#vision'), el => el.classList.add('entered'), el => el.classList.remove('entered'));
+    const visionEl = $('#vision');
+    if (visionEl) {
+      const vImgs = $$('.vision-image', visionEl), vCap = $('#vision-caption'), vBar = $('#vision-reel-fill');
+      const vLabels = ['Aerospace & Propulsion', 'Space & Autonomous Robotics', 'Future R&D Aspiration'];
+      let vIdx = 0;
+      const playVisionBar = () => { if (vBar) restart(vBar, 'running'); };
+      playVisionBar();
+      if (vImgs.length > 1 && !reduced.matches) {
+        setInterval(() => {
+          vImgs[vIdx].classList.remove('active');
+          vIdx = (vIdx + 1) % vImgs.length;
+          void vImgs[vIdx].offsetWidth;
+          vImgs[vIdx].classList.add('active');
+          if (vCap) vCap.textContent = vLabels[vIdx] || '';
+          playVisionBar();
+        }, 3600);
+      }
+      let lastY = window.scrollY, wasBelow = false;
+      window.addEventListener('scroll', () => {
+        const y = window.scrollY, up = y < lastY;
+        const atBottom = y + window.innerHeight >= document.documentElement.scrollHeight - 40;
+        const r = visionEl.getBoundingClientRect();
+        if (atBottom || r.top < -40) wasBelow = true;
+        if (up && wasBelow && r.top >= -20 && r.bottom > window.innerHeight * .35) {
+          wasBelow = false;
+          visionEl.classList.remove('pending', 'entered');
+          void visionEl.offsetWidth;
+          visionEl.classList.add('entered');
+        }
+        lastY = y;
+      }, { passive: true });
+    }
+    observeReplay(hero, () => playHeroEntrance(), () => {
+      if (sceneEls[index]) sceneEls[index].classList.remove('active');
+      if (ambientEls[index]) ambientEls[index].classList.remove('active');
+      $('#hero-copy')?.classList.remove('copy-in');
+      $('.world-card')?.classList.remove('copy-in');
+    });
     observeReplay($('.closing-glass'), el => el.classList.add('entered'), el => el.classList.remove('entered'));
     observeReplay($('.footer'), el => el.classList.add('entered'), el => el.classList.remove('entered'));
     const motion = new IntersectionObserver(entries => { for (const entry of entries) hero.classList.toggle('offscreen', !entry.isIntersecting) }, { threshold: 0 }); motion.observe(hero);
@@ -292,9 +368,23 @@
     });
   }
   document.addEventListener('visibilitychange', () => hero.classList.toggle('page-hidden', document.hidden));
-  if (!reduced.matches) {
-    let seen = false; try { seen = sessionStorage.getItem('swarnim.intro.v1') === '1'; sessionStorage.setItem('swarnim.intro.v1', '1'); } catch { }
-    if (!seen) { const intro = create('div', 'intro-screen'); intro.setAttribute('aria-label', 'Swarnim Inotecs introduction'); const word = create('div', 'intro-wordmark', 'SWARNIM'); word.append(create('span', '', ' INOTECS'), create('small', '', 'LEARN TECHNOLOGY. BUILD THE FUTURE.')); const skip = create('button', 'intro-skip', 'Skip intro'); skip.type = 'button'; skip.addEventListener('click', () => intro.remove()); intro.append(word, skip); document.body.append(intro); setTimeout(() => intro.remove(), 1700); }
+  function playHeroEntrance() {
+    const incoming = sceneEls[index], aIn = ambientEls[index];
+    if (incoming) {
+      incoming.classList.remove('active', 'exiting');
+      incoming.style.setProperty('--dir', '94px');
+      void incoming.offsetWidth;
+      incoming.classList.add('active');
+    }
+    if (aIn) {
+      aIn.classList.remove('active', 'exiting');
+      void aIn.offsetWidth;
+      aIn.classList.add('active');
+    }
+    restart($('#scene-word'), 'word-in');
+    restart($('#hero-copy'), 'copy-in');
+    const wc = $('.world-card');
+    if (wc) restart(wc, 'copy-in');
   }
   $('#year').textContent = new Date().getFullYear();
 })();
