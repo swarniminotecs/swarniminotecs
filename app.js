@@ -323,19 +323,21 @@
     observeReplay($('#vision'), el => el.classList.add('entered'), el => el.classList.remove('entered'));
     const visionEl = $('#vision');
     if (visionEl) {
-      const vImgs = $$('.vision-image', visionEl), vCap = $('#vision-caption'), vBar = $('#vision-reel-fill');
-      const vLabels = ['Aerospace & Propulsion', 'Space & Autonomous Robotics', 'Future R&D Aspiration'];
+      const vImgs = $$('.vision-image', visionEl), vBar = $('#vision-reel-fill');
       let vIdx = 0;
       const playVisionBar = () => { if (vBar) restart(vBar, 'running'); };
       playVisionBar();
       if (vImgs.length > 1 && !reduced.matches) {
         setInterval(() => {
-          vImgs[vIdx].classList.remove('active');
+          const oldImg = vImgs[vIdx];
+          vImgs.forEach(im => im.classList.remove('prev'));
+          oldImg.classList.remove('active');
+          oldImg.classList.add('prev');
           vIdx = (vIdx + 1) % vImgs.length;
           void vImgs[vIdx].offsetWidth;
           vImgs[vIdx].classList.add('active');
-          if (vCap) vCap.textContent = vLabels[vIdx] || '';
           playVisionBar();
+          setTimeout(() => oldImg.classList.remove('prev'), 1450);
         }, 3600);
       }
       let lastY = window.scrollY, wasBelow = false;
