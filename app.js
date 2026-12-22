@@ -127,7 +127,7 @@
   const gradeTabs = $('#grade-tabs');
   let gradeIndex = 0, gradeTimer = null;
   grades.forEach((g, i) => { const b = create('button'); b.id = 'grade-' + g.grade; b.type = 'button'; b.setAttribute('role', 'tab'); b.setAttribute('aria-controls', 'journey-panel'); b.setAttribute('aria-selected', String(i === 0)); b.tabIndex = i === 0 ? 0 : -1; b.append(create('span', 'timeline-node', String(g.grade).padStart(2, '0')), create('small', '', 'Class ' + g.grade)); b.addEventListener('click', () => { chooseGrade(i); syncGradeAuto(); }); b.addEventListener('keydown', e => { let to; if (e.key === 'ArrowRight') to = (i + 1) % grades.length; if (e.key === 'ArrowLeft') to = (i + grades.length - 1) % grades.length; if (e.key === 'Home') to = 0; if (e.key === 'End') to = grades.length - 1; if (to !== undefined) { e.preventDefault(); chooseGrade(to); syncGradeAuto(); $('#grade-' + grades[to].grade).focus(); } }); gradeTabs.append(b); });
-  function chooseGrade(i) { gradeIndex = i; const g = grades[i]; activeGrade = g; $$('#grade-tabs button').forEach((b, k) => { b.setAttribute('aria-selected', String(k === i)); b.tabIndex = k === i ? 0 : -1 }); $('#journey-panel').setAttribute('aria-labelledby', 'grade-' + g.grade); $('#grade-caption').textContent = 'CLASS ' + g.grade + ' · ' + g.tag.toUpperCase(); $('#grade-title').textContent = g.title; $('#grade-description').textContent = g.description; $('#grade-skills').replaceChildren(...g.skills.map(s => create('span', '', s))); $('#grade-image').src = imagePath('program-' + g.image); $('#grade-image').alt = 'Illustrative technology visual for Class ' + g.grade; restart($('#journey-panel'), 'panel-in'); }
+  function chooseGrade(i) { const dir = i > gradeIndex ? 'swap-next' : (i < gradeIndex ? 'swap-prev' : ''); gradeIndex = i; const g = grades[i]; activeGrade = g; $$('#grade-tabs button').forEach((b, k) => { b.setAttribute('aria-selected', String(k === i)); b.tabIndex = k === i ? 0 : -1 }); const panel = $('#journey-panel'); panel.setAttribute('aria-labelledby', 'grade-' + g.grade); $('#grade-caption').textContent = 'CLASS ' + g.grade + ' · ' + g.tag.toUpperCase(); $('#grade-title').textContent = g.title; $('#grade-description').textContent = g.description; $('#grade-skills').replaceChildren(...g.skills.map(s => create('span', '', s))); $('#grade-image').src = imagePath('program-' + g.image); $('#grade-image').alt = 'Illustrative technology visual for Class ' + g.grade; panel.classList.remove('swap-next', 'swap-prev', 'panel-in'); if (dir) restart(panel, dir); }
   chooseGrade(0);
   function syncGradeAuto() { clearInterval(gradeTimer); gradeTimer = null; if (reduced.matches || document.hidden) return; gradeTimer = setInterval(() => chooseGrade((gradeIndex + 1) % grades.length), 2000); }
   if (!reduced.matches) { document.addEventListener('visibilitychange', syncGradeAuto); syncGradeAuto(); }
@@ -153,13 +153,29 @@
   attachCardTilt($('#project-featured'));
   $('#proj-open').addEventListener('click', () => { window.location.href = 'projects.html#showcase'; });
   const audienceData = {
-    students: { desc: 'Understand how real technology works and build software, circuits, robots and original projects through guided online and offline labs.', bullets: ['Age-appropriate Class 6–12 progression', 'Software & hardware integrated together', 'B2C online & offline guided classes', 'Hands-on projects & problem solving'], cta: 'Explore a demo class →', role: 'student' },
-    parents: { desc: 'Encourage constructive, future-relevant skill development, creativity and confident problem solving for your child.', bullets: ['Meaningful use of technology', 'Structured Class 6–12 roadmap', 'Safe, supervised low-voltage labs', 'Online & offline learning options'], cta: 'Request a demo preview →', role: 'parent' },
-    schools: { desc: 'Collaborate on structured technology programs, robotics workshops, STEM clubs and practical innovation lab activities.', bullets: ['Structured school tech programs', 'Robotics & AI awareness workshops', 'STEM clubs & project showcases', 'Tailored institutional collaboration'], cta: 'Explore school collaboration →', role: 'school' }
+    students: { img: 'assets/images/learning.webp', caption: 'Illustrative learning environment', alt: 'Indian teenagers learning supervised robotics and programming in a technology classroom', desc: 'Understand how real technology works and build software, circuits, robots and original projects through guided online and offline labs.', bullets: ['Age-appropriate Class 6–12 progression', 'Software & hardware integrated together', 'B2C online & offline guided classes', 'Hands-on projects & problem solving'], cta: 'Explore a demo class →', role: 'student' },
+    parents: { img: 'assets/images/program-electronics.webp', caption: 'Safe, supervised low-voltage labs', alt: 'Safe low-voltage breadboard, microcontroller and sensor kit for supervised student learning', desc: 'Encourage constructive, future-relevant skill development, creativity and confident problem solving for your child.', bullets: ['Meaningful use of technology', 'Structured Class 6–12 roadmap', 'Safe, supervised low-voltage labs', 'Online & offline learning options'], cta: 'Request a demo preview →', role: 'parent' },
+    schools: { img: 'assets/images/Students Programming Robots in a Futuristic Lab-4.png', caption: 'Structured school STEM & robotics lab', alt: 'School students collaborating with a mentor in a structured STEM and robotics lab', desc: 'Collaborate on structured technology programs, robotics workshops, STEM clubs and practical innovation lab activities.', bullets: ['Structured school tech programs', 'Robotics & AI awareness workshops', 'STEM clubs & project showcases', 'Tailored institutional collaboration'], cta: 'Explore school collaboration →', role: 'school' }
   };
+  const expTabs = $('.exp-tabs'), expGlider = expTabs ? create('span', 'exp-glider') : null;
+  if (expTabs && expGlider) { expGlider.setAttribute('aria-hidden', 'true'); expTabs.prepend(expGlider); }
+  function moveExpGlider(btn) {
+    if (!expTabs || !btn) return;
+    expTabs.style.setProperty('--exp-x', btn.offsetLeft + 'px');
+    expTabs.style.setProperty('--exp-y', btn.offsetTop + 'px');
+    expTabs.style.setProperty('--exp-w', btn.offsetWidth + 'px');
+    expTabs.style.setProperty('--exp-h', btn.offsetHeight + 'px');
+  }
+  moveExpGlider($('[data-audience][aria-selected="true"]'));
+  window.addEventListener('resize', () => moveExpGlider($('[data-audience][aria-selected="true"]')));
   $$('[data-audience]').forEach(btn => btn.addEventListener('click', () => {
     const d = audienceData[btn.dataset.audience]; if (!d) return;
     $$('[data-audience]').forEach(b => b.setAttribute('aria-selected', String(b === btn)));
+    moveExpGlider(btn);
+    const expImg = $('.experience-photo img'), expCap = $('.experience-photo .image-caption');
+    if (expImg) { expImg.src = d.img; expImg.alt = d.alt; }
+    if (expCap) expCap.textContent = d.caption;
+    restart($('.experience-photo'), 'photo-swap');
     $('#exp-desc').textContent = d.desc;
     $('#exp-bullets').replaceChildren(...d.bullets.map(t => create('li', '', t)));
     const cta = $('#exp-cta'); cta.textContent = d.cta; cta.dataset.role = d.role;
@@ -172,11 +188,25 @@
     earbuds: { img: 'assets/images/concept-earbuds.svg', name: 'Smart Acoustic Earbuds', specs: 'Charging Case · USB-C · Low-Latency Audio', title: 'Precision-engineered personal audio.', desc: 'Intended future consumer audio hardware combining ergonomic industrial design, smart electronics and rigorous safety and quality verification.' },
     minitech: { sprite: 'sprite-sensor', name: 'Modular Mini Tech & IoT', specs: 'Smart Sensors · Robotics Kits · IP Approved', title: 'Student & partner creations, refined.', desc: 'Promising student prototypes and tech-company inventions undergo feasibility, safety and creator/guardian approval before reaching customers on EZtoShop.' }
   };
+  const ezTabs = $('#ez-tabs'), ezGlider = ezTabs ? create('span', 'ez-glider') : null;
+  if (ezTabs && ezGlider) { ezGlider.setAttribute('aria-hidden', 'true'); ezTabs.prepend(ezGlider); }
+  function moveEzGlider(btn) {
+    if (!ezTabs || !btn) return;
+    ezTabs.style.setProperty('--ez-x', btn.offsetLeft + 'px');
+    ezTabs.style.setProperty('--ez-y', btn.offsetTop + 'px');
+    ezTabs.style.setProperty('--ez-w', btn.offsetWidth + 'px');
+    ezTabs.style.setProperty('--ez-h', btn.offsetHeight + 'px');
+  }
+  moveEzGlider($('[data-ez][aria-selected="true"]'));
+  window.addEventListener('resize', () => moveEzGlider($('[data-ez][aria-selected="true"]')));
   $$('[data-ez]').forEach(btn => btn.addEventListener('click', () => {
     const d = ezData[btn.dataset.ez]; if (!d) return;
     $$('[data-ez]').forEach(b => b.setAttribute('aria-selected', String(b === btn)));
+    moveEzGlider(btn);
     $('#ez-sprite').src = d.img || imagePath(d.sprite); $('#ez-concept-name').textContent = d.name; $('#ez-specs').textContent = d.specs; $('#ez-title').textContent = d.title; $('#ez-desc').textContent = d.desc;
-    restart($('#ez-showcase'), 'panel-in');
+    const ezBox = $('#ez-showcase');
+    ezBox.classList.remove('entered');
+    restart(ezBox, 'panel-in');
   }));
   attachCardTilt($('#ez-showcase'));
   // Native modal dialogs retain keyboard, focus and Escape support.
@@ -223,7 +253,38 @@
   if ('IntersectionObserver' in window && !reduced.matches) {
     document.documentElement.classList.add('motion-enabled');
     const observe = new IntersectionObserver(entries => entries.forEach(e => { if (e.isIntersecting) { e.target.classList.remove('pending'); observe.unobserve(e.target); } }), { threshold: .1 });
-    $$('.section-heading,.intro-inner,.ecosystem-pillars,.exp-glass-card,.goinjob-flow,.ez-showcase,.closing-glass').forEach(el => { el.classList.add('reveal', 'pending'); observe.observe(el); });
+    $$('.section-heading,.intro-inner').forEach(el => { el.classList.add('reveal', 'pending'); observe.observe(el); });
+    const enterRatio = window.innerWidth <= 760 ? .25 : .55;
+    function observeReplay(el, onEnter, onExit) {
+      if (!el) return;
+      el.classList.add('pending');
+      const obs = new IntersectionObserver(entries => entries.forEach(e => {
+        if (e.intersectionRatio >= enterRatio) {
+          if (e.target.classList.contains('pending')) {
+            e.target.classList.remove('pending');
+            onEnter(e.target);
+          }
+        } else if (e.intersectionRatio <= .05) {
+          if (!e.target.classList.contains('pending')) {
+            e.target.classList.add('pending');
+            onExit(e.target);
+          }
+        }
+      }), { threshold: [.05, enterRatio], rootMargin: '0px 0px -8% 0px' });
+      obs.observe(el);
+    }
+    const pillars = $('.ecosystem-pillars');
+    if (pillars) pillars.classList.add('reveal');
+    observeReplay(pillars, el => el.classList.add('entered'), el => el.classList.remove('entered'));
+    observeReplay($('#program-grid'), el => restart(el, 'cards-slide-in'), el => el.classList.remove('cards-slide-in'));
+    observeReplay($('#journey-panel'), el => el.classList.add('entered'), el => el.classList.remove('entered'));
+    observeReplay($('.project-showcase'), el => el.classList.add('entered'), el => el.classList.remove('entered'));
+    observeReplay($('.exp-glass-card'), el => el.classList.add('entered'), el => el.classList.remove('entered'));
+    observeReplay($('.goinjob-flow'), el => el.classList.add('entered'), el => el.classList.remove('entered'));
+    if (ezTabs) ezTabs.classList.add('pending');
+    observeReplay($('.ez-showcase'), el => { el.classList.add('entered'); if (ezTabs) { ezTabs.classList.remove('pending'); ezTabs.classList.add('entered'); } }, el => { el.classList.remove('entered'); if (ezTabs) { ezTabs.classList.add('pending'); ezTabs.classList.remove('entered'); } });
+    observeReplay($('.closing-glass'), el => el.classList.add('entered'), el => el.classList.remove('entered'));
+    observeReplay($('.footer'), el => el.classList.add('entered'), el => el.classList.remove('entered'));
     const motion = new IntersectionObserver(entries => { for (const entry of entries) hero.classList.toggle('offscreen', !entry.isIntersecting) }, { threshold: 0 }); motion.observe(hero);
     $$('.pillar-card').forEach(card => {
       card.addEventListener('pointermove', e => { if (e.pointerType !== 'mouse') return; const r = card.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5; card.style.setProperty('--rx', (-y * 8) + 'deg'); card.style.setProperty('--ry', (x * 8) + 'deg'); card.style.setProperty('--px', (e.clientX - r.left) + 'px'); card.style.setProperty('--py', (e.clientY - r.top) + 'px'); });
