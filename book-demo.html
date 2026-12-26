@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#071425">
+  <meta name="description" content="Book a guided demo session with Swarnim Inotecs for Classes 6–12 coding, robotics, electronics, IoT, and AI programs.">
+  <title>Book a Demo Session — Swarnim Inotecs</title>
+  <link rel="icon" type="image/png" href="assets/images/logo2.png">
+  <link rel="preload" href="assets/fonts/BarlowCondensed_700Bold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="about-page" style="--hero-bg:#071425;--hero-tone:#143e6e;--hero-accent:#69d5ff">
+<a class="skip-link" href="#demo-form-section">Skip to booking form</a>
+
+<header class="about-header-wrap">
+  <div class="header container">
+    <a href="index.html" class="brand" aria-label="Swarnim Inotecs home">
+      <img class="brand-logo" src="assets/images/logo2.png" alt="">
+      <span class="brand-type">SWARNIM<span> INOTECS</span></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <a href="about.html">About</a>
+      <a href="programs.html">Programs</a>
+      <a href="learning-path.html">Learning path</a>
+      <a href="projects.html">Projects</a>
+      <a href="ecosystem.html">Ecosystem</a>
+    </nav>
+    <div class="header-actions">
+      <a class="header-cta" href="index.html">Back to Home</a>
+      <button class="menu-toggle" id="menu-toggle" aria-controls="mobile-nav" aria-expanded="false" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" hidden aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="programs.html">Programs</a>
+      <a href="learning-path.html">Learning path</a>
+      <a href="projects.html">Projects</a>
+      <a href="ecosystem.html">Ecosystem</a>
+    </nav>
+  </div>
+</header>
+
+<main id="demo-form-section">
+  <section class="about-hero book-demo-hero">
+    <div class="hero-atmosphere" aria-hidden="true"></div>
+    <div class="hero-grid" aria-hidden="true"></div>
+    <div class="container book-demo-grid">
+      <div class="book-demo-info">
+        <p class="hero-kicker"><span class="kicker-rule"></span><span>BOOK A DEMO SESSION</span></p>
+        <h1>Experience Swarnim <em>hands-on learning.</em></h1>
+        <p class="about-lead">Schedule a guided demo class for Classes 6–12 or a school workshop discussion. Choose your course, comfortable timing slot, and preferred 6-month+ learning track.</p>
+
+        <div class="book-highlights">
+          <div class="book-highlight-item"><strong>5 Classes / Week</strong><span>3 days Theory (with 3D animations) + 2 days Coding &amp; Hardware Labs</span></div>
+          <div class="book-highlight-item"><strong>Smart LMS + Parent Portal</strong><span>Built-in coding IDE, recorded backups, notes, PTM &amp; separate Parent Portal</span></div>
+          <div class="book-highlight-item"><strong>2-Week Offline Workshop</strong><span>Online students are invited to our branch lab for 2 weeks of project building</span></div>
+          <div class="book-highlight-item"><strong>Dedicated Mentor &amp; Doubts</strong><span>Assigned mentor with regular doubt-clearing sessions</span></div>
+        </div>
+      </div>
+
+      <div class="book-form-card">
+        <div id="demo-form-wrap">
+          <p class="eyebrow">DEMO REGISTRATION</p>
+          <h2>Reserve your <em>session slot.</em></h2>
+          <form class="book-form" id="book-demo-form">
+            <div class="book-form-row">
+              <label>Connecting As
+                <select id="bd-role" required>
+                  <option value="Parent / Guardian">Parent or Guardian</option>
+                  <option value="Student (Classes 6–12)">Student (Classes 6–12)</option>
+                  <option value="School / Institution">School / Institution (Workshop)</option>
+                </select>
+              </label>
+              <label>Class Level
+                <select id="bd-grade" required>
+                  <option value="">Choose class</option>
+                  <option>Class 6</option>
+                  <option>Class 7</option>
+                  <option>Class 8</option>
+                  <option>Class 9</option>
+                  <option>Class 10</option>
+                  <option>Class 11</option>
+                  <option>Class 12</option>
+                  <option>School / Multiple Classes</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="book-form-row">
+              <label>Student / Contact Name
+                <input type="text" id="bd-name" placeholder="Enter your full name" required>
+              </label>
+              <label>Phone / WhatsApp
+                <input type="tel" id="bd-phone" placeholder="+91 98XXXXXXXX" required>
+              </label>
+            </div>
+
+            <div class="book-form-row">
+              <label>Select Course
+                <select id="bd-course" required>
+                  <option value="computers">Computer Fundamentals</option>
+                  <option value="coding">Coding &amp; Programming</option>
+                  <option value="web">Web Development</option>
+                  <option value="networking">Networking</option>
+                  <option value="electronics">Electronics</option>
+                  <option value="robotics">Robotics</option>
+                  <option value="iot">Internet of Things (IoT)</option>
+                  <option value="ai">Artificial Intelligence</option>
+                  <option value="innovation">Innovation Projects</option>
+                </select>
+              </label>
+              <label>Program Duration (Min 6 Months)
+                <select id="bd-duration" required>
+                  <option value="6 Months">6 Months (~120 Sessions + 2-Week Offline Workshop)</option>
+                  <option value="9 Months">9 Months (~180 Sessions + 2-Week Offline Workshop)</option>
+                  <option value="12 Months">12 Months (~240 Sessions + 2-Week Offline Workshop)</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="book-form-row">
+              <label>Learning Mode
+                <select id="bd-mode" required>
+                  <option value="Online + 2-Week Offline Project Workshop">Online + 2-Week Offline Project Workshop</option>
+                  <option value="Offline at Branch Lab">Offline at Branch Lab</option>
+                  <option value="School Campus Workshop">School Campus Workshop</option>
+                </select>
+              </label>
+              <label>Comfortable Timing Slot
+                <select id="bd-timing" required>
+                  <option value="Flexible Evening (After School)">Flexible Evening (After School)</option>
+                  <option value="Flexible Morning Slot">Flexible Morning Slot</option>
+                  <option value="Weekend Batch (Sat–Sun)">Weekend Batch (Sat–Sun)</option>
+                </select>
+              </label>
+            </div>
+
+            <label>Learning Goals / Questions (Optional)
+              <textarea id="bd-notes" rows="3" placeholder="Share any interests, questions or preferred days..."></textarea>
+            </label>
+
+            <button class="primary-btn book-submit-btn" type="submit">Book My Demo Session →</button>
+          </form>
+        </div>
+
+        <div class="book-success" id="demo-success" hidden>
+          <div class="success-symbol">✓</div>
+          <h3>Demo Session Request Ready</h3>
+          <p>Your demo session details have been prepared. Our mentor team will reach out to confirm your comfortable slot.</p>
+          <dl id="bd-summary"></dl>
+          <div class="book-success-actions">
+            <button class="primary-btn" type="button" id="bd-edit">Edit Details</button>
+            <a class="outline-btn" href="programs.html">Back to Programs</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-main">
+    <div>
+      <a href="index.html" class="brand"><img class="brand-logo" src="assets/images/logo2.png" alt="" loading="lazy"><span class="brand-type">SWARNIM<span> INOTECS</span></span></a>
+      <p>Swarnim Inotecs Private Limited<br>Learn. Experiment. Create. Innovate.</p>
+    </div>
+    <div>
+      <p class="footer-col-title">ECOSYSTEM</p>
+      <nav aria-label="Ecosystem links"><a href="programs.html">Swarnim School of Technology</a><a href="ecosystem.html#goinjob">Goinjob</a><a href="ecosystem.html#eztoshop">EZtoShop</a><a href="ecosystem.html">All Verticals</a></nav>
+    </div>
+    <div>
+      <p class="footer-col-title">EXPLORE</p>
+      <nav aria-label="Explore links"><a href="about.html">About</a><a href="programs.html">Programs</a><a href="learning-path.html">Learning Path</a><a href="projects.html">Projects</a></nav>
+    </div>
+    <div class="footer-contact">
+      <p class="footer-col-title">CONTACT</p>
+      <a href="tel:+918863930355">+91 88639 30355</a>
+      <a href="mailto:career@swarniminotecs.com">career@swarniminotecs.com</a>
+      <a href="https://swarniminotecs.com" target="_blank" rel="noopener noreferrer" class="footer-site">swarniminotecs.com</a>
+      <span class="footer-address">Sarsaulla, Motihari, East Champaran, Bihar – 845302</span>
+    </div>
+  </div>
+  <div class="container footer-bottom"><span>© <span id="year">2026</span> Swarnim Inotecs Private Limited.</span><span>Classes 6–12 · Online, Branch Labs &amp; School Campus Workshops.</span></div>
+</footer>
+
+<script>
+(() => {
+  const params = new URLSearchParams(window.location.search);
+  const courseEl = document.getElementById('bd-course');
+  const durEl = document.getElementById('bd-duration');
+  if (params.get('course') && courseEl) courseEl.value = params.get('course');
+  if (params.get('months') && durEl) durEl.value = params.get('months') + ' Months';
+
+  const form = document.getElementById('book-demo-form');
+  const wrap = document.getElementById('demo-form-wrap');
+  const success = document.getElementById('demo-success');
+  const summary = document.getElementById('bd-summary');
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const rows = [
+      ['Connecting As', document.getElementById('bd-role').value],
+      ['Name', document.getElementById('bd-name').value],
+      ['Phone', document.getElementById('bd-phone').value],
+      ['Class', document.getElementById('bd-grade').value],
+      ['Course', courseEl.options[courseEl.selectedIndex].text],
+      ['Duration', durEl.value],
+      ['Mode', document.getElementById('bd-mode').value],
+      ['Timing', document.getElementById('bd-timing').value]
+    ];
+    summary.replaceChildren(...rows.flatMap(([k, v]) => {
+      const dt = document.createElement('dt'); dt.textContent = k;
+      const dd = document.createElement('dd'); dd.textContent = v;
+      return [dt, dd];
+    }));
+    wrap.hidden = true;
+    success.hidden = false;
+  });
+
+  document.getElementById('bd-edit').addEventListener('click', () => {
+    success.hidden = true;
+    wrap.hidden = false;
+  });
+
+  const toggle = document.getElementById('menu-toggle');
+  const nav = document.getElementById('mobile-nav');
+  if (toggle && nav) {
+    toggle.addEventListener('click', () => {
+      const open = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', String(!open));
+      nav.hidden = open;
+    });
+  }
+  const year = document.getElementById('year');
+  if (year) year.textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>

@@ -8,7 +8,7 @@
   <link rel="icon" type="image/png" href="assets/images/logo2.png">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body class="about-page">
+<body class="about-page" style="--hero-bg:#100f28;--hero-tone:#3e326d;--hero-accent:#b5bbff">
 <a class="skip-link" href="#programs-main">Skip to main content</a>
 
 <header class="about-header-wrap">
@@ -53,16 +53,9 @@
           <a class="outline-btn" href="#delivery">B2C &amp; School Models</a>
         </div>
       </div>
-      <aside class="about-summary-card" aria-label="Education highlights">
-        <p class="eyebrow">PRACTICAL FOUNDATION</p>
-        <h3>Beyond Coding Alone</h3>
-        <p>Students learn not only how to write code, but how software interacts with the physical world through safe electronics, sensors, motors, robotics, and connected devices.</p>
-        <div class="flow-pills">
-          <span>Classes 6–12</span>
-          <span>Online &amp; Offline</span>
-          <span>School Labs</span>
-        </div>
-      </aside>
+      <div class="prog-hero-frame">
+        <img src="assets/images/programs-hero.png" alt="Software code and hardware processor integrated together" decoding="async">
+      </div>
     </div>
   </section>
 
@@ -76,93 +69,86 @@
         <p>Select any of the 9 learning domains below to inspect its indicative duration, batch timings, trainer guidance, and module-by-module syllabus.</p>
       </div>
 
-      <div class="prog-detail-tabs" id="prog-detail-tabs" role="tablist" aria-label="Select a learning domain"></div>
+      <div class="prog-detail-tabs" id="prog-course-pills" role="tablist" aria-label="Select a learning domain">
+        <select class="prog-domain-select" id="prog-domain-select" aria-label="All Courses (9)"></select>
+      </div>
 
       <article class="prog-detail-panel" id="prog-detail-panel" role="tabpanel">
-        <div class="prog-detail-top">
-          <div class="prog-detail-intro">
-            <img class="prog-detail-thumb" id="pd-img" src="assets/images/program-computers.webp" alt="">
-            <div>
-              <p class="eyebrow" id="pd-category">SOFTWARE · FOUNDATIONS</p>
-              <h3 id="pd-title">Computer Fundamentals</h3>
-              <p id="pd-desc"></p>
+        <div class="prog-detail-hero">
+          <div class="prog-detail-copy">
+            <p class="eyebrow" id="pd-category">SOFTWARE · FOUNDATIONS</p>
+            <h3 id="pd-title">Computer Fundamentals</h3>
+            <p id="pd-desc"></p>
+            <div class="prog-dur-bar">
+              <span>SELECT DURATION (MIN 6 MONTHS):</span>
+              <div class="prog-dur-pills" id="pd-duration-tabs" role="group" aria-label="Select program duration">
+                <button type="button" data-months="6" aria-pressed="true">6 Months</button>
+                <button type="button" data-months="9" aria-pressed="false">9 Months</button>
+                <button type="button" data-months="12" aria-pressed="false">12 Months</button>
+              </div>
             </div>
+            <a class="primary-btn prog-detail-cta" id="pd-cta" href="book-demo.html">Book a demo session →</a>
           </div>
-          <a class="primary-btn prog-detail-cta" href="index.html#home">Book a demo session →</a>
+          <div class="prog-detail-visual">
+            <img id="pd-img" src="assets/images/program-computers.webp" alt="">
+            <span class="prog-visual-badge">3D Visual Classes · Built-in LMS Lab</span>
+          </div>
         </div>
 
         <div class="prog-meta-grid">
-          <div class="prog-meta-box"><small>INDICATIVE DURATION</small><strong id="pd-duration"></strong></div>
-          <div class="prog-meta-box"><small>BATCH TIMINGS</small><strong id="pd-timing"></strong></div>
-          <div class="prog-meta-box"><small>TRAINER &amp; MENTORSHIP</small><strong id="pd-trainer"></strong></div>
-          <div class="prog-meta-box"><small>IDEAL LEVEL &amp; MODE</small><strong id="pd-level"></strong></div>
+          <div class="prog-meta-box"><small>SELECTED DURATION</small><strong id="pd-duration"></strong></div>
+          <div class="prog-meta-box"><small>FLEXIBLE TIMINGS &amp; SCHEDULE</small><strong id="pd-timing"></strong></div>
+          <div class="prog-meta-box"><small>SMART LMS &amp; PARENT PORTAL</small><strong id="pd-trainer"></strong></div>
+          <div class="prog-meta-box"><small>MENTOR &amp; 2-WEEK WORKSHOP</small><strong id="pd-level"></strong></div>
         </div>
 
         <div class="prog-syllabus-wrap">
           <div class="prog-syllabus-head">
-            <small>MODULE-BY-MODULE SYLLABUS</small>
+            <small>DETAILED MODULE-BY-MODULE SYLLABUS</small>
             <span id="pd-outcome"></span>
           </div>
           <div class="prog-syllabus-grid" id="pd-syllabus"></div>
         </div>
       </article>
-    </div>
-  </section>
 
-  <section class="about-section about-light section-space" id="domains">
-    <div class="container">
-      <div class="section-heading">
+      <div class="section-heading" style="margin-top:44px">
         <div>
-          <p class="eyebrow">NINE CORE LEARNING AREAS</p>
-          <h2>All technology learning <em>domains.</em></h2>
+          <p class="eyebrow">HOW EVERY PROGRAM WORKS</p>
+          <h2>Built for real mastery, <em>every single week.</em></h2>
         </div>
-        <p>Click any domain card to load its complete syllabus, duration, and batch timing details above.</p>
+        <p>Every 6-month+ course combines 3D animated classes, Smart LMS coding labs, personal mentorship, parent tracking and a 2-week offline project workshop.</p>
       </div>
-      <div class="about-three-grid" id="prog-domain-cards">
-        <article class="about-card-light prog-card-link" data-domain="computers" tabindex="0">
-          <small>01 · FOUNDATIONS</small>
-          <h3>Computer Fundamentals</h3>
-          <p>Computer hardware, software, operating systems, file organization, digital literacy, and responsible technology use.</p>
+
+      <div class="prog-features-grid" aria-label="How every Swarnim program works">
+        <article class="prog-feature-card">
+          <small>01 · WEEKLY SCHEDULE</small>
+          <h4>5 Classes / Week (3 Theory + 2 Labs)</h4>
+          <p>3 days of concept building using <strong>3D animations</strong> + 2 dedicated lab days for hands-on coding &amp; hardware practice.</p>
         </article>
-        <article class="about-card-light prog-card-link" data-domain="coding" tabindex="0">
-          <small>02 · SOFTWARE LOGIC</small>
-          <h3>Coding &amp; Programming</h3>
-          <p>Computational thinking, programming logic, Python, algorithms, problem solving, and beginner software applications.</p>
+        <article class="prog-feature-card">
+          <small>02 · FLEXIBLE &amp; RECORDED</small>
+          <h4>Live + Recorded + Detailed Notes</h4>
+          <p>Comfortable morning, evening or weekend slots — with full recorded backups and downloadable chapter-wise notes.</p>
         </article>
-        <article class="about-card-light prog-card-link" data-domain="web" tabindex="0">
-          <small>03 · BROWSER ENGINEERING</small>
-          <h3>Web Development</h3>
-          <p>HTML, CSS, JavaScript, and building responsive websites, portfolios, and browser-based tools.</p>
+        <article class="prog-feature-card">
+          <small>03 · SMART LMS</small>
+          <h4>Built-In Coding Environment</h4>
+          <p>Code directly inside Swarnim’s own Smart LMS with guided exercises, instant lab tests and project tracking.</p>
         </article>
-        <article class="about-card-light prog-card-link" data-domain="networking" tabindex="0">
-          <small>04 · CONNECTED SYSTEMS</small>
-          <h3>Networking</h3>
-          <p>Internet fundamentals, networks, routers, servers, IP addressing, and safe connected systems.</p>
+        <article class="prog-feature-card">
+          <small>04 · MENTOR &amp; DOUBTS</small>
+          <h4>Dedicated Mentor + Doubt Sessions</h4>
+          <p>Every student gets an assigned personal mentor and live doubt-clearing sessions so no concept is left behind.</p>
         </article>
-        <article class="about-card-light prog-card-link" data-domain="electronics" tabindex="0">
-          <small>05 · PHYSICAL COMPUTING</small>
-          <h3>Electronics</h3>
-          <p>Safe low-voltage circuits, breadboards, components, sensors, inputs, outputs, and microcontroller principles.</p>
+        <article class="prog-feature-card">
+          <small>05 · PARENT PORTAL &amp; PTM</small>
+          <h4>Separate Parent Portal &amp; PTM</h4>
+          <p>Parents get a separate login to track attendance, lab scores and progress, backed by regular Parent-Teacher Meetings.</p>
         </article>
-        <article class="about-card-light prog-card-link" data-domain="robotics" tabindex="0">
-          <small>06 · MACHINES &amp; MOTION</small>
-          <h3>Robotics</h3>
-          <p>Mechanical assembly, motors, controllers, sensors, programmable movement, and beginner autonomous robots.</p>
-        </article>
-        <article class="about-card-light prog-card-link" data-domain="iot" tabindex="0">
-          <small>07 · SMART AUTOMATION</small>
-          <h3>Internet of Things (IoT)</h3>
-          <p>Connected devices, environmental monitoring, sensor-driven systems, and smart automation concepts.</p>
-        </article>
-        <article class="about-card-light prog-card-link" data-domain="ai" tabindex="0">
-          <small>08 · INTELLIGENT TECH</small>
-          <h3>Artificial Intelligence</h3>
-          <p>Foundational AI literacy, data and pattern recognition, practical AI concepts, and responsible use.</p>
-        </article>
-        <article class="about-card-light prog-card-link" data-domain="innovation" tabindex="0">
-          <small>09 · MULTIDISCIPLINARY</small>
-          <h3>Innovation Projects</h3>
-          <p>Integrated projects combining programming, electronics, hardware, design, and creative problem solving.</p>
+        <article class="prog-feature-card">
+          <small>06 · OFFLINE PROJECT BUILD</small>
+          <h4>2-Week Offline Project Workshop</h4>
+          <p>Even online students are invited to our branch lab for a <strong>2-week offline workshop</strong> to build &amp; test their real project.</p>
         </article>
       </div>
     </div>
@@ -174,13 +160,27 @@
         <article class="about-glass">
           <p class="hero-kicker"><span class="kicker-rule"></span><span>B2C · STUDENTS &amp; PARENTS</span></p>
           <h2>Guided online &amp; offline <em>learning.</em></h2>
-          <p>Progressive courses, demo sessions, learning-path discussions, and hands-on project-building activities suited to each student's age, interests, and readiness.</p>
+          <p>6-month+ structured programs for Classes 6–12 with 5 classes a week (3 Theory with 3D visuals + 2 Labs), Smart LMS coding practice, separate Parent Portal &amp; PTM tracking, and a 2-week offline branch workshop for online learners.</p>
         </article>
         <article class="about-glass">
           <p class="hero-kicker"><span class="kicker-rule"></span><span>B2B · SCHOOLS &amp; INSTITUTIONS</span></p>
-          <h2>Workshops &amp; lab <em>collaboration.</em></h2>
-          <p>Structured school technology programs, coding/electronics/AI workshops, STEM clubs, project showcases, and robotics or innovation lab collaboration tailored to institutional needs.</p>
+          <h2>Campus workshops &amp; school <em>batches.</em></h2>
+          <p>We partner with schools to run offline hands-on workshops on campus, expand co-curricular benefits like drawing and music alongside coding classes, and send dedicated company trainers directly to the school for offline batches—or let students join online as comfortable.</p>
         </article>
+      </div>
+
+      <div class="about-future-box" style="margin-bottom:24px;">
+        <div class="about-future-head">
+          <p class="hero-kicker"><span class="kicker-rule"></span><span>B2B · HOW OUR SCHOOL MODEL WORKS</span></p>
+          <h3>From first campus workshop to dedicated school batches</h3>
+          <p>A practical partnership built around student comfort, co-curricular growth, and zero extra faculty burden for partner schools.</p>
+        </div>
+        <div class="about-future-grid">
+          <div class="about-future-item"><strong>01 · On-Campus Offline Workshop</strong><span>We collaborate with partner schools to host an interactive offline tech &amp; coding workshop right on the school campus so students experience hands-on building firsthand.</span></div>
+          <div class="about-future-item"><strong>02 · Coding + Extra-Curricular Benefits</strong><span>Enrolled students receive structured coding classes while the school expands extra-curricular benefits—such as drawing, music, and creative activity sessions—for balanced growth.</span></div>
+          <div class="about-future-item"><strong>03 · Comfortable Online or Offline Choice</strong><span>Students and parents can choose either online live sessions or offline classroom batches based on their comfort, schedule, and convenience.</span></div>
+          <div class="about-future-item"><strong>04 · Company Trainer Sent to School</strong><span>For offline school batches, Swarnim Inotecs assigns and sends a dedicated company trainer directly to the school campus according to the batch timetable.</span></div>
+        </div>
       </div>
 
       <div class="about-future-box">
@@ -232,15 +232,21 @@
       img: 'assets/images/program-computers.webp',
       desc: 'Build rock-solid confidence with how personal computers, operating systems, hardware parts, and digital workflows operate together.',
       duration: '6 Weeks · 12 Guided Sessions',
-      timing: 'Tue & Thu (5:00 PM – 6:15 PM) or Sat–Sun Morning',
-      trainer: 'Foundations Tech Mentor · Live Guided Demos',
-      level: 'Classes 6–8 · Online & Offline',
-      outcome: 'Outcome: System Architecture Map & Digital Workflow Project',
+      timing: 'Comfortable Morning / Evening / Weekend Slots · 5 Days/Week (3 Theory + 2 Labs)',
+      trainer: 'Live + Recorded Classes · Detailed Notes · Smart LMS Coding Lab · Separate Parent Portal & PTM',
+      level: 'Classes 6–12 · Assigned Mentor + Doubt Sessions · 2-Week Offline Project Workshop',
+      outcome: 'Outcome: System Architecture Project + 2-Week Offline Lab Build',
       syllabus: [
-        { title: 'Module 1 · Inside the Computer', detail: 'CPU, RAM, storage, motherboard, input/output devices, and how data moves.' },
-        { title: 'Module 2 · Operating Systems & Files', detail: 'File hierarchies, shortcuts, system settings, and clean workspace habits.' },
-        { title: 'Module 3 · Productivity & Safety', detail: 'Safe browsing, digital hygiene, cloud tools, and responsible technology use.' },
-        { title: 'Module 4 · Computational Thinking', detail: 'Step-by-step problem decomposition, flowcharts, and logic puzzles.' }
+        { title: 'Module 1 · 3D Inside the Computer', detail: 'Explore how a CPU, RAM, motherboard, power supply and SSD actually talk to each other using 3D animated hardware models. Students learn to identify real computer parts and understand what makes a system fast or slow.' },
+        { title: 'Module 2 · Operating Systems & File Mastery', detail: 'Get comfortable with Windows and Linux basics, folder structures, keyboard shortcuts and system settings. Learn how to organize school projects, manage backups and keep devices clutter-free.' },
+        { title: 'Module 3 · Binary, Memory & Data Flow', detail: 'Understand how text, images and videos are stored inside memory as 0s and 1s through visual exercises. Connect theoretical concepts with live memory and storage inspections during weekly lab sessions.' },
+        { title: 'Module 4 · Smart Productivity & Docs', detail: 'Master clean document formatting, spreadsheets, data tables and structured slide presentations for school and tech demos. Practice real-world formatting tasks inside Swarnim’s Smart LMS with detailed chapter notes.' },
+        { title: 'Module 5 · Internet, Cloud & Safe Browsing', detail: 'Learn how browsers, search engines and cloud storage work behind the scenes while staying safe from scams and malware. Build strong password habits and responsible digital behavior from day one.' },
+        { title: 'Module 6 · Flowcharts & Logic Building', detail: 'Break down everyday problems into clear step-by-step flowcharts and decision trees before touching code. Solve guided logic puzzles during the 2 weekly practical lab days with your assigned mentor.' },
+        { title: 'Module 7 · Intro to Terminal & Commands', detail: 'Step beyond mouse clicks to create folders, inspect files and run simple commands in a beginner-friendly terminal. Recorded session replays and step-by-step notes help students revise comfortably at home.' },
+        { title: 'Module 8 · Hardware Troubleshooting Basics', detail: 'Learn how to diagnose common PC issues, check device drivers, manage storage health and handle peripherals safely. Live doubt-clearing sessions ensure every student understands practical maintenance.' },
+        { title: 'Module 9 · Smart LMS Labs & Parent Review', detail: 'Complete timed lab quizzes and practical assessments inside our built-in LMS coding environment. Parents can track progress through the separate Parent Portal and discuss milestones in regular PTMs.' },
+        { title: 'Module 10 · 2-Week Offline Project Workshop', detail: 'Join our branch lab in person for 2 weeks (even if enrolled online) to assemble a working system map, test real components and present your project with mentor guidance.' }
       ]
     },
     {
@@ -248,17 +254,22 @@
       name: 'Coding & Programming',
       category: 'SOFTWARE · LOGIC & PYTHON',
       img: 'assets/images/program-coding.webp',
-      desc: 'Master programming logic, Python fundamentals, and structured problem solving through interactive exercises and mini software builds.',
-      duration: '10 Weeks · 20 Guided Sessions',
-      timing: 'Mon & Wed (5:30 PM – 7:00 PM) or Weekend Lab Batch',
-      trainer: 'Software & Python Mentor · Live Code Reviews',
-      level: 'Classes 7–12 · Online & Offline',
-      outcome: 'Outcome: Custom Python Game or Utility Application',
+      desc: 'Master programming logic, Python fundamentals, and structured problem solving through 3D visual explanations, Smart LMS coding labs, and live mentor support.',
+      timing: 'Comfortable Morning / Evening / Weekend Slots · 5 Days/Week (3 Theory + 2 Labs)',
+      trainer: 'Live + Recorded Classes · Detailed Notes · Smart LMS Coding Lab · Separate Parent Portal & PTM',
+      level: 'Classes 6–12 · Assigned Mentor + Doubt Sessions · 2-Week Offline Project Workshop',
+      outcome: 'Outcome: Full Python Software App + 2-Week Offline Project Showcase',
       syllabus: [
-        { title: 'Module 1 · Logic, Variables & Types', detail: 'Writing first Python scripts, expressions, input/output, and clean syntax.' },
-        { title: 'Module 2 · Conditions & Loops', detail: 'Branching decisions, while/for loops, and pattern-building exercises.' },
-        { title: 'Module 3 · Functions & Data Structures', detail: 'Reusable functions, lists, dictionaries, and modular program design.' },
-        { title: 'Module 4 · Debugging & Mini App', detail: 'Tracing errors, testing edge cases, and building a complete quiz or utility.' }
+        { title: 'Module 1 · 3D Memory, Variables & Types', detail: 'See how variables, strings, integers and floats sit inside computer memory using 3D visual animations. Write and run your very first Python scripts directly inside Swarnim’s built-in LMS coding lab.' },
+        { title: 'Module 2 · User Input & Clean Logic', detail: 'Build interactive programs that take user input, validate values and calculate real-time results. Every theory class is backed by detailed notes and recorded videos for easy revision.' },
+        { title: 'Module 3 · Conditional Branching (If / Elif)', detail: 'Design smart decision-making flows using comparison operators, nested conditions and boolean logic. Practice building real-world rule checkers during the 2 dedicated lab days each week.' },
+        { title: 'Module 4 · Loops & Pattern Thinking', detail: 'Master for-loops, while-loops, counters and loop control without getting stuck in infinite loops. Solve progressive coding challenges with live mentor hints and doubt-clearing support.' },
+        { title: 'Module 5 · Reusable Functions & Scope', detail: 'Organize messy scripts into clean, reusable functions with parameters and return values. Learn why real software teams break large programs into small, testable building blocks.' },
+        { title: 'Module 6 · Lists, Tuples & Dictionaries', detail: 'Store and search collections of student scores, inventories or quiz questions using Python data structures. Practice sorting, filtering and updating data live in the Smart LMS.' },
+        { title: 'Module 7 · Strings & Text Processing', detail: 'Clean, format and analyze text data using string methods, slicing and mini-search tools. Build practical utilities like word counters, password checkers and formatted reports.' },
+        { title: 'Module 8 · File Handling & Error Safety', detail: 'Save user progress permanently into text or CSV files and handle unexpected errors gracefully with try/except. Debug real code bugs alongside your assigned mentor in live sessions.' },
+        { title: 'Module 9 · Mini Games & LMS Assessments', detail: 'Combine loops, dictionaries and functions to build a complete quiz engine or text adventure game. Parents track weekly lab scores and coding progress directly via the separate Parent Portal and PTM.' },
+        { title: 'Module 10 · 2-Week Offline Project Workshop', detail: 'Come to our branch location for a 2-week offline project workshop to polish your Python application, fix edge cases with mentors and present your work live.' }
       ]
     },
     {
@@ -266,17 +277,22 @@
       name: 'Web Development',
       category: 'SOFTWARE · CREATIVE CODING',
       img: 'assets/images/program-web.webp',
-      desc: 'Design and build clean, responsive websites and interactive browser tools from scratch using HTML, CSS, and JavaScript.',
-      duration: '10 Weeks · 20 Guided Sessions',
-      timing: 'Tue & Thu (6:00 PM – 7:30 PM) or Sat Afternoon Batch',
-      trainer: 'Frontend & Web Mentor · Project Critiques',
-      level: 'Classes 8–12 · Online & Offline',
-      outcome: 'Outcome: Responsive Personal Portfolio or Interactive Web Tool',
+      desc: 'Design and build clean, responsive websites and interactive browser tools from scratch using HTML, CSS, and JavaScript inside our Smart LMS.',
+      timing: 'Comfortable Morning / Evening / Weekend Slots · 5 Days/Week (3 Theory + 2 Labs)',
+      trainer: 'Live + Recorded Classes · Detailed Notes · Smart LMS Coding Lab · Separate Parent Portal & PTM',
+      level: 'Classes 6–12 · Assigned Mentor + Doubt Sessions · 2-Week Offline Project Workshop',
+      outcome: 'Outcome: Live Responsive Web App + 2-Week Offline Project Showcase',
       syllabus: [
-        { title: 'Module 1 · Semantic HTML5', detail: 'Page structure, headings, accessible forms, media, and navigation.' },
-        { title: 'Module 2 · Modern CSS & Layouts', detail: 'Flexbox, CSS Grid, typography, glass/card styling, and mobile responsiveness.' },
-        { title: 'Module 3 · JavaScript Interactivity', detail: 'DOM manipulation, events, dynamic state, and interactive UI components.' },
-        { title: 'Module 4 · Portfolio Showcase', detail: 'Polishing, testing across screen sizes, and presenting your live webpage.' }
+        { title: 'Module 1 · How the Web & Browsers Work', detail: 'Understand how browsers load HTML, CSS and JavaScript files over the internet using 3D visual diagrams. Set up your clean project workflow inside Swarnim’s Smart LMS.' },
+        { title: 'Module 2 · Semantic HTML5 Structure', detail: 'Build well-structured pages using headings, sections, tables, images, links and accessible forms. Practice writing clean markup during 2 weekly hands-on lab sessions with detailed notes.' },
+        { title: 'Module 3 · CSS Styling, Colors & Fonts', detail: 'Style web pages with custom typography, spacing, gradients, borders and modern dark glassmorphism cards. Recorded class backups let students experiment and refine designs at their own pace.' },
+        { title: 'Module 4 · Flexbox & CSS Grid Layouts', detail: 'Arrange navigation bars, multi-column card grids and split hero sections that look balanced on any screen. Solve real layout challenges with live mentor feedback and doubt sessions.' },
+        { title: 'Module 5 · Mobile-First Responsive Design', detail: 'Use media queries and fluid sizing so websites adapt smoothly across phones, tablets and laptops. Test every layout in browser developer tools during weekly coding labs.' },
+        { title: 'Module 6 · JavaScript Fundamentals', detail: 'Add real programming logic to web pages using variables, arrays, functions and event listeners. Connect buttons, inputs and dynamic counters inside our built-in LMS editor.' },
+        { title: 'Module 7 · DOM Manipulation & Dynamic UI', detail: 'Create interactive tabs, filters, modals and live search bars that update page content without reloading. Learn clean debugging techniques with your assigned mentor.' },
+        { title: 'Module 8 · Forms, Validation & Local Storage', detail: 'Build user-friendly forms with instant validation feedback and save user preferences in browser storage. Track weekly lab milestones on the separate Parent Portal with regular PTM updates.' },
+        { title: 'Module 9 · Performance & Clean Deployment', detail: 'Optimize images, tidy up CSS/JS files and learn how static websites are published online safely. Review your complete code with mentors before the final project build.' },
+        { title: 'Module 10 · 2-Week Offline Project Workshop', detail: 'Attend our 2-week offline branch workshop (for both online and offline students) to build, test across real devices and launch your personal portfolio or web tool.' }
       ]
     },
     {
@@ -284,17 +300,22 @@
       name: 'Networking',
       category: 'SOFTWARE · CONNECTED SYSTEMS',
       img: 'assets/images/program-networking.webp',
-      desc: 'Understand how devices communicate over local networks and the global internet — from routers and IP addresses to safe connectivity.',
-      duration: '6 Weeks · 12 Guided Sessions',
-      timing: 'Wed & Fri (5:30 PM – 6:45 PM) or Sunday Batch',
-      trainer: 'Systems & Network Mentor · Visual Labs',
-      level: 'Classes 8–12 · Online & Offline',
-      outcome: 'Outcome: Conceptual Home/School Network Architecture Blueprint',
+      desc: 'Understand how devices communicate over local networks and the global internet through 3D packet animations, visual labs, and real-world architecture.',
+      timing: 'Comfortable Morning / Evening / Weekend Slots · 5 Days/Week (3 Theory + 2 Labs)',
+      trainer: 'Live + Recorded Classes · Detailed Notes · Smart LMS Coding Lab · Separate Parent Portal & PTM',
+      level: 'Classes 6–12 · Assigned Mentor + Doubt Sessions · 2-Week Offline Project Workshop',
+      outcome: 'Outcome: Network Architecture & Security Lab + 2-Week Offline Workshop',
       syllabus: [
-        { title: 'Module 1 · How Networks Connect', detail: 'LAN, WAN, Wi-Fi, switches, routers, and wired vs wireless links.' },
-        { title: 'Module 2 · IP Addressing & DNS', detail: 'How devices find each other using IP addresses, packets, and domain names.' },
-        { title: 'Module 3 · Servers, Clients & Web', detail: 'What happens when you open a website — requests, responses, and ports.' },
-        { title: 'Module 4 · Network Safety', detail: 'Safe Wi-Fi practices, firewalls, encryption basics, and responsible access.' }
+        { title: 'Module 1 · 3D Inside Local Networks (LAN)', detail: 'Visualize how laptops, phones, switches and Wi-Fi routers exchange data using 3D network animations. Understand wired vs. wireless connections with clear, simple diagrams.' },
+        { title: 'Module 2 · How the Global Internet Connects', detail: 'Trace how fiber cables, ISPs and data centers link cities and continents in milliseconds. Recorded lectures and detailed chapter notes make complex routing easy to review.' },
+        { title: 'Module 3 · IP Addresses & Subnet Basics', detail: 'Learn how every device gets an IPv4/IPv6 address and why local IPs differ from public IPs. Practice inspecting real network addresses safely during the 2 weekly lab days.' },
+        { title: 'Module 4 · DNS & Domain Resolution', detail: 'Follow what happens the exact moment you type a website name — from DNS lookup to server connection. Run guided lookup experiments inside Swarnim’s Smart LMS.' },
+        { title: 'Module 5 · Packets, TCP/UDP & Ports', detail: 'See how large files break into small packets, travel across hops and reassemble without errors. Clarify every concept in live mentor-led doubt-clearing sessions.' },
+        { title: 'Module 6 · HTTP, HTTPS & Web Servers', detail: 'Explore client-server requests, status codes and why HTTPS locks protect your data in transit. Test live request/response flows during practical coding & network labs.' },
+        { title: 'Module 7 · Wi-Fi Standards & Router Setup', detail: 'Understand 2.4 GHz vs. 5 GHz bands, signal placement, DHCP and how home or school Wi-Fi is configured. Build practical awareness of bandwidth and latency.' },
+        { title: 'Module 8 · Firewalls & Network Security', detail: 'Learn how firewalls, encryption and safe Wi-Fi practices block unauthorized access. Parents can monitor weekly lab progress and quiz scores via the dedicated Parent Portal.' },
+        { title: 'Module 9 · Network Diagnostics & Tools', detail: 'Use ping, traceroute and basic diagnostic checks to find out why a connection is slow or offline. Review real troubleshooting scenarios with your assigned mentor.' },
+        { title: 'Module 10 · 2-Week Offline Project Workshop', detail: 'Join our 2-week offline branch workshop to map, configure and test a supervised local network setup and present your architecture blueprint.' }
       ]
     },
     {
@@ -302,17 +323,22 @@
       name: 'Electronics',
       category: 'HARDWARE · PRACTICAL ENGINEERING',
       img: 'assets/images/program-electronics.webp',
-      desc: 'Experiment safely with low-voltage circuits, breadboards, sensors, and microcontroller principles to bridge code and physical hardware.',
-      duration: '8 Weeks · 16 Hands-on Sessions',
-      timing: 'Sat & Sun (10:30 AM – 12:00 PM) or Weekday Lab Slot',
-      trainer: 'Electronics Lab Instructor · Supervised Low-Voltage Bench',
-      level: 'Classes 7–12 · Offline & Guided Kit Online',
-      outcome: 'Outcome: Sensor-Driven Low-Voltage Indicator Prototype',
+      desc: 'Experiment safely with low-voltage circuits, breadboards, sensors, and microcontroller principles — taught with 3D circuit animations and offline lab workshops.',
+      timing: 'Comfortable Morning / Evening / Weekend Slots · 5 Days/Week (3 Theory + 2 Labs)',
+      trainer: 'Live + Recorded Classes · Detailed Notes · Smart LMS Coding Lab · Separate Parent Portal & PTM',
+      level: 'Classes 6–12 · Assigned Mentor + Doubt Sessions · 2-Week Offline Project Workshop',
+      outcome: 'Outcome: Working Sensor-Driven Hardware Prototype',
       syllabus: [
-        { title: 'Module 1 · Safe Low-Voltage Basics', detail: 'Voltage, current, resistance, polarity, and safe breadboard wiring.' },
-        { title: 'Module 2 · Core Components', detail: 'LEDs, resistors, switches, buzzers, potentiometers, and circuit diagrams.' },
-        { title: 'Module 3 · Sensors & Inputs', detail: 'Reading light, temperature, and distance sensors with analog/digital signals.' },
-        { title: 'Module 4 · Microcontroller Control', detail: 'Writing simple control logic to trigger physical outputs reliably.' }
+        { title: 'Module 1 · 3D Voltage, Current & Safety', detail: 'Visualize electricity flow, voltage, current and resistance using 3D animated circuit models. Learn strict low-voltage safety rules so every home and lab experiment stays 100% safe.' },
+        { title: 'Module 2 · Breadboards & Basic Wiring', detail: 'Understand how breadboard rows and power rails connect internally without any soldering. Practice clean wiring habits with live mentor guidance and detailed visual notes.' },
+        { title: 'Module 3 · Resistors, LEDs & Switches', detail: 'Calculate safe resistor values to protect LEDs and build interactive switch-controlled circuits. Recorded class replays help students double-check every pin and connection.' },
+        { title: 'Module 4 · Capacitors, Transistors & Relays', detail: 'Discover how transistors act as fast electronic switches and how relays control bigger loads safely. Test real switching circuits during the 2 weekly hands-on lab days.' },
+        { title: 'Module 5 · Reading Schematics & Multimeters', detail: 'Learn to read standard circuit diagrams and measure voltage or continuity with a digital multimeter. Clear any wiring confusion in dedicated mentor doubt sessions.' },
+        { title: 'Module 6 · Light, Sound & Motion Sensors', detail: 'Connect LDR light sensors, IR sensors, ultrasonic modules and buzzers to detect real-world changes. Observe how analog and digital sensor signals behave in live labs.' },
+        { title: 'Module 7 · Microcontroller Foundations', detail: 'Step into programmable electronics by wiring microcontrollers to read inputs and drive outputs. Write and test control code directly inside Swarnim’s Smart LMS.' },
+        { title: 'Module 8 · PWM, Brightness & Speed Control', detail: 'Use Pulse Width Modulation (PWM) to smoothly dim LEDs and control small servo angles or buzzer tones. Parents track lab attendance and build milestones through the Parent Portal & PTMs.' },
+        { title: 'Module 9 · Enclosure & Prototype Design', detail: 'Plan neat wire routing, battery power budgets and clean prototype layouts ready for real use. Debug circuit noise and loose connections with your assigned mentor.' },
+        { title: 'Module 10 · 2-Week Offline Project Workshop', detail: 'Visit our branch lab for a 2-week offline project workshop (open to both online and offline students) to assemble, test and showcase your working sensor prototype.' }
       ]
     },
     {
@@ -320,17 +346,22 @@
       name: 'Robotics',
       category: 'HARDWARE · MACHINES & MOTION',
       img: 'assets/images/program-robotics.webp',
-      desc: 'Combine mechanical chassis assembly, motors, drivers, sensors, and control code to build and test programmable robotic vehicles.',
-      duration: '12 Weeks · 24 Guided Sessions',
-      timing: 'Sat & Sun (2:00 PM – 3:45 PM) or Thu–Fri Evening',
-      trainer: 'Robotics Engineering Mentor · Hardware & Code Integration',
-      level: 'Classes 7–12 · Offline Lab / Guided Kit',
+      desc: 'Combine mechanical chassis assembly, motors, drivers, sensors, and control code to build and test programmable robotic vehicles with mentor guidance.',
+      timing: 'Comfortable Morning / Evening / Weekend Slots · 5 Days/Week (3 Theory + 2 Labs)',
+      trainer: 'Live + Recorded Classes · Detailed Notes · Smart LMS Coding Lab · Separate Parent Portal & PTM',
+      level: 'Classes 6–12 · Assigned Mentor + Doubt Sessions · 2-Week Offline Project Workshop',
       outcome: 'Outcome: Tested Programmable / Obstacle-Avoiding Robot Car',
       syllabus: [
-        { title: 'Module 1 · Chassis & Mechanics', detail: 'Frame assembly, wheels, gear ratios, balance, and power distribution.' },
-        { title: 'Module 2 · Motors & Drivers', detail: 'Controlling DC/servo motors, speed, direction, and turning logic.' },
-        { title: 'Module 3 · Ultrasonic & IR Sensing', detail: 'Detecting obstacles and paths to make autonomous movement decisions.' },
-        { title: 'Module 4 · Rover Testing & Tuning', detail: 'Calibrating turns, debugging sensor noise, and live track runs.' }
+        { title: 'Module 1 · 3D Anatomy of a Robot', detail: 'See how mechanical frames, wheels, motors, batteries and controllers work as one system in 3D animations. Understand weight balance and safe power distribution before assembly.' },
+        { title: 'Module 2 · Mechanical Chassis & Gears', detail: 'Assemble robot chassis plates, mounts, caster wheels and gearboxes with proper alignment. Detailed step-by-step notes and recorded guides support every build stage.' },
+        { title: 'Module 3 · DC Motors & Motor Drivers', detail: 'Learn why microcontrollers need motor driver boards to spin wheels forward, backward and turn smoothly. Wire and test dual-motor setups during the 2 weekly lab days.' },
+        { title: 'Module 4 · Servo Motors & Grippers', detail: 'Control precise angles using servo motors for steering, sensor scanning or mini robotic arms. Practice angle calibration inside Swarnim’s Smart LMS coding environment.' },
+        { title: 'Module 5 · Ultrasonic Distance Sensing', detail: 'Mount ultrasonic sensors to measure distance in centimeters and detect obstacles ahead. Fine-tune sensor readings with your assigned mentor during live doubt sessions.' },
+        { title: 'Module 6 · Line-Following IR Arrays', detail: 'Use infrared sensors to distinguish dark tracks from light surfaces for autonomous line following. Test real track turns and corner handling in weekly practical labs.' },
+        { title: 'Module 7 · Embedded Robot Control Code', detail: 'Write clean C++/Python control loops that combine sensor inputs with motor speed decisions. Debug turning delays and sensor noise step by step with mentor reviews.' },
+        { title: 'Module 8 · Wireless & Bluetooth Control', detail: 'Add wireless commands so your robot can switch between manual app steering and autonomous mode. Parents monitor progress and lab scores through the separate Parent Portal and PTMs.' },
+        { title: 'Module 9 · Track Testing & Optimization', detail: 'Run obstacle courses, measure battery performance and refine code for smoother, faster navigation. Document your robot’s wiring and logic like a real engineering team.' },
+        { title: 'Module 10 · 2-Week Offline Project Workshop', detail: 'Join our 2-week offline branch robotics workshop (for online & offline learners) to assemble, calibrate and race your tested autonomous robot car.' }
       ]
     },
     {
@@ -338,17 +369,22 @@
       name: 'Internet of Things (IoT)',
       category: 'INTELLIGENT SYSTEMS · CONNECTED TECH',
       img: 'assets/images/program-iot.webp',
-      desc: 'Build connected sensor systems that monitor environments, stream readings, and trigger smart automation demonstrations.',
-      duration: '10 Weeks · 20 Guided Sessions',
-      timing: 'Mon & Wed (6:30 PM – 8:00 PM) or Weekend Lab Batch',
-      trainer: 'IoT & Embedded Mentor · Sensor-to-Cloud Walkthroughs',
-      level: 'Classes 9–12 · Online & Offline',
-      outcome: 'Outcome: Smart Irrigation or Home Automation Demo',
+      desc: 'Build connected sensor systems that monitor environments, stream readings, and trigger smart automation — combining cloud code with real hardware.',
+      timing: 'Comfortable Morning / Evening / Weekend Slots · 5 Days/Week (3 Theory + 2 Labs)',
+      trainer: 'Live + Recorded Classes · Detailed Notes · Smart LMS Coding Lab · Separate Parent Portal & PTM',
+      level: 'Classes 6–12 · Assigned Mentor + Doubt Sessions · 2-Week Offline Project Workshop',
+      outcome: 'Outcome: Smart Home or Environmental IoT System',
       syllabus: [
-        { title: 'Module 1 · IoT Architecture', detail: 'Sensors, microcontrollers, wireless communication, and cloud dashboards.' },
-        { title: 'Module 2 · Environmental Sensing', detail: 'Measuring soil moisture, temperature, humidity, or rain indicators.' },
-        { title: 'Module 3 · Automation Rules', detail: 'Threshold triggers, relay/indicator actions, and alert logic.' },
-        { title: 'Module 4 · Connected Prototype', detail: 'Integrating hardware sensors with a live monitoring display.' }
+        { title: 'Module 1 · 3D Inside Connected IoT Systems', detail: 'Visualize how physical sensors, Wi-Fi microcontrollers, cloud servers and mobile dashboards connect using 3D animations. Understand real-world IoT applications in homes, farms and cities.' },
+        { title: 'Module 2 · Wi-Fi Microcontrollers & Setup', detail: 'Configure Wi-Fi-enabled boards safely and test wireless connections inside Swarnim’s Smart LMS. Detailed notes and recorded replays make setup effortless for beginners.' },
+        { title: 'Module 3 · Environmental & Soil Sensors', detail: 'Wire temperature, humidity, soil moisture and gas sensors to capture live real-world readings. Calibrate raw sensor data during the 2 weekly hands-on lab sessions.' },
+        { title: 'Module 4 · Smart Relays & Actuators', detail: 'Use low-voltage relays, LEDs and buzzers to turn fans, lights or water pumps on and off automatically. Practice safe wiring with live mentor supervision.' },
+        { title: 'Module 5 · Automation Rules & Thresholds', detail: 'Program smart conditions — like watering plants when soil dries or triggering alerts on motion detection. Test edge cases in dedicated mentor doubt sessions.' },
+        { title: 'Module 6 · Data Logging & Telemetry', detail: 'Format sensor readings cleanly and send live updates over Wi-Fi at regular intervals. Learn how timestamps and sensor history help spot real patterns.' },
+        { title: 'Module 7 · Web Dashboards & Controls', detail: 'Build a clean browser dashboard to display live charts and toggle devices remotely from a phone or laptop. Code and test the full interface inside our Smart LMS.' },
+        { title: 'Module 8 · Alerts, Safety & Power Management', detail: 'Add reliable threshold alerts, fail-safe defaults and clean power management for continuous operation. Parents track weekly milestones via the separate Parent Portal & PTMs.' },
+        { title: 'Module 9 · System Integration & Testing', detail: 'Combine hardware sensors, Wi-Fi logic and web controls into one cohesive prototype. Troubleshoot connectivity drops and sensor noise with your assigned mentor.' },
+        { title: 'Module 10 · 2-Week Offline Project Workshop', detail: 'Attend our 2-week offline branch workshop to assemble, test and demonstrate your complete Smart Home or Smart Irrigation IoT prototype.' }
       ]
     },
     {
@@ -356,48 +392,83 @@
       name: 'Artificial Intelligence',
       category: 'INTELLIGENT SYSTEMS · EMERGING TECH',
       img: 'assets/images/program-ai.webp',
-      desc: 'Develop practical AI literacy — understanding data, pattern recognition, beginner classifiers, and responsible, ethical AI use.',
-      duration: '8 Weeks · 16 Guided Sessions',
-      timing: 'Fri (5:30 PM – 7:00 PM) & Sun (11:00 AM – 12:30 PM)',
-      trainer: 'AI & Data Literacy Mentor · Interactive Lab Exercises',
-      level: 'Classes 8–12 · Online & Offline',
-      outcome: 'Outcome: Pattern Classifier or Rule-Based Smart Assistant',
+      desc: 'Develop practical AI mastery — understanding data, pattern recognition, Python AI models, and responsible, ethical AI through 3D visual concepts.',
+      timing: 'Comfortable Morning / Evening / Weekend Slots · 5 Days/Week (3 Theory + 2 Labs)',
+      trainer: 'Live + Recorded Classes · Detailed Notes · Smart LMS Coding Lab · Separate Parent Portal & PTM',
+      level: 'Classes 6–12 · Assigned Mentor + Doubt Sessions · 2-Week Offline Project Workshop',
+      outcome: 'Outcome: Working AI Classifier or Smart Assistant',
       syllabus: [
-        { title: 'Module 1 · What AI Really Is', detail: 'Distinguishing traditional rules from data-driven pattern recognition.' },
-        { title: 'Module 2 · Data & Features', detail: 'How datasets are collected, cleaned, labeled, and tested for bias.' },
-        { title: 'Module 3 · Building Simple Models', detail: 'Hands-on text/image pattern classification and logic assistants.' },
-        { title: 'Module 4 · Responsible & Ethical AI', detail: 'Safety, privacy, verification, and human-in-the-loop thinking.' }
+        { title: 'Module 1 · 3D How AI Learns Patterns', detail: 'See the difference between normal rule-based code and machine learning using 3D visual animations. Explore how AI recognizes voices, faces, recommendations and text.' },
+        { title: 'Module 2 · Python Foundations for AI', detail: 'Strengthen Python lists, dictionaries, functions and clean data handling inside Swarnim’s Smart LMS. Recorded backups and chapter notes support comfortable revision.' },
+        { title: 'Module 3 · Data Collection & Cleaning', detail: 'Learn why good AI starts with clean, balanced data — spotting missing values, duplicates and noisy labels. Practice organizing real mini-datasets in weekly labs.' },
+        { title: 'Module 4 · Features & Pattern Recognition', detail: 'Discover how algorithms find measurable features in numbers, text and images to make predictions. Experiment with interactive visualizers during the 2 weekly lab days.' },
+        { title: 'Module 5 · Building Text & Number Classifiers', detail: 'Train beginner classification models that sort messages, predict simple scores or categorize topics. Test accuracy and confusion cases with live mentor guidance.' },
+        { title: 'Module 6 · Computer Vision Concepts', detail: 'Understand how computers see images as pixel grids and detect shapes, colors or simple objects. Run guided vision demos and clarify questions in doubt sessions.' },
+        { title: 'Module 7 · Smart Chatbots & NLP Basics', detail: 'Build a Python-powered assistant that understands keywords, intents and responds helpfully. Combine clean logic with smart matching inside the Smart LMS coding lab.' },
+        { title: 'Module 8 · Testing, Bias & Model Accuracy', detail: 'Evaluate where AI models make mistakes, why biased data causes unfair outputs and how to improve results. Parents stay updated on progress through the Parent Portal and PTMs.' },
+        { title: 'Module 9 · Responsible & Ethical AI', detail: 'Learn data privacy, fact-checking AI outputs and designing human-in-the-loop tools safely. Prepare your complete AI project documentation with your mentor.' },
+        { title: 'Module 10 · 2-Week Offline Project Workshop', detail: 'Join our 2-week offline branch workshop (for both online and offline students) to refine, test and present your working AI classifier or assistant.' }
       ]
     },
     {
       id: 'innovation',
       name: 'Innovation Projects',
-      category: 'INTELLIGENT SYSTEMS · CAPSTONE',
+      category: 'INTELLIGENT SYSTEMS · PRODUCT LAB',
       img: 'assets/images/program-innovation.webp',
-      desc: 'Bring software, electronics, design thinking, and documentation together to imagine, prototype, test, and present an original solution.',
-      duration: '12 Weeks · 24 Studio Sessions',
-      timing: 'Flexible Studio Slots · Weekend Mentorship Reviews',
-      trainer: 'Multidisciplinary Engineering Mentors · Design Reviews',
-      level: 'Classes 9–12 · Online & Offline Studio',
-      outcome: 'Outcome: Documented Working Prototype & Showcase Pitch',
+      desc: 'Bring software, electronics, product design, and testing together to build original working hardware/software prototypes — ready for showcase or EZtoShop.',
+      timing: 'Comfortable Morning / Evening / Weekend Slots · 5 Days/Week (3 Theory + 2 Labs)',
+      trainer: 'Live + Recorded Classes · Detailed Notes · Smart LMS Coding Lab · Separate Parent Portal & PTM',
+      level: 'Classes 6–12 · Assigned Mentor + Doubt Sessions · 2-Week Offline Project Workshop',
+      outcome: 'Outcome: Tested Original Prototype + Showcase & EZtoShop Pathway',
       syllabus: [
-        { title: 'Module 1 · Problem Discovery', detail: 'Identifying a real-world need and defining clear engineering goals.' },
-        { title: 'Module 2 · System Architecture', detail: 'Selecting software, sensors, and hardware components with safety checks.' },
-        { title: 'Module 3 · Build, Test & Iterate', detail: 'Rapid prototyping, debugging failures, and improving reliability.' },
-        { title: 'Module 4 · Documentation & Demo', detail: 'Creating technical notes and presenting the solution clearly.' }
+        { title: 'Module 1 · Spotting Real-World Problems', detail: 'Learn how real product teams observe everyday challenges in homes, schools and local communities. Define a clear, practical problem statement with your assigned mentor.' },
+        { title: 'Module 2 · 3D Product & System Design', detail: 'Sketch enclosures, block diagrams and user flows using 3D design concepts before buying parts. Detailed planning notes help keep your project focused and buildable.' },
+        { title: 'Module 3 · Selecting Hardware & Sensors', detail: 'Choose the right microcontrollers, sensors, batteries and safe low-voltage components for your build. Verify compatibility and power budgets during weekly lab sessions.' },
+        { title: 'Module 4 · Software & Firmware Coding', detail: 'Write the control code, app interface or dashboard inside Swarnim’s Smart LMS coding environment. Recorded walkthroughs and doubt sessions keep coding smooth.' },
+        { title: 'Module 5 · Breadboard & Bench Prototyping', detail: 'Assemble first working circuits safely on breadboards and verify each sensor one by one. Document pinouts and test readings during the 2 weekly lab days.' },
+        { title: 'Module 6 · Enclosure & Ergonomic Build', detail: 'Package your electronics neatly into a safe, clean model — whether it is a smart gadget, audio device or automation kit. Focus on durability and clean user interaction.' },
+        { title: 'Module 7 · Real-World Testing & Debugging', detail: 'Stress-test your prototype for battery life, sensor accuracy and edge-case failures. Fix hardware and software bugs systematically with mentor feedback.' },
+        { title: 'Module 8 · Safety, Quality & Documentation', detail: 'Prepare clear wiring diagrams, user instructions and safety checklists just like a real engineering product. Parents review milestones via the Parent Portal and PTMs.' },
+        { title: 'Module 9 · EZtoShop Readiness & Pitching', detail: 'Learn how approved student creations are evaluated for safety, quality and feasibility for EZtoShop. Practice explaining your innovation clearly in a live demo pitch.' },
+        { title: 'Module 10 · 2-Week Offline Project Workshop', detail: 'Spend 2 dedicated weeks at our offline branch studio assembling, testing and showcasing your final original hardware or software product.' }
       ]
     }
   ];
 
-  const tabsRoot = document.getElementById('prog-detail-tabs');
+  const pillsRoot = document.getElementById('prog-course-pills');
+  const domainSelect = document.getElementById('prog-domain-select');
+  const durationTabs = document.getElementById('pd-duration-tabs');
+  let selectedMonths = 6;
+  let currentDomainId = 'computers';
+  const pdCta = document.getElementById('pd-cta');
+  const syncDemoLink = () => {
+    if (pdCta) pdCta.href = 'book-demo.html?course=' + encodeURIComponent(currentDomainId) + '&months=' + selectedMonths;
+  };
+  const durationLabels = {
+    6: '6 Months · ~120 Sessions + 2-Week Offline Workshop',
+    9: '9 Months · ~180 Sessions + 2-Week Offline Workshop',
+    12: '12 Months · ~240 Sessions + 2-Week Offline Workshop'
+  };
+  if (durationTabs) {
+    durationTabs.querySelectorAll('button').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        selectedMonths = Number(btn.dataset.months) || 6;
+        durationTabs.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+        document.getElementById('pd-duration').textContent = durationLabels[selectedMonths];
+        syncDemoLink();
+      });
+    });
+  }
   const selectDomain = (id, scrollIntoView = false) => {
     const d = DOMAINS.find((item) => item.id === id) || DOMAINS[0];
+    currentDomainId = d.id;
+    syncDemoLink();
     document.getElementById('pd-img').src = d.img;
     document.getElementById('pd-img').alt = d.name + ' visual';
     document.getElementById('pd-category').textContent = d.category;
     document.getElementById('pd-title').textContent = d.name;
     document.getElementById('pd-desc').textContent = d.desc;
-    document.getElementById('pd-duration').textContent = d.duration;
+    document.getElementById('pd-duration').textContent = durationLabels[selectedMonths];
     document.getElementById('pd-timing').textContent = d.timing;
     document.getElementById('pd-trainer').textContent = d.trainer;
     document.getElementById('pd-level').textContent = d.level;
@@ -415,9 +486,12 @@
       return box;
     }));
 
-    tabsRoot.querySelectorAll('button').forEach((btn) => {
-      btn.setAttribute('aria-selected', String(btn.dataset.id === d.id));
-    });
+    if (domainSelect) domainSelect.classList.add('is-active');
+    if (pillsRoot) {
+      pillsRoot.querySelectorAll('button').forEach((btn) => {
+        btn.setAttribute('aria-selected', String(btn.dataset.id === d.id));
+      });
+    }
     document.querySelectorAll('.prog-card-link').forEach((card) => {
       card.classList.toggle('is-selected', card.dataset.domain === d.id);
     });
@@ -426,15 +500,42 @@
     }
   };
 
-  tabsRoot.replaceChildren(...DOMAINS.map((d) => {
-    const btn = document.createElement('button');
-    btn.type = 'button';
-    btn.role = 'tab';
-    btn.dataset.id = d.id;
-    btn.textContent = d.name;
-    btn.addEventListener('click', () => selectDomain(d.id, false));
-    return btn;
-  }));
+  const fillSelect = (list) => {
+    if (!domainSelect) return;
+    const head = document.createElement('option');
+    head.value = '';
+    head.textContent = 'All Courses (' + list.length + ')';
+    domainSelect.replaceChildren(head, ...list.map((d) => {
+      const opt = document.createElement('option');
+      opt.value = d.id;
+      opt.textContent = d.name;
+      return opt;
+    }));
+    domainSelect.value = '';
+  };
+  const renderCoursePills = (list) => {
+    if (!pillsRoot) return;
+    const btns = list.map((d) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.role = 'tab';
+      btn.dataset.id = d.id;
+      btn.textContent = d.name;
+      btn.addEventListener('click', () => selectDomain(d.id, false));
+      return btn;
+    });
+    if (domainSelect) pillsRoot.replaceChildren(domainSelect, ...btns);
+    else pillsRoot.replaceChildren(...btns);
+  };
+  renderCoursePills(DOMAINS);
+  if (domainSelect) {
+    fillSelect(DOMAINS);
+    domainSelect.classList.add('is-active');
+    domainSelect.addEventListener('change', () => {
+      if (!domainSelect.value) return;
+      selectDomain(domainSelect.value, false);
+    });
+  }
 
   document.querySelectorAll('.prog-card-link').forEach((card) => {
     card.addEventListener('click', () => selectDomain(card.dataset.domain, true));
