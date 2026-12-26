@@ -5,10 +5,10 @@
   const imagePath = name => 'assets/images/' + name + '.webp';
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const scenes = [
-    { id: 'future', name: 'Future Vision', word: 'FUTURE', head: ['The future is yours', 'to create.'], desc: 'Inspire the next generation of curious learners, engineers, innovators and responsible technology creators.', cta: 'Discover our vision', href: '#ecosystem', kicker: 'THE WORLD OF POSSIBILITY', label: 'ASTRONAUT / FUTURE ASPIRATIONS', bg: '#100f28', tone: '#3e326d', accent: '#b5bbff', thumb: '#6251a9', objects: ['satellite', 'drone'], skills: ['Space Tech', 'Autonomy', 'Drones', 'Tech Ethics'], project: 'Autonomous Drone Mission', projectDesc: 'Design flight logic and telemetry for simulated missions.', outcome: 'Mission Simulation', alt: 'Original futuristic astronaut with research satellite and exploration drone' },
-    { id: 'innovate', name: 'Innovate', word: 'INNOVATE', head: ['Imagine & build.', 'Innovate.'], desc: 'Connect coding, electronics and intelligent systems to explore original solutions for real-world problems.', cta: 'Explore innovation', href: '#projects', kicker: 'THE WORLD OF INTELLIGENCE', label: 'AI PROCESSOR / ORIGINAL SOLUTIONS', bg: '#071a17', tone: '#14584a', accent: '#79f3cd', thumb: '#157b63', objects: ['ai', 'sensor'], skills: ['IoT Systems', 'Embedded AI', 'Prototyping', 'Data'], project: 'Intelligent Home Hub', projectDesc: 'Automate lighting and safety alerts with connected sensors.', outcome: 'IoT Prototype', alt: 'Futuristic robotic hand holding a glowing artificial intelligence processor' },
-    { id: 'learn', name: 'Learn', word: 'LEARN', head: ["Don't just use tech.", "Understand it."], desc: 'Explore computing, programming and AI. Discover how technology works — and begin creating your own.', cta: 'Explore learning', href: '#programs', kicker: 'THE WORLD OF LEARNING', label: 'HUMANOID ROBOT / COMPUTING & AI', bg: '#071425', tone: '#143e6e', accent: '#69d5ff', thumb: '#185a96', objects: ['cpu', 'memory'], skills: ['Python', 'Logic', 'AI Basics', 'Algorithms'], project: 'Mini AI Chatbot', projectDesc: 'Build a smart conversational assistant from scratch.', outcome: 'Working AI App', alt: 'Friendly futuristic humanoid robot with floating computing components' },
-    { id: 'build', name: 'Build', word: 'BUILD', head: ['Turn your ideas', 'into reality.'], desc: 'Build software, circuits and robotic projects. Bring imagination and real engineering principles together.', cta: 'Explore projects', href: '#projects', kicker: 'THE WORLD OF ENGINEERING', label: 'ROBOTIC ROVER / HARDWARE & CODE', bg: '#21130e', tone: '#6b3514', accent: '#ffbb73', thumb: '#b25a24', objects: ['motor', 'gear'], skills: ['Circuits', 'Sensors', 'Robotics', 'Hardware'], project: 'Smart Obstacle Rover', projectDesc: 'Assemble motors & ultrasonic sensors to navigate paths.', outcome: 'Live Hardware Bot', alt: 'Advanced robotic rover with electronic and mechanical components' }
+    { id: 'future', name: 'Future Vision', word: 'FUTURE', head: ['Dream big,', 'build for tomorrow.'], desc: 'Explore space concepts, autonomous drones and future-ready engineering skills made simple for young minds.', cta: 'See our vision', href: '#vision', kicker: 'FUTURE TECH & AEROSPACE', label: 'ASTRONAUT / FUTURE ASPIRATIONS', bg: '#100f28', tone: '#3e326d', accent: '#b5bbff', thumb: '#6251a9', objects: ['satellite', 'drone'], skills: ['Space Basics', 'Drone Logic', 'Autonomy', 'Tech Ethics'], project: 'Mini Drone Mission', projectDesc: 'Plan simple flight paths and test safe drone controls.', outcome: 'Flight Simulation', alt: 'Original futuristic astronaut with research satellite and exploration drone' },
+    { id: 'innovate', name: 'Innovate', word: 'INNOVATE', head: ['Connect sensors', 'to solve problems.'], desc: 'Combine simple code with smart sensors to automate lights, alerts and everyday devices around you.', cta: 'See real projects', href: '#projects', kicker: 'SMART DEVICES & IOT', label: 'AI PROCESSOR / ORIGINAL SOLUTIONS', bg: '#071a17', tone: '#14584a', accent: '#79f3cd', thumb: '#157b63', objects: ['ai', 'sensor'], skills: ['Smart Sensors', 'IoT Basics', 'Automation', 'App Control'], project: 'Smart Home Hub', projectDesc: 'Control lights and safety alerts using simple sensors.', outcome: 'Working Prototype', alt: 'Futuristic robotic hand holding a glowing artificial intelligence processor' },
+    { id: 'learn', name: 'Learn', word: 'LEARN', head: ["Don't just use tech.", "Understand how it works."], desc: 'Learn Python, logic and AI step by step — so you can create your own apps instead of just using them.', cta: 'Explore courses', href: '#programs', kicker: 'CODING & AI FOUNDATIONS', label: 'HUMANOID ROBOT / COMPUTING & AI', bg: '#071425', tone: '#143e6e', accent: '#69d5ff', thumb: '#185a96', objects: ['cpu', 'memory'], skills: ['Python', 'Logic', 'AI Basics', 'Problem Solving'], project: 'Mini AI Chatbot', projectDesc: 'Create a simple assistant that answers questions in Python.', outcome: 'Working AI App', alt: 'Friendly futuristic humanoid robot with floating computing components' },
+    { id: 'build', name: 'Build', word: 'BUILD', head: ['Turn your ideas', 'into working robots.'], desc: 'Wire safe circuits, mount motors and write code to make real robots move, sense and avoid obstacles.', cta: 'See Class 6–12 path', href: '#journey', kicker: 'HANDS-ON ROBOTICS', label: 'ROBOTIC ROVER / HARDWARE & CODE', bg: '#21130e', tone: '#6b3514', accent: '#ffbb73', thumb: '#b25a24', objects: ['motor', 'gear'], skills: ['Circuits', 'Motors', 'Sensors', 'Robot Assembly'], project: 'Obstacle-Avoiding Rover', projectDesc: 'Use ultrasonic sensors and motors to steer around objects.', outcome: 'Moving Robot Car', alt: 'Advanced robotic rover with electronic and mechanical components' }
   ];
   const programs = [
     { id: 'computers', name: 'Computer Fundamentals', category: 'Software', focus: 'Foundations', desc: 'Understand how digital devices, operating systems and software work.', topics: ['Computer hardware and software', 'Operating systems and files', 'Digital literacy and responsible use', 'Introduction to computational thinking'], example: 'Explore the components of a computer and explain how they work together.' },
@@ -22,18 +22,18 @@
     { id: 'innovation', name: 'Innovation Projects', category: 'Intelligent systems', focus: 'Project-based learning', desc: 'Combine skills to imagine, design, test and refine original solutions.', topics: ['Design thinking', 'Software and hardware integration', 'Prototyping and testing', 'Presenting and documenting work'], example: 'Develop an original guided project addressing a useful problem.' }
   ];
   const grades = [
-    { grade: 6, title: 'Technology Explorer', tag: 'Foundations', description: 'Discover how computers work, build digital confidence and begin experimenting with computational thinking.', skills: ['Computer basics', 'Digital literacy', 'Visual programming', 'Creative exploration'], image: 'computers', interest: 'computers' },
-    { grade: 7, title: 'Digital Creator', tag: 'Foundations', description: 'Build confidence with programming logic, interactive activities and introductory digital projects.', skills: ['Programming logic', 'Problem solving', 'Interactive activities', 'Small digital projects'], image: 'coding', interest: 'coding' },
-    { grade: 8, title: 'Young Coder', tag: 'Exploration', description: 'Explore Python foundations, logical exercises and introductory circuits or sensors where appropriate.', skills: ['Python foundations', 'Algorithms', 'Circuit basics', 'Guided experiments'], image: 'electronics', interest: 'coding' },
-    { grade: 9, title: 'Technology Creator', tag: 'Creation', description: 'Apply code and web foundations to practical software and hardware prototypes.', skills: ['Python projects', 'Web foundations', 'Electronics', 'Guided prototypes'], image: 'web', interest: 'web' },
-    { grade: 10, title: 'Technology Innovator', tag: 'Integration', description: 'Connect software, robotics, IoT and automation principles in progressively integrated projects.', skills: ['Web applications', 'Robotics', 'IoT', 'Automation'], image: 'robotics', interest: 'robotics' },
-    { grade: 11, title: 'Future Engineer', tag: 'Integration', description: 'Explore software development, integrated hardware systems and intelligent technology concepts.', skills: ['Software engineering', 'Embedded concepts', 'AI literacy', 'Engineering projects'], image: 'ai', interest: 'ai' },
-    { grade: 12, title: 'Future Technologist', tag: 'Innovation', description: 'Develop multidisciplinary projects, refine designs, document learning and explore capstone concepts.', skills: ['Advanced projects', 'Portfolio development', 'Integrated systems', 'Innovation'], image: 'innovation', interest: 'innovation' }
+    { grade: 6, title: 'Technology Explorer', tag: 'Foundations', description: 'Learn how computers work, start block-based coding and build your first fun digital projects.', skills: ['Computer Basics', 'Visual Coding', 'Logic Games', 'Digital Safety'], image: 'computers', interest: 'computers' },
+    { grade: 7, title: 'Digital Creator', tag: 'Foundations', description: 'Move from blocks to real logic, create interactive mini-games and learn how apps are structured.', skills: ['Coding Logic', 'Mini Games', 'Problem Solving', 'Simple Apps'], image: 'coding', interest: 'coding' },
+    { grade: 8, title: 'Young Coder & Builder', tag: 'Exploration', description: 'Write your first Python programs and test safe low-voltage circuits with LEDs and sensors.', skills: ['Python Basics', 'Safe Circuits', 'Sensors', 'LED Projects'], image: 'electronics', interest: 'coding' },
+    { grade: 9, title: 'Web & Hardware Maker', tag: 'Creation', description: 'Build responsive websites with HTML & CSS and connect microcontroller circuits to real sensors.', skills: ['HTML & CSS', 'Python Projects', 'Microcontrollers', 'Breadboard Labs'], image: 'web', interest: 'web' },
+    { grade: 10, title: 'Robotics & IoT Builder', tag: 'Integration', description: 'Combine code, motors and sensors to build working robots and smart home IoT devices.', skills: ['Robotics', 'Smart IoT', 'Motor Control', 'Web Tools'], image: 'robotics', interest: 'robotics' },
+    { grade: 11, title: 'AI & Embedded Engineer', tag: 'Integration', description: 'Create practical AI tools, automated systems and full software-hardware prototypes.', skills: ['AI Projects', 'Embedded Systems', 'Full-Stack Basics', 'Automation'], image: 'ai', interest: 'ai' },
+    { grade: 12, title: 'Product Innovator', tag: 'Innovation', description: 'Design and test complete real-world tech products — from working robots to consumer hardware prototypes.', skills: ['Hardware Prototypes', 'Product Design', 'Project Portfolio', 'Live Testing'], image: 'innovation', interest: 'innovation' }
   ];
   const projects = [
-    { id: 'rover', name: 'Programmable Rover', interest: 'robotics', desc: 'Combine wheels, motors, a controller and code to explore movement and sensing.', topics: ['Mechanical assembly', 'Control logic', 'Safe sensor integration', 'Test and refine behavior'], example: 'Investigate how control logic changes a small rover’s movement.' },
-    { id: 'irrigation', name: 'Smart Irrigation', interest: 'iot', desc: 'Explore how environmental sensing can inform water-monitoring and automation concepts.', topics: ['Soil moisture sensing', 'Microcontroller principles', 'Inputs and outputs', 'Observe and document data'], example: 'Observe moisture readings and describe how they could inform a supervised decision.' },
-    { id: 'home', name: 'Smart Home Prototype', interest: 'electronics', desc: 'Create a safe miniature demonstration of connected devices and sensor-based control.', topics: ['Electronic sensors', 'Logical conditions', 'Connected device concepts', 'Test and present a prototype'], example: 'Build a supervised low-voltage model showing simple sensor-based responses.' }
+    { id: 'rover', name: 'Programmable Rover', interest: 'robotics', desc: 'Wire motors, ultrasonic sensors and code to build a rover that steers and avoids obstacles on its own.', topics: ['Chassis & motor wiring', 'Obstacle sensing', 'Navigation logic', 'Live track testing'], example: 'Test how sensor distance thresholds change your rover’s turning behavior.' },
+    { id: 'irrigation', name: 'Smart Irrigation', interest: 'iot', desc: 'Measure real-time soil moisture with sensors and trigger automated watering only when plants actually need it.', topics: ['Soil moisture sensors', 'Microcontroller control', 'Automated pump relay', 'Live data logging'], example: 'Calibrate dry vs. wet soil readings to automate a low-voltage water pump.' },
+    { id: 'home', name: 'Smart Home Prototype', interest: 'electronics', desc: 'Build a working miniature smart home where lights, fans and safety alerts respond automatically to motion and sensors.', topics: ['Motion & light sensors', 'Relay & LED wiring', 'Smart automation rules', 'Prototype showcase'], example: 'Build a supervised model that turns on lights and alerts when motion is detected.' }
   ];
   const hero = $('.hero'), stage = $('#hero-stage'), art = $('#hero-art'), visuals = $('#visuals'), ambient = $('#ambient-visuals');
   let index = 0, desired = 0, ticket = 0, activeFilter = 'All domains', activeGrade = grades[0], detailInterest = 'general', previousFocus = null, pointer = null, summary = null, toastTimer;
@@ -88,15 +88,21 @@
     prefetch(i);
   }
   let heroAutoTimer = null;
-  function resetHeroAuto() {
+  function resetHeroAuto(firstDelay = 2500) {
+    clearTimeout(heroAutoTimer);
     clearInterval(heroAutoTimer);
     if (reduced.matches) return;
-    heroAutoTimer = setInterval(() => {
-      if (document.hidden || hero.classList.contains('offscreen') || $$('dialog').some(d => d.open)) return;
-      selectScene(desired + 1);
-    }, 2500);
+    const step = () => {
+      if (!document.hidden && !hero.classList.contains('offscreen') && !$$('dialog').some(d => d.open)) {
+        selectScene(desired + 1);
+      }
+    };
+    heroAutoTimer = setTimeout(() => {
+      step();
+      heroAutoTimer = setInterval(step, 2500);
+    }, firstDelay);
   }
-  resetHeroAuto();
+  resetHeroAuto(3500);
   $('#prev-scene').addEventListener('click', () => { selectScene(desired - 1); resetHeroAuto(); }); $('#next-scene').addEventListener('click', () => { selectScene(desired + 1); resetHeroAuto(); });
   stage.addEventListener('keydown', e => { if (e.target.closest('a,button,input,select,textarea')) return; if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); selectScene(desired + (e.key === 'ArrowLeft' ? -1 : 1)); resetHeroAuto(); } });
   stage.addEventListener('pointerdown', e => { if (e.button !== 0 || e.target.closest('a,button')) return; pointer = { x: e.clientX, y: e.clientY, id: e.pointerId }; try { stage.setPointerCapture(e.pointerId) } catch { } });
@@ -163,9 +169,9 @@
   attachCardTilt($('#project-featured'));
   $('#proj-open').addEventListener('click', () => { window.location.href = 'projects.html#showcase'; });
   const audienceData = {
-    students: { img: 'assets/images/learning.webp', caption: 'Illustrative learning environment', alt: 'Indian teenagers learning supervised robotics and programming in a technology classroom', desc: 'Understand how real technology works and build software, circuits, robots and original projects through guided online and offline labs.', bullets: ['Age-appropriate Class 6–12 progression', 'Software & hardware integrated together', 'B2C online & offline guided classes', 'Hands-on projects & problem solving'], cta: 'Explore a demo class →', role: 'student' },
-    parents: { img: 'assets/images/program-electronics.webp', caption: 'Safe, supervised low-voltage labs', alt: 'Safe low-voltage breadboard, microcontroller and sensor kit for supervised student learning', desc: 'Encourage constructive, future-relevant skill development, creativity and confident problem solving for your child.', bullets: ['Meaningful use of technology', 'Structured Class 6–12 roadmap', 'Safe, supervised low-voltage labs', 'Online & offline learning options'], cta: 'Request a demo preview →', role: 'parent' },
-    schools: { img: 'assets/images/Students Programming Robots in a Futuristic Lab-4.png', caption: 'Structured school STEM & robotics lab', alt: 'School students collaborating with a mentor in a structured STEM and robotics lab', desc: 'Collaborate on structured technology programs, robotics workshops, STEM clubs and practical innovation lab activities.', bullets: ['Structured school tech programs', 'Robotics & AI awareness workshops', 'STEM clubs & project showcases', 'Tailored institutional collaboration'], cta: 'Explore school collaboration →', role: 'school' }
+    students: { kicker: 'FOR STUDENTS · ONLINE & BRANCH LABS', head: ['Code online or', 'build at our branch.'], img: 'assets/images/learning.webp', caption: 'Online & branch coding labs', alt: 'Students learning coding and robotics online and at Swarnim Inotecs branch labs', desc: 'Students can reach out directly to join live coding, robotics and electronics classes — learn online from home or offline at our nearest Swarnim branch.', bullets: ['Online classes & branch labs', 'Direct student enrollment', 'Coding, robotics & AI projects', 'Personal mentor guidance'], cta: 'Join a coding class →', role: 'student' },
+    parents: { kicker: 'FOR PARENTS · FUTURE-READY SKILLS', head: ['Guide your child into', 'future technology.'], img: 'assets/images/parents-tech.png', caption: 'Parents & child exploring tech together', alt: 'Indian parents sitting with their child exploring coding on a laptop and a robotics rover kit', desc: 'Understand how coding, AI and safe robotics shape your child’s future — collaborate with our mentors to choose the right online or branch program.', bullets: ['Clear Class 6–12 roadmap', 'Safe low-voltage hardware labs', 'Online or branch flexibility', 'Direct parent-mentor support'], cta: 'Connect for your child →', role: 'parent' },
+    schools: { kicker: 'FOR SCHOOLS · CAMPUS & ONLINE WORKSHOPS', head: ['Partner with us for', 'school workshops.'], img: 'assets/images/Students Programming Robots in a Futuristic Lab-4.png', caption: 'On-campus & online school workshops', alt: 'School students collaborating with a mentor in an on-campus STEM and robotics workshop', desc: 'Schools can collaborate with Swarnim Inotecs to host hands-on robotics, coding and AI workshops — delivered online or offline right on your school campus.', bullets: ['On-campus school workshops', 'Live online school batches', 'STEM & robotics lab setup', 'Certified mentor-led sessions'], cta: 'Partner with your school →', role: 'school' }
   };
   const expTabs = $('.exp-tabs'), expGlider = expTabs ? create('span', 'exp-glider') : null;
   if (expTabs && expGlider) { expGlider.setAttribute('aria-hidden', 'true'); expTabs.prepend(expGlider); }
@@ -182,9 +188,11 @@
     const d = audienceData[btn.dataset.audience]; if (!d) return;
     $$('[data-audience]').forEach(b => b.setAttribute('aria-selected', String(b === btn)));
     moveExpGlider(btn);
-    const expImg = $('.experience-photo img'), expCap = $('.experience-photo .image-caption');
+    const expImg = $('.experience-photo img'), expCap = $('.experience-photo .image-caption'), expHead = $('#exp-heading'), expKick = $('#exp-kicker');
     if (expImg) { expImg.src = d.img; expImg.alt = d.alt; }
     if (expCap) expCap.textContent = d.caption;
+    if (expKick) expKick.textContent = d.kicker;
+    if (expHead) { expHead.replaceChildren(document.createTextNode(d.head[0]), document.createElement('br'), create('em', '', d.head[1])); restart(expHead, 'panel-in'); }
     restart($('.experience-photo'), 'photo-swap');
     $('#exp-desc').textContent = d.desc;
     $('#exp-bullets').replaceChildren(...d.bullets.map(t => create('li', '', t)));
@@ -323,10 +331,22 @@
     observeReplay($('#vision'), el => el.classList.add('entered'), el => el.classList.remove('entered'));
     const visionEl = $('#vision');
     if (visionEl) {
-      const vImgs = $$('.vision-image', visionEl), vBar = $('#vision-reel-fill');
+      const vCard = $('.vision-card', visionEl);
+      if (vCard) attachCardTilt(vCard);
+      const vImgs = $$('.vision-image', visionEl), vCopy = $('.vision-copy', visionEl), vKick = $('#vision-kicker'), vHead = $('#vision-heading'), vP1 = $('#vision-p1'), vP2 = $('#vision-p2');
+      const vStories = [
+        { accent: '#ffbb73', bg: '#21130e', kicker: 'CHAPTER 01 · THE VISION', head: ['Every breakthrough begins', 'with a bold vision.'], p1: 'Before any machine flies or any code runs, there is a spark of curiosity — standing at the threshold of what could be built next.', p2: 'At Swarnim Inotecs, we nurture young thinkers to look beyond textbooks and imagine technologies that shape tomorrow.' },
+        { accent: '#69d5ff', bg: '#071425', kicker: 'CHAPTER 02 · THE LAUNCH', head: ['Turning bold ideas', 'into liftoff.'], p1: 'With strong fundamentals in coding, electronics and engineering discipline, curiosity transforms into real, working prototypes.', p2: 'Guided labs and hands-on testing give students the propulsion to move from classroom concepts to real-world innovation.' },
+        { accent: '#b5bbff', bg: '#100f28', kicker: 'CHAPTER 03 · THE FRONTIER', head: ['Autonomous robotics', 'for new frontiers.'], p1: 'From smart rovers and AI-driven sensors to intelligent hardware, today’s learners become tomorrow’s creators of autonomous systems.', p2: 'Every circuit wired and algorithm tested builds the confidence to explore uncharted engineering challenges.' },
+        { accent: '#79f3cd', bg: '#071a17', kicker: 'CHAPTER 04 · THE FUTURE HOME', head: ['Building tomorrow’s', 'living ecosystem.'], p1: 'Our long-term R&D vision unites practical education, local opportunity and original hardware into a sustainable future.', p2: 'Empowering the next generation of engineers to design, build and live in a smarter, more connected world.' }
+      ];
       let vIdx = 0;
-      const playVisionBar = () => { if (vBar) restart(vBar, 'running'); };
-      playVisionBar();
+      const applyVisionTheme = st => {
+        if (!st) return;
+        visionEl.style.setProperty('--v-accent', st.accent);
+        visionEl.style.setProperty('--v-bg', st.bg);
+      };
+      applyVisionTheme(vStories[0]);
       if (vImgs.length > 1 && !reduced.matches) {
         setInterval(() => {
           const oldImg = vImgs[vIdx];
@@ -336,7 +356,15 @@
           vIdx = (vIdx + 1) % vImgs.length;
           void vImgs[vIdx].offsetWidth;
           vImgs[vIdx].classList.add('active');
-          playVisionBar();
+          const st = vStories[vIdx];
+          if (st) {
+            applyVisionTheme(st);
+            if (vKick) vKick.textContent = st.kicker;
+            if (vHead) vHead.replaceChildren(document.createTextNode(st.head[0]), document.createElement('br'), create('em', '', st.head[1]));
+            if (vP1) vP1.textContent = st.p1;
+            if (vP2) vP2.textContent = st.p2;
+            if (vCopy) restart(vCopy, 'copy-in');
+          }
           setTimeout(() => oldImg.classList.remove('prev'), 1450);
         }, 3600);
       }
