@@ -8,7 +8,7 @@
     { id: 'future', name: 'Future Vision', word: 'FUTURE', head: ['Dream big,', 'build for tomorrow.'], desc: 'Explore space concepts, autonomous drones and future-ready engineering skills made simple for young minds.', cta: 'See our vision', href: '#vision', kicker: 'FUTURE TECH & AEROSPACE', label: 'ASTRONAUT / FUTURE ASPIRATIONS', bg: '#100f28', tone: '#3e326d', accent: '#b5bbff', thumb: '#6251a9', objects: ['satellite', 'drone'], skills: ['Space Basics', 'Drone Logic', 'Autonomy', 'Tech Ethics'], project: 'Mini Drone Mission', projectDesc: 'Plan simple flight paths and test safe drone controls.', outcome: 'Flight Simulation', alt: 'Original futuristic astronaut with research satellite and exploration drone' },
     { id: 'innovate', name: 'Innovate', word: 'INNOVATE', head: ['Create smart tech,', 'shape a smarter world.'], desc: 'Combine simple code with smart sensors to automate lights, alerts and everyday devices around you.', cta: 'See real projects', href: '#projects', kicker: 'SMART DEVICES & IOT', label: 'AI PROCESSOR / ORIGINAL SOLUTIONS', bg: '#071a17', tone: '#14584a', accent: '#79f3cd', thumb: '#157b63', objects: ['ai', 'sensor'], skills: ['Smart Sensors', 'IoT Basics', 'Automation', 'App Control'], project: 'Smart Home Hub', projectDesc: 'Control lights and safety alerts using simple sensors.', outcome: 'Working Prototype', alt: 'Futuristic robotic hand holding a glowing artificial intelligence processor' },
     { id: 'learn', name: 'Learn', word: 'LEARN', head: ["Don't just use tech.", "Understand how it works."], desc: 'Learn Python, logic and AI step by step — so you can create your own apps instead of just using them.', cta: 'Explore courses', href: '#programs', kicker: 'CODING & AI FOUNDATIONS', label: 'HUMANOID ROBOT / COMPUTING & AI', bg: '#071425', tone: '#143e6e', accent: '#69d5ff', thumb: '#185a96', objects: ['cpu', 'memory'], skills: ['Python', 'Logic', 'AI Basics', 'Problem Solving'], project: 'Mini AI Chatbot', projectDesc: 'Create a simple assistant that answers questions in Python.', outcome: 'Working AI App', alt: 'Friendly futuristic humanoid robot with floating computing components' },
-    { id: 'build', name: 'Build', word: 'BUILD', head: ['Turn your ideas', 'into working robots.'], desc: 'Wire safe circuits, mount motors and write code to make real robots move, sense and avoid obstacles.', cta: 'See Class 6–12 path', href: '#journey', kicker: 'HANDS-ON ROBOTICS', label: 'ROBOTIC ROVER / HARDWARE & CODE', bg: '#21130e', tone: '#6b3514', accent: '#ffbb73', thumb: '#b25a24', objects: ['motor', 'gear'], skills: ['Circuits', 'Motors', 'Sensors', 'Robot Assembly'], project: 'Obstacle-Avoiding Rover', projectDesc: 'Use ultrasonic sensors and motors to steer around objects.', outcome: 'Moving Robot Car', alt: 'Advanced robotic rover with electronic and mechanical components' }
+    { id: 'build', name: 'Build', word: 'BUILD', head: ['Turn your ideas', 'into working robots.'], desc: 'Wire safe circuits, mount motors and write code to make real robots move, sense and avoid obstacles.', cta: 'See K–12 path', href: '#journey', kicker: 'HANDS-ON ROBOTICS', label: 'ROBOTIC ROVER / HARDWARE & CODE', bg: '#21130e', tone: '#6b3514', accent: '#ffbb73', thumb: '#b25a24', objects: ['motor', 'gear'], skills: ['Circuits', 'Motors', 'Sensors', 'Robot Assembly'], project: 'Obstacle-Avoiding Rover', projectDesc: 'Use ultrasonic sensors and motors to steer around objects.', outcome: 'Moving Robot Car', alt: 'Advanced robotic rover with electronic and mechanical components' }
   ];
   const programs = [
     { id: 'computers', name: 'Computer Fundamentals', category: 'Software', focus: 'Foundations', desc: 'Understand how digital devices, operating systems and software work.', topics: ['Computer hardware and software', 'Operating systems and files', 'Digital literacy and responsible use', 'Introduction to computational thinking'], example: 'Explore the components of a computer and explain how they work together.' },
@@ -22,18 +22,23 @@
     { id: 'innovation', name: 'Innovation Projects', category: 'Intelligent systems', focus: 'Project-based learning', desc: 'Combine skills to imagine, design, test and refine original solutions.', topics: ['Design thinking', 'Software and hardware integration', 'Prototyping and testing', 'Presenting and documenting work'], example: 'Develop an original guided project addressing a useful problem.' }
   ];
   const grades = [
-    { grade: 6, title: 'Technology Explorer', tag: 'Foundations', description: 'Learn how computers work, start block-based coding and build your first fun digital projects.', skills: ['Computer Basics', 'Visual Coding', 'Logic Games', 'Digital Safety'], image: 'computers', interest: 'computers' },
-    { grade: 7, title: 'Digital Creator', tag: 'Foundations', description: 'Move from blocks to real logic, create interactive mini-games and learn how apps are structured.', skills: ['Coding Logic', 'Mini Games', 'Problem Solving', 'Simple Apps'], image: 'coding', interest: 'coding' },
-    { grade: 8, title: 'Young Coder & Builder', tag: 'Exploration', description: 'Write your first Python programs and test safe low-voltage circuits with LEDs and sensors.', skills: ['Python Basics', 'Safe Circuits', 'Sensors', 'LED Projects'], image: 'electronics', interest: 'coding' },
-    { grade: 9, title: 'Web & Hardware Maker', tag: 'Creation', description: 'Build responsive websites with HTML & CSS and connect microcontroller circuits to real sensors.', skills: ['HTML & CSS', 'Python Projects', 'Microcontrollers', 'Breadboard Labs'], image: 'web', interest: 'web' },
-    { grade: 10, title: 'Robotics & IoT Builder', tag: 'Integration', description: 'Combine code, motors and sensors to build working robots and smart home IoT devices.', skills: ['Robotics', 'Smart IoT', 'Motor Control', 'Web Tools'], image: 'robotics', interest: 'robotics' },
-    { grade: 11, title: 'AI & Embedded Engineer', tag: 'Integration', description: 'Create practical AI tools, automated systems and full software-hardware prototypes.', skills: ['AI Projects', 'Embedded Systems', 'Full-Stack Basics', 'Automation'], image: 'ai', interest: 'ai' },
-    { grade: 12, title: 'Product Innovator', tag: 'Innovation', description: 'Design and test complete real-world tech products — from working robots to consumer hardware prototypes.', skills: ['Hardware Prototypes', 'Product Design', 'Project Portfolio', 'Live Testing'], image: 'innovation', interest: 'innovation' }
+    { grade: 1, title: 'Digital & 3D Device Explorer', tag: 'Stage 1 · Playful Tech', description: 'Explore computer parts in 3D, build mouse & keyboard confidence, and play pattern-logic games while learning core CBSE basics stress-free. Friendly mentors turn every session into playful discovery and joyful early tech habits.', highlights: ['Interactive 3D PC tour & puzzle', 'Playful 3D labs · Zero pressure', 'Smart CBSE Math & Science base', 'Guided mentor-led sessions', 'Mouse & keyboard fluency', 'Safe digital habits early'], src: 'assets/images/class-1.jpg', interest: 'computers' },
+    { grade: 2, title: 'Logic Sequencing & 3D Shapes', tag: 'Stage 1 · Playful Tech', description: 'Develop step-by-step thinking with sequencing puzzles, 3D spatial blocks and creative digital drawing alongside fast-paced CBSE core academics. Smart visual exercises keep learning joyful, light and completely pressure-free.', highlights: ['Step-by-step puzzle & 3D art', 'Visual logic · Zero-pressure pace', 'Smart CBSE core with no filler', 'Hands-on creative lab tasks', 'Spatial 3D block thinking', 'Early problem-solving skills'], src: 'assets/images/class-2.jpg', interest: 'computers' },
+    { grade: 3, title: 'Block Coding & 3D Stories', tag: 'Stage 1 · Playful Tech', description: 'Create animated stories with block coding, loops and events while moving characters in 3D scenes—building real computational logic from an early age. Weekly showcases help students present their creations confidently with mentors.', highlights: ['Animated 3D story with events', 'Block-coding studio · Core study', 'Early logical thinking & debug', 'Weekly mini-project showcases', 'Loop & sequence mastery', 'Interactive 3D character control'], src: 'assets/images/class-3.jpg', interest: 'coding' },
+    { grade: 4, title: 'Game Logic & 3D Scenes', tag: 'Stage 2 · Interactive Creation', description: 'Use conditions and scoreboards to build interactive mini-games, 3D scenes and clean school slide decks with smart, pressure-free learning. Students finish core board topics early to spend more time creating real projects.', highlights: ['Mini-game with live scoreboards', 'Guided 3D labs · Smart CBSE pace', 'Interactive 3D scene transitions', 'Clean presentation & slide skills', 'If-else condition logic', 'Creative game design thinking'], src: 'assets/images/class-4.jpg', interest: 'coding' },
+    { grade: 5, title: 'Visual Apps & 3D Circuit Labs', tag: 'Stage 2 · Interactive Creation', description: 'Build multi-level visual apps, watch 3D circuit animations, and test safe battery LED & buzzer kits with hands-on mentor guidance. Every concept is reinforced through real, safe hardware experiments and guided app debugging.', highlights: ['Multi-level app & LED/buzzer kit', '3D circuit sim + hands-on kit', 'Safe low-voltage lab experiments', 'Smart CBSE + practical tech', 'Visual UI & event logic', 'Step-by-step app debugging'], src: 'assets/images/Students Programming Robots in a Futuristic Lab-4.png', interest: 'electronics' },
+    { grade: 6, title: '3D Inside the Computer & Terminal', tag: 'Stage 3 · Core Foundations', description: 'See CPU, RAM and SSD in 3D, master Windows & Linux files, binary 0s/1s and beginner terminal commands alongside core CBSE subjects. Learners gain real systems confidence and command-line fluency beyond textbook theory.', highlights: ['3D PC architecture & Linux CLI', 'OS + terminal labs · Core CBSE', 'Binary logic & file-system flow', 'Mentor-guided practical lab tasks', 'CPU, RAM & storage internals', 'Command-line confidence early'], src: 'assets/images/class-6.jpg', interest: 'computers' },
+    { grade: 7, title: 'Python Foundations & Logic', tag: 'Stage 3 · Core Foundations', description: 'Visualize variables in 3D memory and build Python quizzes, loops, functions and mini-games in Smart LMS while keeping core CBSE prep sharp. Personal code reviews build clean programming habits and problem-solving confidence.', highlights: ['Python quiz app & mini-game', '3D memory model · Smart LMS labs', 'Loops, functions & clean code', 'Personal mentor code reviews', '3D variable & stack intuition', 'Problem-solving with Python'], src: 'assets/images/class-7.jpg', interest: 'coding' },
+    { grade: 8, title: 'Python Apps & Safe Electronics', tag: 'Stage 3 · Core Foundations', description: 'Combine Python file handling with 3D voltage models, breadboard wiring and LDR/IR/ultrasonic sensors for real-world hardware projects. Students bridge software logic with live sensor circuits safely inside guided labs.', highlights: ['Python data logger + sensor kit', 'Breadboard + Python integration', 'LDR, IR & ultrasonic sensor labs', '3D voltage & circuit simulation', 'Real-time file I/O logging', 'Safe hardware prototyping'], src: 'assets/images/class-8.jpg', interest: 'electronics' },
+    { grade: 9, title: 'Web & Microcontroller Maker', tag: 'Stage 4 · Systems & Robotics', description: 'Build responsive HTML5/CSS/JS websites and program microcontrollers with PWM and real sensor inputs alongside smart CBSE Board prep. Learners connect web dashboards directly to live embedded hardware and real devices.', highlights: ['Responsive web app & PWM control', 'Full-stack + embedded lab', 'Real sensor input programming', 'Smart CBSE + tech-stack balance', 'HTML5, CSS3 & JS DOM mastery', 'Live hardware-web dashboards'], src: 'assets/images/class-9.jpg', interest: 'web' },
+    { grade: 10, title: 'Robotics & Smart IoT Builder', tag: 'Stage 4 · Systems & Robotics', description: 'Assemble 3D-modeled robot chassis, motor drivers and Wi-Fi IoT dashboards for autonomous rovers while staying ahead on CBSE Board exams. Live track testing sharpens both hardware debugging and confident board readiness.', highlights: ['Autonomous rover & IoT dashboard', 'Board-ready study + robotics lab', 'Motor drivers & obstacle sensing', 'Live prototype testing & demos', '3D CAD robot chassis assembly', 'Wi-Fi telemetry & cloud control'], src: 'assets/images/class-10.jpg', interest: 'robotics' },
+    { grade: 11, title: 'AI & Embedded Automation', tag: 'Stage 5 · AI & Innovation', description: 'Explore 3D ML pattern models, clean datasets, train Python classifiers, vision demos and smart NLP chatbots in dedicated AI labs. Students apply machine learning directly to real camera and sensor automation prototypes.', highlights: ['Trained ML classifier & chatbot', 'Applied AI + Python research lab', 'Dataset cleaning & vision demos', 'Embedded automation integration', '3D neural pattern visualization', 'Real-time camera object detection'], src: 'assets/images/class-11.jpg', interest: 'ai' },
+    { grade: 12, title: 'Product Engineering & EZtoShop Lab', tag: 'Stage 5 · AI & Innovation', description: 'Design 3D enclosures and test complete hardware-software products—from earbuds & speakers to smart bots ready for EZtoShop alongside Class 12 Board prep. Approved builds undergo safety and quality review for real launch.', highlights: ['Market-ready prototype for EZtoShop', 'Capstone hardware + software build', '3D enclosure & PCB-level testing', 'Board-exam focus + launch prep', 'End-to-end product engineering', 'Quality & safety validation'], src: 'assets/images/program-innovation.webp', interest: 'innovation' }
   ];
   const projects = [
-    { id: 'rover', name: 'Programmable Rover', interest: 'robotics', desc: 'Wire motors, ultrasonic sensors and code to build a rover that steers and avoids obstacles on its own.', topics: ['Chassis & motor wiring', 'Obstacle sensing', 'Navigation logic', 'Live track testing'], example: 'Test how sensor distance thresholds change your rover’s turning behavior.' },
-    { id: 'irrigation', name: 'Smart Irrigation', interest: 'iot', desc: 'Measure real-time soil moisture with sensors and trigger automated watering only when plants actually need it.', topics: ['Soil moisture sensors', 'Microcontroller control', 'Automated pump relay', 'Live data logging'], example: 'Calibrate dry vs. wet soil readings to automate a low-voltage water pump.' },
-    { id: 'home', name: 'Smart Home Prototype', interest: 'electronics', desc: 'Build a working miniature smart home where lights, fans and safety alerts respond automatically to motion and sensors.', topics: ['Motion & light sensors', 'Relay & LED wiring', 'Smart automation rules', 'Prototype showcase'], example: 'Build a supervised model that turns on lights and alerts when motion is detected.' }
+    { id: 'rover', name: 'Programmable Rover', interest: 'robotics', desc: 'Wire DC motors, ultrasonic distance sensors and clean navigation code to build an autonomous rover that detects obstacles and steers safely. Students calibrate turning thresholds, debug motor speeds, and test real-time sensor feedback. Each prototype is demonstrated on live lab tracks under mentor guidance.', topics: ['Chassis & motor wiring', 'Obstacle sensing', 'Navigation logic', 'Live track testing'], example: 'Test how sensor distance thresholds change your rover’s turning behavior.' },
+    { id: 'irrigation', name: 'Smart Irrigation', interest: 'iot', desc: 'Measure real-time soil moisture levels with analog sensors and program a microcontroller relay to trigger automated watering only when plants need hydration. Students log live moisture readings, tune dry-vs-wet thresholds, and conserve water automatically. Every build is tested safely using low-voltage pumps and real plant pots.', topics: ['Soil moisture sensors', 'Microcontroller control', 'Automated pump relay', 'Live data logging'], example: 'Calibrate dry vs. wet soil readings to automate a low-voltage water pump.' },
+    { id: 'home', name: 'Smart Home Prototype', interest: 'electronics', desc: 'Build a working miniature smart home where lights, cooling fans and safety alerts respond automatically to motion, ambient light and environmental sensors. Students wire relay modules, program automated trigger rules, and test energy-saving modes. Finished models are presented as interactive demos with mentor supervision.', topics: ['Motion & light sensors', 'Relay & LED wiring', 'Smart automation rules', 'Prototype showcase'], example: 'Build a supervised model that turns on lights and alerts when motion is detected.' }
   ];
   const hero = $('.hero'), stage = $('#hero-stage'), art = $('#hero-art'), visuals = $('#visuals'), ambient = $('#ambient-visuals');
   let index = 0, desired = 0, ticket = 0, activeFilter = 'All domains', activeGrade = grades[0], detailInterest = 'general', previousFocus = null, pointer = null, summary = null, toastTimer;
@@ -62,18 +67,22 @@
     { left: '3%', bottom: '4%', size: '86px', p: 1.6, d: '6.8s', delay: '-3.4s', opacity: .65 },
     { right: '2%', bottom: '4%', size: '90px', p: 1.8, d: '5.9s', delay: '-0.9s', opacity: .75 }
   ];
-  scenes.forEach((s, i) => {
-    const v = create('div', 'scene-visual' + (i === 0 ? ' active' : '')); v.dataset.scene = s.id;
-    const parts = placements.map((pos, k) => { const wrap = create('div', 'sprite-wrap' + (pos.fg ? ' foreground' : '')); Object.assign(wrap.style, { left: pos.left, top: pos.top, width: pos.size, aspectRatio: '1' }); wrap.style.setProperty('--parallax', pos.p); wrap.style.setProperty('--duration', pos.d); wrap.style.setProperty('--delay', pos.delay); const img = create('img', 'sprite'); img.alt = ''; img.dataset.src = imagePath('sprite-' + s.objects[k % 2]); wrap.append(img); return wrap; });
-    const main = create('div', 'main-art'), img = create('img'); img.alt = s.alt; img.dataset.src = imagePath(s.id); img.decoding = 'async'; if (i === 0) img.fetchPriority = 'high'; main.append(img); v.append(parts[0], parts[2], main, parts[1], parts[3]); visuals.append(v); sceneEls.push(v);
-    const c = create('div', 'corner-scene' + (i === 0 ? ' active' : ''));
-    cornerPlacements.forEach((pos, k) => { const wrap = create('div', 'corner-sprite'); Object.assign(wrap.style, { width: pos.size, opacity: pos.opacity }); if (pos.left) wrap.style.left = pos.left; if (pos.right) wrap.style.right = pos.right; if (pos.top) wrap.style.top = pos.top; if (pos.bottom) wrap.style.bottom = pos.bottom; wrap.style.setProperty('--parallax', pos.p); wrap.style.setProperty('--duration', pos.d); wrap.style.setProperty('--delay', pos.delay); const ci = create('img'); ci.alt = ''; ci.dataset.src = imagePath('sprite-' + s.objects[(k === 1 || k === 2) ? 1 : 0]); wrap.append(ci); c.append(wrap); });
-    ambient.append(c); ambientEls.push(c);
-  });
-  function loadScene(i) { const v = sceneEls[i]; for (const img of [...$$('img', v), ...$$('img', ambientEls[i])]) { if (!img.getAttribute('src')) img.src = img.dataset.src; } const main = $('.main-art img', v); if (main.complete && main.naturalWidth) return Promise.resolve(true); return main.decode().then(() => true).catch(() => false); }
+  if (visuals && stage && art && ambient) {
+    scenes.forEach((s, i) => {
+      const v = create('div', 'scene-visual' + (i === 0 ? ' active' : '')); v.dataset.scene = s.id;
+      const parts = placements.map((pos, k) => { const wrap = create('div', 'sprite-wrap' + (pos.fg ? ' foreground' : '')); Object.assign(wrap.style, { left: pos.left, top: pos.top, width: pos.size, aspectRatio: '1' }); wrap.style.setProperty('--parallax', pos.p); wrap.style.setProperty('--duration', pos.d); wrap.style.setProperty('--delay', pos.delay); const img = create('img', 'sprite'); img.alt = ''; img.dataset.src = imagePath('sprite-' + s.objects[k % 2]); wrap.append(img); return wrap; });
+      const main = create('div', 'main-art'), img = create('img'); img.alt = s.alt; img.dataset.src = imagePath(s.id); img.decoding = 'async'; if (i === 0) img.fetchPriority = 'high'; main.append(img); v.append(parts[0], parts[2], main, parts[1], parts[3]); visuals.append(v); sceneEls.push(v);
+      const c = create('div', 'corner-scene' + (i === 0 ? ' active' : ''));
+      cornerPlacements.forEach((pos, k) => { const wrap = create('div', 'corner-sprite'); Object.assign(wrap.style, { width: pos.size, opacity: pos.opacity }); if (pos.left) wrap.style.left = pos.left; if (pos.right) wrap.style.right = pos.right; if (pos.top) wrap.style.top = pos.top; if (pos.bottom) wrap.style.bottom = pos.bottom; wrap.style.setProperty('--parallax', pos.p); wrap.style.setProperty('--duration', pos.d); wrap.style.setProperty('--delay', pos.delay); const ci = create('img'); ci.alt = ''; ci.dataset.src = imagePath('sprite-' + s.objects[(k === 1 || k === 2) ? 1 : 0]); wrap.append(ci); c.append(wrap); });
+      ambient.append(c); ambientEls.push(c);
+    });
+  }
+  function loadScene(i) { const v = sceneEls[i]; if (!v) return Promise.resolve(false); for (const img of [...$$('img', v), ...$$('img', ambientEls[i])]) { if (!img.getAttribute('src')) img.src = img.dataset.src; } const main = $('.main-art img', v); if (main.complete && main.naturalWidth) return Promise.resolve(true); return main.decode().then(() => true).catch(() => false); }
   function prefetch(i) { for (const n of [safeIndex(i - 1), safeIndex(i + 1)]) loadScene(n); }
-  loadScene(0).then(() => { if ('requestIdleCallback' in window) requestIdleCallback(() => prefetch(0), { timeout: 1200 }); else setTimeout(() => prefetch(0), 500); });
-  setTheme(scenes[0]);
+  if (visuals && stage && art && ambient) {
+    loadScene(0).then(() => { if ('requestIdleCallback' in window) requestIdleCallback(() => prefetch(0), { timeout: 1200 }); else setTimeout(() => prefetch(0), 500); });
+    setTheme(scenes[0]);
+  }
   async function selectScene(i) {
     i = safeIndex(i); desired = i; const id = ++ticket; if (i === index) return;
     const ready = await loadScene(i); if (id !== ticket) return;
@@ -102,15 +111,17 @@
       heroAutoTimer = setInterval(step, 2500);
     }, firstDelay);
   }
-  resetHeroAuto(3500);
-  $('#prev-scene').addEventListener('click', () => { selectScene(desired - 1); resetHeroAuto(); }); $('#next-scene').addEventListener('click', () => { selectScene(desired + 1); resetHeroAuto(); });
-  stage.addEventListener('keydown', e => { if (e.target.closest('a,button,input,select,textarea')) return; if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); selectScene(desired + (e.key === 'ArrowLeft' ? -1 : 1)); resetHeroAuto(); } });
-  stage.addEventListener('pointerdown', e => { if (e.button !== 0 || e.target.closest('a,button')) return; pointer = { x: e.clientX, y: e.clientY, id: e.pointerId }; try { stage.setPointerCapture(e.pointerId) } catch { } });
-  stage.addEventListener('pointerup', e => { if (!pointer || pointer.id !== e.pointerId) return; const dx = e.clientX - pointer.x, dy = e.clientY - pointer.y; pointer = null; if (Math.abs(dx) > 65 && Math.abs(dx) > Math.abs(dy) * 1.3) { selectScene(desired + (dx < 0 ? 1 : -1)); resetHeroAuto(); } });
-  stage.addEventListener('pointercancel', () => { pointer = null });
-  let frame = 0, lastPointer;
-  stage.addEventListener('pointermove', e => { if (reduced.matches || e.pointerType !== 'mouse') return; lastPointer = { x: e.clientX, y: e.clientY }; if (frame) return; frame = requestAnimationFrame(() => { frame = 0; if (!lastPointer) return; const r = stage.getBoundingClientRect(), x = (lastPointer.x - r.left) / r.width - .5, y = (lastPointer.y - r.top) / r.height - .5; art.style.setProperty('--mx', (x * 27) + 'px'); art.style.setProperty('--my', (y * 22) + 'px'); art.style.setProperty('--rx', (x * 5) + 'deg'); ambient.style.setProperty('--mx', (x * 18) + 'px'); ambient.style.setProperty('--my', (y * 14) + 'px'); }); });
-  stage.addEventListener('pointerleave', () => { lastPointer = null; art.style.setProperty('--mx', '0px'); art.style.setProperty('--my', '0px'); art.style.setProperty('--rx', '0deg'); ambient.style.setProperty('--mx', '0px'); ambient.style.setProperty('--my', '0px'); });
+  if (visuals && stage && art && ambient) {
+    resetHeroAuto(3500);
+    $('#prev-scene').addEventListener('click', () => { selectScene(desired - 1); resetHeroAuto(); }); $('#next-scene').addEventListener('click', () => { selectScene(desired + 1); resetHeroAuto(); });
+    stage.addEventListener('keydown', e => { if (e.target.closest('a,button,input,select,textarea')) return; if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); selectScene(desired + (e.key === 'ArrowLeft' ? -1 : 1)); resetHeroAuto(); } });
+    stage.addEventListener('pointerdown', e => { if (e.button !== 0 || e.target.closest('a,button')) return; pointer = { x: e.clientX, y: e.clientY, id: e.pointerId }; try { stage.setPointerCapture(e.pointerId) } catch { } });
+    stage.addEventListener('pointerup', e => { if (!pointer || pointer.id !== e.pointerId) return; const dx = e.clientX - pointer.x, dy = e.clientY - pointer.y; pointer = null; if (Math.abs(dx) > 65 && Math.abs(dx) > Math.abs(dy) * 1.3) { selectScene(desired + (dx < 0 ? 1 : -1)); resetHeroAuto(); } });
+    stage.addEventListener('pointercancel', () => { pointer = null });
+    let frame = 0, lastPointer;
+    stage.addEventListener('pointermove', e => { if (reduced.matches || e.pointerType !== 'mouse') return; lastPointer = { x: e.clientX, y: e.clientY }; if (frame) return; frame = requestAnimationFrame(() => { frame = 0; if (!lastPointer) return; const r = stage.getBoundingClientRect(), x = (lastPointer.x - r.left) / r.width - .5, y = (lastPointer.y - r.top) / r.height - .5; art.style.setProperty('--mx', (x * 27) + 'px'); art.style.setProperty('--my', (y * 22) + 'px'); art.style.setProperty('--rx', (x * 5) + 'deg'); ambient.style.setProperty('--mx', (x * 18) + 'px'); ambient.style.setProperty('--my', (y * 14) + 'px'); }); });
+    stage.addEventListener('pointerleave', () => { lastPointer = null; art.style.setProperty('--mx', '0px'); art.style.setProperty('--my', '0px'); art.style.setProperty('--rx', '0deg'); ambient.style.setProperty('--mx', '0px'); ambient.style.setProperty('--my', '0px'); });
+  }
   // Program catalogue with category filters.
   const filters = ['All domains', 'Software', 'Hardware', 'Intelligent systems'];
   let programPage = 0;
@@ -143,7 +154,7 @@
   const gradeTabs = $('#grade-tabs');
   let gradeIndex = 0, gradeTimer = null;
   grades.forEach((g, i) => { const b = create('button'); b.id = 'grade-' + g.grade; b.type = 'button'; b.setAttribute('role', 'tab'); b.setAttribute('aria-controls', 'journey-panel'); b.setAttribute('aria-selected', String(i === 0)); b.tabIndex = i === 0 ? 0 : -1; b.append(create('span', 'timeline-node', String(g.grade).padStart(2, '0')), create('small', '', 'Class ' + g.grade)); b.addEventListener('click', () => { chooseGrade(i); syncGradeAuto(); }); b.addEventListener('keydown', e => { let to; if (e.key === 'ArrowRight') to = (i + 1) % grades.length; if (e.key === 'ArrowLeft') to = (i + grades.length - 1) % grades.length; if (e.key === 'Home') to = 0; if (e.key === 'End') to = grades.length - 1; if (to !== undefined) { e.preventDefault(); chooseGrade(to); syncGradeAuto(); $('#grade-' + grades[to].grade).focus(); } }); gradeTabs.append(b); });
-  function chooseGrade(i) { const dir = i > gradeIndex ? 'swap-next' : (i < gradeIndex ? 'swap-prev' : ''); gradeIndex = i; const g = grades[i]; activeGrade = g; $$('#grade-tabs button').forEach((b, k) => { b.setAttribute('aria-selected', String(k === i)); b.tabIndex = k === i ? 0 : -1 }); const panel = $('#journey-panel'); panel.setAttribute('aria-labelledby', 'grade-' + g.grade); $('#grade-caption').textContent = 'CLASS ' + g.grade + ' · ' + g.tag.toUpperCase(); $('#grade-title').textContent = g.title; $('#grade-description').textContent = g.description; $('#grade-skills').replaceChildren(...g.skills.map(s => create('span', '', s))); $('#grade-image').src = imagePath('program-' + g.image); $('#grade-image').alt = 'Illustrative technology visual for Class ' + g.grade; panel.classList.remove('swap-next', 'swap-prev', 'panel-in'); if (dir) restart(panel, dir); }
+  function chooseGrade(i) { const dir = i > gradeIndex ? 'swap-next' : (i < gradeIndex ? 'swap-prev' : ''); gradeIndex = i; const g = grades[i]; activeGrade = g; $$('#grade-tabs button').forEach((b, k) => { b.setAttribute('aria-selected', String(k === i)); b.tabIndex = k === i ? 0 : -1 }); const panel = $('#journey-panel'); panel.setAttribute('aria-labelledby', 'grade-' + g.grade); $('#grade-caption').textContent = 'CLASS ' + g.grade + ' · ' + g.tag.toUpperCase(); $('#grade-title').textContent = g.title; $('#grade-description').textContent = g.description; const det = $('#grade-details'); if (det) det.replaceChildren(...(g.highlights || []).slice(0, 4).map(t => create('div', 'journey-detail-item', t))); $('#grade-image').src = g.src || imagePath('program-' + g.image); $('#grade-image').alt = 'Illustrative technology visual for Class ' + g.grade; panel.classList.remove('swap-next', 'swap-prev', 'panel-in'); if (dir) restart(panel, dir); }
   chooseGrade(0);
   function syncGradeAuto() { clearInterval(gradeTimer); gradeTimer = null; if (reduced.matches || document.hidden) return; gradeTimer = setInterval(() => chooseGrade((gradeIndex + 1) % grades.length), 2000); }
   if (!reduced.matches) { document.addEventListener('visibilitychange', syncGradeAuto); syncGradeAuto(); }
@@ -162,7 +173,7 @@
     $('#proj-img').src = imagePath('project-' + p.id); $('#proj-img').alt = 'Illustrative ' + p.name + ' educational prototype';
     $('#proj-kicker').textContent = String(i + 1).padStart(2, '0') + ' · ' + p.interest.toUpperCase() + ' PROTOTYPE';
     $('#proj-title').textContent = p.name; $('#proj-desc').textContent = p.desc;
-    $('#proj-tags').replaceChildren(...p.topics.slice(0, 3).map(t => create('span', '', t)));
+    const det = $('#proj-details'); if (det) det.replaceChildren(...p.topics.slice(0, 4).map(t => create('div', 'project-detail-item', t)));
     restart($('#project-featured'), 'panel-in');
   }
   chooseProject(0);
@@ -170,8 +181,9 @@
   $('#proj-open').addEventListener('click', () => { window.location.href = 'projects.html#showcase'; });
   const audienceData = {
     students: { kicker: 'FOR STUDENTS · ONLINE & BRANCH LABS', head: ['Code online or', 'build at our branch.'], img: 'assets/images/learning.webp', caption: 'Online & branch coding labs', alt: 'Students learning coding and robotics online and at Swarnim Inotecs branch labs', desc: 'Students can reach out directly to join live coding, robotics and electronics classes — learn online from home or offline at our nearest Swarnim branch.', bullets: ['Online classes & branch labs', 'Direct student enrollment', 'Coding, robotics & AI projects', 'Personal mentor guidance'], cta: 'Join a coding class →', role: 'student' },
-    parents: { kicker: 'FOR PARENTS · FUTURE-READY SKILLS', head: ['Guide your child into', 'future technology.'], img: 'assets/images/parents-tech.png', caption: 'Parents & child exploring tech together', alt: 'Indian parents sitting with their child exploring coding on a laptop and a robotics rover kit', desc: 'Understand how coding, AI and safe robotics shape your child’s future — collaborate with our mentors to choose the right online or branch program.', bullets: ['Clear Class 6–12 roadmap', 'Safe low-voltage hardware labs', 'Online or branch flexibility', 'Direct parent-mentor support'], cta: 'Connect for your child →', role: 'parent' },
-    schools: { kicker: 'FOR SCHOOLS · CAMPUS & ONLINE WORKSHOPS', head: ['Partner with us for', 'school workshops.'], img: 'assets/images/Students Programming Robots in a Futuristic Lab-4.png', caption: 'On-campus & online school workshops', alt: 'School students collaborating with a mentor in an on-campus STEM and robotics workshop', desc: 'Schools can collaborate with Swarnim Inotecs to host hands-on robotics, coding and AI workshops — delivered online or offline right on your school campus.', bullets: ['On-campus school workshops', 'Live online school batches', 'STEM & robotics lab setup', 'Certified mentor-led sessions'], cta: 'Partner with your school →', role: 'school' }
+    parents: { kicker: 'FOR PARENTS · FUTURE-READY SKILLS', head: ['Guide your child into', 'future technology.'], img: 'assets/images/parents-tech.png', caption: 'Parents & child exploring tech together', alt: 'Indian parents sitting with their child exploring coding on a laptop and a robotics rover kit', desc: 'Understand how coding, AI and safe robotics shape your child’s future — collaborate with our mentors to choose the right online or branch program.', bullets: ['Clear Classes 1–12 roadmap', 'Safe low-voltage hardware labs', 'Online or branch flexibility', 'Direct parent-mentor support'], cta: 'Connect for your child →', role: 'parent' },
+    schools: { kicker: 'FOR SCHOOLS · CAMPUS & ONLINE WORKSHOPS', head: ['Partner with us for', 'school workshops.'], img: 'assets/images/Students Programming Robots in a Futuristic Lab-4.png', caption: 'On-campus & online school workshops', alt: 'School students collaborating with a mentor in an on-campus STEM and robotics workshop', desc: 'Schools can collaborate with Swarnim Inotecs to host hands-on robotics, coding and AI workshops — delivered online or offline right on your school campus.', bullets: ['On-campus school workshops', 'Live online school batches', 'STEM & robotics lab setup', 'Certified mentor-led sessions'], cta: 'Partner with your school →', role: 'school' },
+    colleges: { kicker: 'FOR COLLEGES · ON-CAMPUS CODING TRAINERS', head: ['Bring industry trainers', 'to your college.'], img: 'assets/images/s2-2.webp', caption: 'Dedicated college coding trainers', alt: 'Industry coding trainer guiding college students with laptops and robotics hardware on campus', desc: 'Colleges can partner with Swarnim Inotecs to bring dedicated company coding trainers directly to campus — delivering hands-on tech-stack training, bootcamps and placement-ready skills.', bullets: ['Dedicated campus trainers', 'Full-stack, AI & DSA labs', 'Hands-on project bootcamps', 'Industry-ready skill tracks'], cta: 'Partner with your college →', role: 'school' }
   };
   const expTabs = $('.exp-tabs'), expGlider = expTabs ? create('span', 'exp-glider') : null;
   if (expTabs && expGlider) { expGlider.setAttribute('aria-hidden', 'true'); expTabs.prepend(expGlider); }
@@ -202,9 +214,9 @@
   attachCardTilt($('#exp-glass-card'));
   $$('.goinjob-step').forEach(attachCardTilt);
   const ezData = {
-    drones: { sprite: 'sprite-drone', name: 'Autonomous Mini Drone', specs: 'Telemetry · Flight Control · Safety Review', title: 'From lab prototype to approved hardware.', desc: 'Swarnim Inotecs aims to develop and curate original aerial hardware — evaluated for flight safety, reliability, IP and quality before any marketplace listing.' },
-    earbuds: { img: 'assets/images/concept-earbuds.svg', name: 'Smart Acoustic Earbuds', specs: 'Charging Case · USB-C · Low-Latency Audio', title: 'Precision-engineered personal audio.', desc: 'Intended future consumer audio hardware combining ergonomic industrial design, smart electronics and rigorous safety and quality verification.' },
-    minitech: { sprite: 'sprite-sensor', name: 'Modular Mini Tech & IoT', specs: 'Smart Sensors · Robotics Kits · IP Approved', title: 'Student & partner creations, refined.', desc: 'Promising student prototypes and tech-company inventions undergo feasibility, safety and creator/guardian approval before reaching customers on EZtoShop.' }
+    drones: { sprite: 'sprite-drone', name: 'Autonomous Mini Drone', specs: 'Telemetry · Flight Control · Safety Review', title: 'From lab prototype to approved hardware.', desc: 'Swarnim Inotecs aims to develop and curate original aerial hardware — evaluated for flight safety, reliability, IP and quality before any marketplace listing. Alongside complete mini drones, students and makers can also source frames, propellers, flight controllers and sensor modules. Every kit and prototype is reviewed by mentors so young builders can safely test, refine and showcase real hardware.' },
+    earbuds: { img: 'assets/images/concept-earbuds.svg', name: 'Smart Acoustic Earbuds', specs: 'Charging Case · USB-C · Low-Latency Audio', title: 'Precision-engineered personal audio.', desc: 'Intended future consumer audio hardware combining ergonomic industrial design, smart electronics and rigorous safety and quality verification. Students learn acoustic tuning, battery protection circuits and 3D-printed enclosure design from lab to final casing. Approved builds—from wireless earbuds and fast chargers to compact speakers—move toward real customer launches on EZtoShop.' },
+    minitech: { sprite: 'sprite-sensor', name: 'Modular Mini Tech & IoT', specs: 'Smart Sensors · Robotics Kits · IP Approved', title: 'Student & partner creations, refined.', desc: 'Promising student prototypes and tech-company inventions undergo feasibility, safety and creator/guardian approval before reaching customers on EZtoShop. Makers can also explore Arduino boards, ultrasonic and IR sensors, breadboards and hands-on electronic tools in one place. Each listed product bridges classroom engineering with practical, everyday utility.' }
   };
   const ezTabs = $('#ez-tabs'), ezGlider = ezTabs ? create('span', 'ez-glider') : null;
   if (ezTabs && ezGlider) { ezGlider.setAttribute('aria-hidden', 'true'); ezTabs.prepend(ezGlider); }
@@ -250,7 +262,7 @@
     if (!$('#enquiry-dialog').open) { form.reset(); resetEnquiryView(); }
     $('#role').value = role; $('#enquiry-grade').value = grade; interest.value = topic; openDialog('enquiry-dialog');
   }
-  function toggleMobile(value) { const m = $('#mobile-nav'), open = value ?? m.hidden; m.hidden = !open; $('#menu-toggle').setAttribute('aria-expanded', String(open)); $('#menu-toggle').setAttribute('aria-label', open ? 'Close menu' : 'Open menu'); }
+  function toggleMobile(value) { const m = $('#mobile-nav'), btn = $('#menu-toggle'); if (!m || !btn) return; const open = value ?? m.hidden; m.hidden = !open; btn.setAttribute('aria-expanded', String(open)); btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu'); }
   $$('[data-enquiry]').forEach(b => b.addEventListener('click', () => { toggleMobile(false); openEnquiry({ role: b.dataset.role || 'parent' }); }));
   const demoParams = new URLSearchParams(window.location.search);
   if (demoParams.get('demo') === '1') {
@@ -258,9 +270,11 @@
     const m = demoParams.get('months');
     if (m && $('#notes')) $('#notes').value = 'Interested in ' + m + '-month program track.';
   }
-  $('#menu-toggle').addEventListener('click', () => toggleMobile());
-  $$('#mobile-nav a').forEach(a => a.addEventListener('click', () => toggleMobile(false)));
-  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('#mobile-nav').hidden) toggleMobile(false); });
+  if ($('#menu-toggle') && $('#mobile-nav')) {
+    $('#menu-toggle').addEventListener('click', () => toggleMobile());
+    $$('#mobile-nav a').forEach(a => a.addEventListener('click', () => toggleMobile(false)));
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('#mobile-nav').hidden) toggleMobile(false); });
+  }
   form.addEventListener('submit', e => {
     e.preventDefault(); if (!form.reportValidity()) return;
     const data = new FormData(form), selected = id => { const select = $('#' + id); return select.selectedOptions[0]?.textContent || ''; };
@@ -279,25 +293,24 @@
     const observe = new IntersectionObserver(entries => entries.forEach(e => { if (e.isIntersecting) { e.target.classList.remove('pending'); observe.unobserve(e.target); } }), { threshold: .1 });
     $$('.section-heading,.intro-inner').forEach(el => { el.classList.add('reveal', 'pending'); observe.observe(el); });
     const isMobile = window.innerWidth <= 760;
-    const enterRatio = isMobile ? .22 : .55;
-    const exitRatio = isMobile ? .05 : .15;
     function observeReplay(el, onEnter, onExit) {
       if (!el) return;
       el.classList.add('pending');
       onExit(el);
+      const enterThreshold = isMobile ? .05 : .38;
       const obs = new IntersectionObserver(entries => entries.forEach(e => {
-        if (e.intersectionRatio >= enterRatio) {
+        if (window.innerWidth <= 760 ? e.isIntersecting : e.intersectionRatio >= enterThreshold) {
           if (e.target.classList.contains('pending')) {
             e.target.classList.remove('pending');
             onEnter(e.target);
           }
-        } else if (e.intersectionRatio <= exitRatio) {
+        } else if (window.innerWidth <= 760 ? !e.isIntersecting : e.intersectionRatio <= .05) {
           if (!e.target.classList.contains('pending')) {
             e.target.classList.add('pending');
             onExit(e.target);
           }
         }
-      }), { threshold: [exitRatio, enterRatio], rootMargin: '0px 0px -8% 0px' });
+      }), { threshold: [.05, enterThreshold] });
       obs.observe(el);
     }
     const pillars = $('.ecosystem-pillars');
@@ -307,18 +320,14 @@
       const pg = $('#program-grid');
       if (pg) pg.classList.remove('cards-slide-in');
       const mobileCardObs = new IntersectionObserver(entries => entries.forEach(e => {
-        if (e.intersectionRatio >= .22) {
-          if (e.target.classList.contains('card-pending')) {
-            e.target.classList.remove('card-pending');
-            e.target.classList.add('card-entered');
-          }
-        } else if (e.intersectionRatio <= .05) {
-          if (!e.target.classList.contains('card-pending')) {
-            e.target.classList.add('card-pending');
-            e.target.classList.remove('card-entered');
-          }
+        if (e.isIntersecting) {
+          e.target.classList.remove('card-pending');
+          e.target.classList.add('card-entered');
+        } else {
+          e.target.classList.add('card-pending');
+          e.target.classList.remove('card-entered');
         }
-      }), { threshold: [.05, .22], rootMargin: '0px 0px -6% 0px' });
+      }), { threshold: .05 });
       const watchProgramCards = () => {
         if (pg) pg.classList.remove('cards-slide-in');
         $$('#program-grid .program-card').forEach(c => { c.classList.add('card-pending'); c.classList.remove('card-entered'); mobileCardObs.observe(c); });
@@ -341,10 +350,10 @@
       if (vCard) attachCardTilt(vCard);
       const vImgs = $$('.vision-image', visionEl), vCopy = $('.vision-copy', visionEl), vKick = $('#vision-kicker'), vHead = $('#vision-heading'), vP1 = $('#vision-p1'), vP2 = $('#vision-p2');
       const vStories = [
-        { accent: '#ffbb73', bg: '#21130e', kicker: 'CHAPTER 01 · THE VISION', head: ['Every breakthrough begins', 'with a bold vision.'], p1: 'Before any machine flies or any code runs, there is a spark of curiosity — standing at the threshold of what could be built next.', p2: 'At Swarnim Inotecs, we nurture young thinkers to look beyond textbooks and imagine technologies that shape tomorrow.' },
-        { accent: '#69d5ff', bg: '#071425', kicker: 'CHAPTER 02 · THE LAUNCH', head: ['Turning bold ideas', 'into liftoff.'], p1: 'With strong fundamentals in coding, electronics and engineering discipline, curiosity transforms into real, working prototypes.', p2: 'Guided labs and hands-on testing give students the propulsion to move from classroom concepts to real-world innovation.' },
-        { accent: '#b5bbff', bg: '#100f28', kicker: 'CHAPTER 03 · THE FRONTIER', head: ['Autonomous robotics', 'for new frontiers.'], p1: 'From smart rovers and AI-driven sensors to intelligent hardware, today’s learners become tomorrow’s creators of autonomous systems.', p2: 'Every circuit wired and algorithm tested builds the confidence to explore uncharted engineering challenges.' },
-        { accent: '#79f3cd', bg: '#071a17', kicker: 'CHAPTER 04 · THE FUTURE HOME', head: ['Building tomorrow’s', 'living ecosystem.'], p1: 'Our long-term R&D vision unites practical education, local opportunity and original hardware into a sustainable future.', p2: 'Empowering the next generation of engineers to design, build and live in a smarter, more connected world.' }
+        { accent: '#ffbb73', bg: '#21130e', kicker: 'CHAPTER 01 · THE VISION', head: ['Every breakthrough begins', 'with a bold vision.'], p1: 'Before any machine flies or any code runs, there is a spark of curiosity — standing at the threshold of what could be built next. Every great invention begins when young learners ask how things work and dare to build their own answers.', p2: 'At Swarnim Inotecs, we nurture young thinkers to look beyond textbooks and imagine technologies that shape tomorrow.' },
+        { accent: '#69d5ff', bg: '#071425', kicker: 'CHAPTER 02 · THE LAUNCH', head: ['Turning bold ideas', 'into liftoff.'], p1: 'With strong fundamentals in coding, electronics and engineering discipline, curiosity transforms into real, working prototypes. Step by step, early classroom experiments grow into reliable hardware and software systems.', p2: 'Guided labs and hands-on testing give students the propulsion to move from classroom concepts to real-world innovation.' },
+        { accent: '#b5bbff', bg: '#100f28', kicker: 'CHAPTER 03 · THE FRONTIER', head: ['Autonomous robotics', 'for new frontiers.'], p1: 'From smart rovers and AI-driven sensors to intelligent hardware, today’s learners become tomorrow’s creators of autonomous systems. Real-time testing and problem-solving prepare them to engineer technologies for the future.', p2: 'Every circuit wired and algorithm tested builds the confidence to explore uncharted engineering challenges.' },
+        { accent: '#79f3cd', bg: '#071a17', kicker: 'CHAPTER 04 · THE FUTURE HOME', head: ['Building tomorrow’s', 'living ecosystem.'], p1: 'Our long-term R&D vision unites practical education, local opportunity and original hardware into a sustainable future. By connecting SSOT learning, GoInJob careers and EZtoShop products, innovation becomes accessible to all.', p2: 'Empowering the next generation of engineers to design, build and live in a smarter, more connected world.' }
       ];
       let vIdx = 0;
       const applyVisionTheme = st => {
@@ -389,21 +398,25 @@
         lastY = y;
       }, { passive: true });
     }
-    observeReplay(hero, () => playHeroEntrance(), () => {
-      if (sceneEls[index]) sceneEls[index].classList.remove('active');
-      if (ambientEls[index]) ambientEls[index].classList.remove('active');
-      $('#hero-copy')?.classList.remove('copy-in');
-      $('.world-card')?.classList.remove('copy-in');
-    });
+    if (visuals) {
+      observeReplay(hero, () => playHeroEntrance(), () => {
+        if (sceneEls[index]) sceneEls[index].classList.remove('active');
+        if (ambientEls[index]) ambientEls[index].classList.remove('active');
+        $('#hero-copy')?.classList.remove('copy-in');
+        $('.world-card')?.classList.remove('copy-in');
+      });
+    }
     observeReplay($('.closing-glass'), el => el.classList.add('entered'), el => el.classList.remove('entered'));
     observeReplay($('.footer'), el => el.classList.add('entered'), el => el.classList.remove('entered'));
-    const motion = new IntersectionObserver(entries => { for (const entry of entries) hero.classList.toggle('offscreen', !entry.isIntersecting) }, { threshold: 0 }); motion.observe(hero);
+    if (hero) {
+      const motion = new IntersectionObserver(entries => { for (const entry of entries) hero.classList.toggle('offscreen', !entry.isIntersecting) }, { threshold: 0 }); motion.observe(hero);
+    }
     $$('.pillar-card').forEach(card => {
       card.addEventListener('pointermove', e => { if (e.pointerType !== 'mouse') return; const r = card.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5; card.style.setProperty('--rx', (-y * 8) + 'deg'); card.style.setProperty('--ry', (x * 8) + 'deg'); card.style.setProperty('--px', (e.clientX - r.left) + 'px'); card.style.setProperty('--py', (e.clientY - r.top) + 'px'); });
       card.addEventListener('pointerleave', () => { card.style.setProperty('--rx', '0deg'); card.style.setProperty('--ry', '0deg'); });
     });
   }
-  document.addEventListener('visibilitychange', () => hero.classList.toggle('page-hidden', document.hidden));
+  if (hero) document.addEventListener('visibilitychange', () => hero.classList.toggle('page-hidden', document.hidden));
   function playHeroEntrance() {
     const incoming = sceneEls[index], aIn = ambientEls[index];
     if (incoming) {
